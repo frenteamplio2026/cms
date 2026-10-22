@@ -30,8 +30,9 @@ collections:
     extension: md
     create: true
     delete: true
-    # El nombre del fichero es la URL: /noticias/<slug>/. Se fija al crear la noticia.
-    slug: '{{slug}}'
+    # El nombre del fichero es la URL: /noticias/<url>/. Se fija al crear la noticia.
+    # `url` lo calcula admin/index.html al guardar: las palabras clave del titular.
+    slug: '{{fields.url}}'
     summary: '{{title}} · {{date}}'
     sortable_fields: ['date', 'title']
     fields:
@@ -40,6 +41,7 @@ collections:
         widget: string
         hint: 'Máximo 160 caracteres. Lo más importante, en los primeros 60: es lo que se ve en Google.'
         pattern: ['^.{1,160}$', 'Máximo 160 caracteres']
+      - { name: url, widget: hidden, required: false }
       - { name: summary, label: Resumen, widget: text, hint: 'Se muestra bajo el titular y al compartir la noticia en redes.' }
       - name: category
         label: Categoría

@@ -9,5 +9,25 @@
 </head>
 <body>
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    const STOPWORDS = new Set(('a al ante bajo con contra de del desde durante e el en entre es ha han hacia hasta ' +
+      'la las le les lo los mas o para pero por que se segun sin sobre su sus tras u un una unas unos y ya').split(' '));
+    const MAX_WORDS = 8;
+
+    function shortUrl(title) {
+      const words = title.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().match(/[a-z0-9]+/g) || [];
+      const useful = words.filter((w) => !STOPWORDS.has(w));
+      return (useful.length >= 3 ? useful : words).slice(0, MAX_WORDS).join('-');
+    }
+
+    CMS.registerEventListener({
+      name: 'preSave',
+      handler: ({ entry }) => {
+        const data = entry.get('data');
+        if (!entry.get('newRecord') || data.get('url')) return data;
+        return data.set('url', shortUrl(data.get('title') || ''));
+      },
+    });
+  </script>
 </body>
 </html>
