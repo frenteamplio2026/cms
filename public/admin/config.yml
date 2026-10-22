@@ -1,0 +1,34 @@
+backend:
+  name: turbo-github
+  turbo_site_id: 201e4743-66f2-40fb-9309-737352bbd266
+  branch: main
+  commit_messages:
+    create: 'Noticia: crear "{{slug}}"'
+    update: 'Noticia: editar "{{slug}}"'
+    delete: 'Noticia: borrar "{{slug}}"'
+    uploadMedia: 'Imagen: subir "{{path}}"'
+    deleteMedia: 'Imagen: borrar "{{path}}"'
+
+publish_mode: simple
+locale: es
+site_url: https://frenteamplio.info
+media_folder: public/uploads/noticias
+public_folder: /uploads/noticias
+
+collections:
+  - name: noticias
+    label: Noticias
+    label_singular: Noticia
+    folder: src/content/noticias
+    extension: md
+    create: true
+    delete: true
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    summary: '{{title}} · {{date}}'
+    sortable_fields: ['date', 'title']
+    fields:
+      - { name: title, label: Título, widget: string }
+      - { name: summary, label: Resumen, widget: text }
+      - { name: date, label: Fecha, widget: datetime, default: '' }
+      - { name: image, label: Imagen, widget: image, required: false }
+      - { name: body, label: Contenido, widget: markdown }

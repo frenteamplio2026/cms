@@ -1,0 +1,27 @@
+# Frente Amplio
+
+> Web oficial de la candidatura Frente Amplio (Front Ampli en catalán, Fronte Ampla en gallego, Fronte Zabala en euskera) para las elecciones generales del 29 de noviembre de 2026 (29N). Permite apoyar la candidatura, apuntarse como voluntario/a en la campaña y donar.
+
+La web está disponible en castellano, catalán, gallego y euskera. El lema de la campaña es «Es la hora del Frente Amplio».
+
+## Páginas principales
+
+- [Frente Amplio (castellano)](https://frenteamplio.info/): portada con el formulario de apoyo y voluntariado para las elecciones generales del 29N
+- [Front Ampli (català)](https://frenteamplio.info/cat/): versió en català
+- [Fronte Ampla (galego)](https://frenteamplio.info/gal/): versión en galego
+- [Fronte Zabala (euskara)](https://frenteamplio.info/eu/): euskarazko bertsioa
+- [Donaciones](https://cause.lundadonate.org/frenteamplio/donar): plataforma de donaciones a la campaña
+
+## Redes sociales
+
+- [Instagram](https://www.instagram.com/elfrenteamplio/)
+- [TikTok](https://www.tiktok.com/@elfrenteamplio)
+- [X](https://x.com/Frente_Amplio_)
+- [Bluesky](https://bsky.app/profile/frenteamplio.info)
+- [Facebook](https://www.facebook.com/people/Frente-Amplio/61595389439288/)
+
+## Optional
+
+- [Aviso legal](https://frenteamplio.info/legal.html)
+- [Política de privacidad](https://frenteamplio.info/privacidad.html)
+- [Política de cookies](https://frenteamplio.info/cookies.html)

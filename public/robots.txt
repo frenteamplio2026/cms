@@ -1,0 +1,7 @@
+# robots.txt - https://frenteamplio.info
+# Las páginas que no deben aparecer en buscadores (gracias, 404) usan <meta name="robots" content="noindex">;
+# no se bloquean aquí para que los buscadores puedan leer esa etiqueta.
+User-agent: *
+Allow: /
+
+Sitemap: https://frenteamplio.info/sitemap.xml

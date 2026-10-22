@@ -1,0 +1,27 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { withBase } from '../../lib/url';
+import NewsCard from '../../components/NewsCard.vue';
+
+const noticias = (await getCollection('noticias')).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
+);
+---
+<Base title="Noticias" description="Últimas noticias del Frente Amplio">
+  <section class="news">
+    <h1>Noticias</h1>
+    {noticias.length === 0 && <p>Todavía no hay noticias.</p>}
+    <div class="news-grid">
+      {noticias.map((n) => (
+        <NewsCard
+          title={n.data.title}
+          summary={n.data.summary}
+          href={withBase(`/noticias/${n.id}/`)}
+          date={n.data.date.toISOString()}
+          image={n.data.image && withBase(n.data.image)}
+        />
+      ))}
+    </div>
+  </section>
+</Base>

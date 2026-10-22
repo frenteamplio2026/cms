@@ -1,0 +1,28 @@
+---
+import { getCollection, render } from 'astro:content';
+import { withBase } from '../../lib/url';
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const noticias = await getCollection('noticias');
+  return noticias.map((n) => ({ params: { slug: n.id }, props: { noticia: n } }));
+}
+
+const { noticia } = Astro.props;
+const { Content } = await render(noticia);
+const { title, summary, date, image } = noticia.data;
+---
+<Base title={title} description={summary} image={image}>
+  <section class="news">
+    <article>
+      <time datetime={date.toISOString()}>
+        {date.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })}
+      </time>
+      <h1>{title}</h1>
+      <p><strong>{summary}</strong></p>
+      {image && <img src={withBase(image)} alt="" />}
+      <Content />
+    </article>
+    <p><a href={withBase('/noticias/')}>← Todas las noticias</a></p>
+  </section>
+</Base>
