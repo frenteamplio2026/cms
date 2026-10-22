@@ -10,7 +10,7 @@ summary: El Frente Amplio celebra el acuerdo alcanzado para conformar una
 category: press-release
 byline: Prensa Frente Amplio
 date: 2026-10-17T00:10:00.000+02:00
-image: /uploads/noticias/acto17o.jpg
+image: /uploads/noticias/fa_notas.png
 image_alt: Foto de la presentación del Frente Amplio
 image_caption: Presentación del Frente Amplio
 featured: false
