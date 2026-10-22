@@ -1,3 +1,8 @@
+---
+// Home de castellano. Es public/index.html movida tal cual, más la sección de noticias.
+// Los <script> y <style> llevan is:inline para que Astro los deje como están.
+import NewsHome from '../components/NewsHome.astro';
+---
 <!doctype html>
 <html lang="es">
 <head>
@@ -23,7 +28,7 @@
   <link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/">
   <link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/">
   <link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/">
-  <script type="application/ld+json">
+  <script is:inline type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
@@ -121,7 +126,7 @@
   <link rel="preload" href="./css/style.css?v=2" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="./css/style.css?v=2"></noscript>
   <link rel="preload" as="image" href="/img/hero1.webp" type="image/webp" fetchpriority="high">
-  <style>
+  <style is:inline>
     *,*::before,*::after{box-sizing:border-box}
     body{margin:0;background:#fff;color:#18181b;font-family:"Special Gothic",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
     h1,p{overflow-wrap:break-word}
@@ -161,10 +166,11 @@
 
     <section class="join" id="apuntate">
       <div class="join-inner">
-        <script src="https://actionnetwork.org/widgets/v6/form/apoya-al-frente-amplio-para-las-elecciones-generales-del-29n?format=js&amp;source=widget"></script>
+        <script is:inline src="https://actionnetwork.org/widgets/v6/form/apoya-al-frente-amplio-para-las-elecciones-generales-del-29n?format=js&amp;source=widget"></script>
         <div id="can-form-area-apoya-al-frente-amplio-para-las-elecciones-generales-del-29n" style="width: 100%"><!-- this div is the target for our HTML insertion --></div>
       </div>
     </section>
+    <NewsHome />
   </main>
 
   <footer class="site-footer">
