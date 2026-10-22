@@ -12,8 +12,15 @@ backend:
 publish_mode: simple
 locale: es
 site_url: https://frenteamplio.info
-media_folder: public/uploads/noticias
+# Las imágenes van a src/assets/ para que Astro las optimice. La ruta que se guarda en la
+# noticia solo sirve para encontrar el fichero por su nombre (ver src/lib/news.ts).
+media_folder: src/assets/noticias
 public_folder: /uploads/noticias
+
+# Nombres de fichero (y por tanto URLs) sin tildes ni ñ.
+slug:
+  encoding: ascii
+  clean_accents: true
 
 collections:
   - name: noticias
@@ -23,12 +30,29 @@ collections:
     extension: md
     create: true
     delete: true
-    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    # El nombre del fichero es la URL: /noticias/<slug>/. Se fija al crear la noticia.
+    slug: '{{slug}}'
     summary: '{{title}} · {{date}}'
     sortable_fields: ['date', 'title']
     fields:
       - { name: title, label: Título, widget: string }
-      - { name: summary, label: Resumen, widget: text }
+      - { name: summary, label: Resumen, widget: text, hint: 'Se muestra bajo el titular y al compartir la noticia en redes.' }
+      - name: category
+        label: Categoría
+        widget: select
+        options:
+          - { label: Nota de prensa, value: press-release }
+          - { label: Comunicado, value: statement }
+      - { name: byline, label: Firma, widget: string, default: 'Prensa Frente Amplio' }
       - { name: date, label: Fecha, widget: datetime, default: '' }
       - { name: image, label: Imagen, widget: image, required: false }
-      - { name: body, label: Contenido, widget: markdown }
+      - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.' }
+      - { name: image_caption, label: Pie de foto, widget: string, required: false, hint: 'Si lo dejas vacío, se usa el resumen.' }
+      - { name: featured, label: Destacada, widget: boolean, default: false, required: false, hint: 'Aparece la primera en la página de inicio.' }
+      - name: body
+        label: Contenido
+        widget: markdown
+        # Sin h1 (el único h1 es el título), sin imágenes y sin modo Markdown, para no poder escribir "#" a mano.
+        modes: [rich_text]
+        buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list]
+        editor_components: []

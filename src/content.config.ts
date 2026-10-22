@@ -2,13 +2,21 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
+// Mismos campos que public/admin/config.yml. Lo obligatorio se exige en el formulario;
+// aquí, además, los valores por defecto para noticias anteriores a algún campo.
 const noticias = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/noticias' }),
   schema: z.object({
     title: z.string(),
     summary: z.string(),
+    category: z.enum(['press-release', 'statement']).optional(),
+    byline: z.string().default('Prensa Frente Amplio'),
     date: z.coerce.date(),
+    // Ruta que escribe Decap; el fichero está en src/assets/noticias/ (ver src/lib/news.ts).
     image: z.string().optional(),
+    image_alt: z.string().optional(),
+    image_caption: z.string().optional(),
+    featured: z.boolean().default(false),
   }),
 });
 

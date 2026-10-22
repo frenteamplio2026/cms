@@ -1,28 +1,96 @@
 ---
-import { getCollection, render } from 'astro:content';
-import { withBase } from '../../lib/url';
+import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { withBase } from '../../lib/url';
+import {
+  CATEGORIES, FULL_SIZES, altOf, captionOf, descriptionOf, formatDate, formatTime, getNoticias,
+  imagesOf, modifiedOf, modifiedText, slugOf, type Noticia,
+} from '../../lib/news';
 
 export async function getStaticPaths() {
-  const noticias = await getCollection('noticias');
-  return noticias.map((n) => ({ params: { slug: n.id }, props: { noticia: n } }));
+  const noticias = await getNoticias();
+  return noticias.map((n) => ({ params: { slug: slugOf(n) }, props: { noticia: n } }));
 }
 
-const { noticia } = Astro.props;
+const { noticia } = Astro.props as { noticia: Noticia };
 const { Content } = await render(noticia);
-const { title, summary, date, image } = noticia.data;
+const { title, summary, category, byline, date } = noticia.data;
+const modified = modifiedOf(noticia);
+const images = await imagesOf(noticia);
+const description = descriptionOf(noticia);
+const url = new URL(Astro.url.pathname, Astro.site).href;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'NewsArticle',
+  headline: title,
+  description,
+  ...(images && { image: [new URL(images.og.src, Astro.site).href, new URL(images.full.src, Astro.site).href] }),
+  datePublished: date.toISOString(),
+  dateModified: (modified ?? date).toISOString(),
+  ...(category && { articleSection: CATEGORIES[category] }),
+  inLanguage: 'es',
+  mainEntityOfPage: url,
+  author: { '@type': 'Organization', name: byline, url: 'https://frenteamplio.info/' },
+  publisher: { '@id': 'https://frenteamplio.info/#organization' },
+};
 ---
-<Base title={title} description={summary} image={image}>
-  <section class="news">
-    <article>
-      <time datetime={date.toISOString()}>
-        {date.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })}
-      </time>
+<Base
+  title={title}
+  description={description}
+  image={images?.og.src}
+  type="article"
+  published={date}
+  modified={modified}
+>
+  <Fragment slot="head">
+    {images && (
+      <link rel="preload" as="image" type="image/webp" imagesrcset={images.full.webp} imagesizes={FULL_SIZES}>
+    )}
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />
+  </Fragment>
+
+  <article class="news-shell" data-category={category}>
+    <header class="news-head">
+      {category && <p class="news-category">{CATEGORIES[category]}</p>}
       <h1>{title}</h1>
-      <p><strong>{summary}</strong></p>
-      {image && <img src={withBase(image)} alt="" />}
+      <p class="subtitle">{summary}</p>
+      <p class="news-byline">
+        <span class="news-byline-author">{byline}</span>{" · "}
+        <time datetime={date.toISOString()}>{formatDate(date)}, {formatTime(date)}</time>
+        {modified && (
+          <>
+            <br>
+            <time datetime={modified.toISOString()}>{modifiedText(date, modified)}</time>
+          </>
+        )}
+      </p>
+    </header>
+
+    {images && (
+      <figure class="news-figure">
+        <picture>
+          <source type="image/webp" srcset={images.full.webp} sizes={FULL_SIZES}>
+          <img
+            src={images.full.src}
+            srcset={images.full.jpg}
+            sizes={FULL_SIZES}
+            width={images.full.width}
+            height={images.full.height}
+            alt={altOf(noticia)}
+            fetchpriority="high"
+          >
+        </picture>
+        <figcaption>{captionOf(noticia)}</figcaption>
+      </figure>
+    )}
+
+    <div class="news-body">
       <Content />
-    </article>
-    <p><a href={withBase('/noticias/')}>← Todas las noticias</a></p>
-  </section>
+    </div>
+
+    <footer class="news-foot">
+      <a class="news-back" href={withBase('/noticias/')}>← Todas las noticias</a>
+    </footer>
+  </article>
 </Base>

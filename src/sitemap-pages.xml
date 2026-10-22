@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Páginas hechas a mano (las de public/ y la Home). Se editan aquí, a mano.
+  src/pages/sitemap.xml.ts publica este fichero en /sitemap.xml y le añade solas
+  el listado y las noticias.
+-->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://frenteamplio.info/</loc>

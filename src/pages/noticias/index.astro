@@ -1,25 +1,30 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { withBase } from '../../lib/url';
 import NewsCard from '../../components/NewsCard.vue';
+import { withBase } from '../../lib/url';
+import { CATEGORIES, altOf, formatDate, getNoticias, imagesOf, urlOf } from '../../lib/news';
 
-const noticias = (await getCollection('noticias')).sort(
-  (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
+const noticias = await Promise.all(
+  (await getNoticias()).map(async (n) => ({ n, images: await imagesOf(n) })),
 );
 ---
-<Base title="Noticias" description="Últimas noticias del Frente Amplio">
-  <section class="news">
-    <h1>Noticias</h1>
+<Base title="Noticias" description="Notas de prensa y comunicados del Frente Amplio.">
+  <section class="news-shell news-shell-wide">
+    <header class="news-list-head">
+      <h1>Noticias</h1>
+    </header>
     {noticias.length === 0 && <p>Todavía no hay noticias.</p>}
     <div class="news-grid">
-      {noticias.map((n) => (
+      {noticias.map(({ n, images }) => (
         <NewsCard
           title={n.data.title}
-          summary={n.data.summary}
-          href={withBase(`/noticias/${n.id}/`)}
+          href={withBase(urlOf(n))}
           date={n.data.date.toISOString()}
-          image={n.data.image && withBase(n.data.image)}
+          dateText={formatDate(n.data.date)}
+          category={n.data.category}
+          categoryLabel={n.data.category && CATEGORIES[n.data.category]}
+          thumb={images?.thumb}
+          alt={altOf(n)}
         />
       ))}
     </div>
