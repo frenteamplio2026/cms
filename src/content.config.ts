@@ -15,7 +15,7 @@ const noticias = defineCollection({
     // Ruta que escribe Decap; el fichero está en src/assets/noticias/ (ver src/lib/news.ts).
     image: z.string().optional(),
     image_alt: z.string().optional(),
-    image_caption: z.string().optional(),
+    image_caption: z.string().optional(), // obligatorio en /admin; opcional aquí por las noticias anteriores
     featured: z.boolean().default(false),
   }),
 });

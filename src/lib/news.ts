@@ -87,7 +87,8 @@ export function descriptionOf(n: Noticia): string {
 }
 
 export const altOf = (n: Noticia) => n.data.image_alt?.trim() || n.data.summary;
-export const captionOf = (n: Noticia) => n.data.image_caption?.trim() || n.data.summary;
+// El pie es obligatorio en /admin. Sin pie (noticias anteriores), no se muestra: repetir el resumen lo duplicaría.
+export const captionOf = (n: Noticia) => n.data.image_caption?.trim() || undefined;
 
 const FULL_WIDTHS = [800, 1600];
 export const FULL_SIZES = '(max-width: 992px) calc(100vw - 32px), 960px';

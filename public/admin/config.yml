@@ -47,7 +47,7 @@ collections:
       - { name: date, label: Fecha, widget: datetime, default: '' }
       - { name: image, label: Imagen, widget: image, required: false }
       - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.' }
-      - { name: image_caption, label: Pie de foto, widget: string, required: false, hint: 'Si lo dejas vacío, se usa el resumen.' }
+      - { name: image_caption, label: Pie de foto, widget: string, hint: 'Se muestra bajo la foto. Si la noticia no lleva foto, no se muestra.' }
       - { name: featured, label: Destacada, widget: boolean, default: false, required: false, hint: 'Aparece la primera en la página de inicio.' }
       - name: body
         label: Contenido
