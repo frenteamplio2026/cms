@@ -7,15 +7,15 @@ import { z } from 'astro/zod';
 const noticias = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/noticias' }),
   schema: z.object({
-    title: z.string(),
+    title: z.string().max(160),
     summary: z.string(),
     category: z.enum(['press-release', 'statement']).optional(),
     byline: z.string().default('Prensa Frente Amplio'),
     date: z.coerce.date(),
     // Ruta que escribe Decap; el fichero está en src/assets/noticias/ (ver src/lib/news.ts).
-    image: z.string().optional(),
+    image: z.string().optional(), // obligatoria en /admin; opcional aquí, y sin ella se usa og.jpg en redes
     image_alt: z.string().optional(),
-    image_caption: z.string().optional(),
+    image_caption: z.string().optional(), // obligatorio en /admin; opcional aquí por las noticias anteriores
     featured: z.boolean().default(false),
   }),
 });

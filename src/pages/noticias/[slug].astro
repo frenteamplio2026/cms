@@ -81,7 +81,7 @@ const jsonLd = {
             fetchpriority="high"
           >
         </picture>
-        <figcaption>{captionOf(noticia)}</figcaption>
+        {captionOf(noticia) && <figcaption>{captionOf(noticia)}</figcaption>}
       </figure>
     )}
 
