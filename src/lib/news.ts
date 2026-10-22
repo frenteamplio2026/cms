@@ -87,7 +87,7 @@ export function descriptionOf(n: Noticia): string {
 }
 
 export const altOf = (n: Noticia) => n.data.image_alt?.trim() || n.data.summary;
-// El pie es obligatorio en /admin. Sin pie (noticias anteriores), no se muestra: repetir el resumen lo duplicaría.
+// El pie es obligatorio en /admin. Si falta, no se muestra: repetir el resumen lo duplicaría.
 export const captionOf = (n: Noticia) => n.data.image_caption?.trim() || undefined;
 
 const FULL_WIDTHS = [800, 1600];
