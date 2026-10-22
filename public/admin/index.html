@@ -12,7 +12,7 @@
   <script>
     const STOPWORDS = new Set(('a al ante bajo con contra de del desde durante e el en entre es ha han hacia hasta ' +
       'la las le les lo los mas o para pero por que se segun sin sobre su sus tras u un una unas unos y ya').split(' '));
-    const MAX_WORDS = 8;
+    const MAX_WORDS = 10;
 
     function shortUrl(title) {
       const words = title.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().match(/[a-z0-9]+/g) || [];
