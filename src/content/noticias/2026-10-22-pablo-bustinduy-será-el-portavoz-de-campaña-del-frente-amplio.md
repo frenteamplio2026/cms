@@ -8,7 +8,7 @@ summary: El Frente Amplio avanza en su preparación para la próxima campaña
   ciudadanía, especialmente el derecho a la vivienda, la defensa de los
   salarios, las pensiones y los servicios públicos.
 date: 2026-10-22T13:19:00.000+02:00
-image: /uploads/noticias/puñollaves1.jpg
+image: /uploads/noticias/busty-acto.jpg
 ---
 El impulso colectivo que  llenó Madrid el pasado sábado no se detiene. Tras la multitudinaria presentación del Frente Amplio, la coalición  electoral avanza con el nombramiento de Pablo Bustinduy como portavoz de campaña.
 
