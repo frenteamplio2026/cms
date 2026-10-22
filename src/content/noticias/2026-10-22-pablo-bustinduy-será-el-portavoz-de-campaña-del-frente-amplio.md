@@ -2,7 +2,7 @@
 title: Pablo Bustinduy será el portavoz de campaña del Frente Amplio
 summary: Pablo Bustinduy en el acto de presentación del Frente Amplio.
 category: press-release
-byline: Prensa
+byline: Prensa Frente Amplio
 date: 2026-10-22T13:19:00.000+02:00
 image: /uploads/noticias/busty-acto.jpg
 ---
