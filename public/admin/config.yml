@@ -12,12 +12,9 @@ backend:
 publish_mode: simple
 locale: es
 site_url: https://frenteamplio.info
-# Las imágenes van a src/assets/ para que Astro las optimice. La ruta que se guarda en la
-# noticia solo sirve para encontrar el fichero por su nombre (ver src/lib/news.ts).
 media_folder: src/assets/noticias
 public_folder: /uploads/noticias
 
-# Nombres de fichero (y por tanto URLs) sin tildes ni ñ.
 slug:
   encoding: ascii
   clean_accents: true
@@ -30,8 +27,6 @@ collections:
     extension: md
     create: true
     delete: true
-    # El nombre del fichero es la URL: /noticias/<url>/. Se fija al crear la noticia.
-    # `url` lo calcula admin/index.html al guardar: las palabras clave del titular.
     slug: '{{fields.url}}'
     summary: "{{title}} · {{date}} · editado por {{updated_by | default('—')}}"
     sortable_fields: ['date', 'title']
@@ -60,7 +55,6 @@ collections:
       - name: body
         label: Contenido
         widget: markdown
-        # Sin h1 (el único h1 es el título), sin imágenes y sin modo Markdown, para no poder escribir "#" a mano.
         modes: [rich_text]
         buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list]
         editor_components: []
