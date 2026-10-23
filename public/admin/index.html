@@ -20,12 +20,24 @@
       return (useful.length >= 3 ? useful : words).slice(0, MAX_WORDS).join('-');
     }
 
+    // Decap solo pasa nombre y login al guardar; el email lo guarda Turbo en la sesión del navegador.
+    function sessionEmail() {
+      try {
+        const user = JSON.parse(localStorage.getItem('decap-cms-user')) || {};
+        return user.user_email || user.email || '';
+      } catch {
+        return '';
+      }
+    }
+
     CMS.registerEventListener({
       name: 'preSave',
       handler: ({ author, entry }) => {
         let data = entry.get('data');
         // Quién crea y quién edita por última vez: solo visible en /admin, la web no lee estos campos.
-        const who = author?.name || author?.login || '';
+        const name = author?.name || author?.login || '';
+        const email = sessionEmail();
+        const who = name && email && name !== email ? `${name} <${email}>` : name || email;
         if (entry.get('newRecord')) {
           if (!data.get('url')) data = data.set('url', shortUrl(data.get('title') || ''));
           if (who) data = data.set('created_by', who);
