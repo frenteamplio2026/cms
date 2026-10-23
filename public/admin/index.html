@@ -22,10 +22,16 @@
 
     CMS.registerEventListener({
       name: 'preSave',
-      handler: ({ entry }) => {
-        const data = entry.get('data');
-        if (!entry.get('newRecord') || data.get('url')) return data;
-        return data.set('url', shortUrl(data.get('title') || ''));
+      handler: ({ author, entry }) => {
+        let data = entry.get('data');
+        // Quién crea y quién edita por última vez: solo visible en /admin, la web no lee estos campos.
+        const who = author?.name || author?.login || '';
+        if (entry.get('newRecord')) {
+          if (!data.get('url')) data = data.set('url', shortUrl(data.get('title') || ''));
+          if (who) data = data.set('created_by', who);
+        }
+        if (who) data = data.set('updated_by', who);
+        return data;
       },
     });
   </script>
