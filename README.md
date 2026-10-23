@@ -37,6 +37,9 @@ Astro (Vue) + Decap CMS + GitHub Actions/Pages.
   Para que salga a la hora exacta: Actions › Deploy to GitHub Pages › Run workflow, a esa hora.
 - **Vista previa:** el panel de vista previa de `/admin` muestra el artículo con los estilos de la web
   (`/css/style.css` y `/admin/preview.css`, que sirve `src/styles/news.css`). Sin cabecera ni pie, y con la foto original.
+  Encima, la URL que tendrá la noticia: la del nombre del fichero o, si aún no se ha guardado, la que calculará
+  `shortUrl()` (si ya existe, Decap añadirá `-1`). El campo «URL» del formulario la muestra desde el primer guardado
+  (Decap no repinta un campo cuando cambia otro, así que antes de guardar no puede seguir al título).
 - La web solo muestra lo que no es borrador y tiene fecha anterior al build (`getNoticias()` en `src/lib/news.ts`).
   El despliegue fija esa hora en `PUBLICAR_HASTA`.
 
