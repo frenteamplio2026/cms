@@ -42,7 +42,6 @@ collections:
         hint: 'Máximo 160 caracteres. Lo más importante, en los primeros 60: es lo que se ve en Google.'
         pattern: ['^.{1,160}$', 'Máximo 160 caracteres']
       - { name: url, widget: hidden, required: false }
-      # Los rellena admin/index.html al guardar. No están en src/content.config.ts, así que no salen en la web.
       - { name: created_by, widget: hidden, required: false }
       - { name: updated_by, widget: hidden, required: false }
       - { name: summary, label: Resumen, widget: text, hint: 'Se muestra bajo el titular y al compartir la noticia en redes.' }

@@ -15,6 +15,9 @@ Astro (Vue) + Decap CMS + GitHub Actions/Pages.
 3. Copiar el UUID del sitio (pestaña Overview) en `turbo_site_id` de `public/admin/config.yml`.
 4. Los editores entran en `/admin` con "Login with Turbo" (cuenta de Turbo con acceso al sitio, no de GitHub).
    Los commits los hace la GitHub App de Turbo.
+5. Al guardar, `public/admin/index.html` rellena `created_by` y `updated_by` con «nombre <email>» de la sesión de Turbo
+   (Decap solo pasa el nombre; el email se lee de `decap-cms-user` en localStorage). Solo se ven en `/admin`:
+   no están en `src/content.config.ts`, así que la web no los lee. Lo que hay en `public/admin/` es público: sin comentarios ahí.
 
 ## Desarrollo
 
