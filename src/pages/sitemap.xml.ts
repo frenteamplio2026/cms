@@ -15,7 +15,9 @@ export const GET: APIRoute = async ({ site }) => {
       updated.map(({ n, lastmod }) => entry(urlOf(n), lastmod)).join('')
     : '';
 
-  return new Response(pages.replace('</urlset>', `${entries}</urlset>`), {
+  // Sin los comentarios de src/sitemap-pages.xml, que son para quien lo edita.
+  const manual = pages.replace(/<!--[\s\S]*?-->\n?/g, '');
+  return new Response(manual.replace('</urlset>', `${entries}</urlset>`), {
     headers: { 'Content-Type': 'application/xml; charset=utf-8' },
   });
 };
