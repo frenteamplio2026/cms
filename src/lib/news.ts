@@ -54,7 +54,16 @@ export function modifiedOf(n: Noticia): Date | undefined {
   }
 }
 
-/** Todas las noticias, de la más reciente a la más antigua. Falla si dos dan la misma URL. */
+/** Hasta cuándo se publica: la hora que fija el despliegue (PUBLICAR_HASTA, en segundos) o ahora. */
+function publishUntil(): Date {
+  const until = Number(process.env.PUBLICAR_HASTA);
+  return until ? new Date(until * 1000) : new Date();
+}
+
+/**
+ * Noticias publicadas (ni borradores ni con fecha futura), de la más reciente a la más antigua.
+ * Falla si dos noticias, publicadas o no, dan la misma URL: así se ve al crearlas y no al publicarse.
+ */
 export async function getNoticias(): Promise<Noticia[]> {
   const all = (await getCollection('noticias')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
   const seen = new Map<string, string>();
@@ -63,7 +72,8 @@ export async function getNoticias(): Promise<Noticia[]> {
     if (seen.has(slug)) throw new Error(`${n.filePath} y ${seen.get(slug)} tendrían la misma URL /noticias/${slug}/`);
     seen.set(slug, n.filePath!);
   }
-  return all;
+  const until = publishUntil();
+  return all.filter((n) => !n.data.draft && n.data.date <= until);
 }
 
 const dateFormat = new Intl.DateTimeFormat('es-ES', { timeZone: TZ, day: 'numeric', month: 'long', year: 'numeric' });

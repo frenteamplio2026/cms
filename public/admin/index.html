@@ -20,6 +20,20 @@
       return (useful.length >= 3 ? useful : words).slice(0, MAX_WORDS).join('-');
     }
 
+    const time = (value) => (value ? new Date(value).getTime() : NaN);
+    const isoString = (value) => (value instanceof Date ? value.toISOString() : String(value || ''));
+
+    function publishDate(data) {
+      const date = data.get('date');
+      if (data.get('draft')) return data.set('was_draft', isoString(date));
+      if (!data.get('was_draft')) return data.delete('was_draft');
+      const untouched = time(date) === time(data.get('was_draft'));
+      if (untouched && time(date) < Date.now()) {
+        data = data.set('date', new Date(Math.floor(Date.now() / 60000) * 60000).toISOString());
+      }
+      return data.delete('was_draft');
+    }
+
     function sessionEmail() {
       try {
         const user = JSON.parse(localStorage.getItem('decap-cms-user')) || {};
@@ -41,9 +55,48 @@
           if (who) data = data.set('created_by', who);
         }
         if (who) data = data.set('updated_by', who);
-        return data;
+        return publishDate(data);
       },
     });
+
+    const CATEGORIES = { 'press-release': 'Nota de prensa', statement: 'Comunicado' };
+    const TZ = 'Europe/Madrid';
+    const dateFormat = new Intl.DateTimeFormat('es-ES', { timeZone: TZ, day: 'numeric', month: 'long', year: 'numeric' });
+    const timeFormat = new Intl.DateTimeFormat('es-ES', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hour12: false });
+
+    CMS.registerPreviewStyle(new URL('../css/style.css?v=2', location.href).href);
+    CMS.registerPreviewStyle(new URL('preview.css', location.href).href);
+
+    const NoticiaPreview = createClass({
+      render() {
+        const { entry, widgetFor, getAsset } = this.props;
+        const data = entry.get('data');
+        const category = data.get('category');
+        const date = data.get('date') ? new Date(data.get('date')) : null;
+        const image = data.get('image');
+        const caption = (data.get('image_caption') || '').trim();
+        const alt = (data.get('image_alt') || '').trim() || data.get('summary');
+        return h('article', { className: 'news-shell', 'data-category': category },
+          h('header', { className: 'news-head' },
+            category && h('p', { className: 'news-category' }, CATEGORIES[category]),
+            h('h1', null, data.get('title')),
+            h('p', { className: 'subtitle' }, data.get('summary')),
+            h('p', { className: 'news-byline' },
+              h('span', { className: 'news-byline-author' }, data.get('byline')),
+              date && !isNaN(date) && ' · ',
+              date && !isNaN(date) && h('time', null, `${dateFormat.format(date)}, ${timeFormat.format(date)}h`),
+            ),
+          ),
+          image && h('figure', { className: 'news-figure' },
+            h('img', { src: String(getAsset(image)), alt }),
+            caption && h('figcaption', null, caption),
+          ),
+          h('div', { className: 'news-body' }, widgetFor('body')),
+        );
+      },
+    });
+
+    CMS.registerPreviewTemplate('noticias', NoticiaPreview);
   </script>
 </body>
 </html>

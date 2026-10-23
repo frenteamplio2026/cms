@@ -17,10 +17,15 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: write # activar y desactivar las comprobaciones de noticias programadas
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0 # para la «Última modificación» de las noticias (src/lib/news.ts)
+      # Misma hora para lo que publica el build y para calcular la próxima programada.
+      - run: echo "PUBLICAR_HASTA=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -30,6 +35,11 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Comprobaciones de noticias programadas
+        run: node scripts/programadas.mjs desplegado
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
 
   deploy:
     needs: build
