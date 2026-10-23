@@ -20,12 +20,28 @@
       return (useful.length >= 3 ? useful : words).slice(0, MAX_WORDS).join('-');
     }
 
+    function sessionEmail() {
+      try {
+        const user = JSON.parse(localStorage.getItem('decap-cms-user')) || {};
+        return user.user_email || user.email || '';
+      } catch {
+        return '';
+      }
+    }
+
     CMS.registerEventListener({
       name: 'preSave',
-      handler: ({ entry }) => {
-        const data = entry.get('data');
-        if (!entry.get('newRecord') || data.get('url')) return data;
-        return data.set('url', shortUrl(data.get('title') || ''));
+      handler: ({ author, entry }) => {
+        let data = entry.get('data');
+        const name = author?.name || author?.login || '';
+        const email = sessionEmail();
+        const who = name && email && name !== email ? `${name} <${email}>` : name || email;
+        if (entry.get('newRecord')) {
+          if (!data.get('url')) data = data.set('url', shortUrl(data.get('title') || ''));
+          if (who) data = data.set('created_by', who);
+        }
+        if (who) data = data.set('updated_by', who);
+        return data;
       },
     });
   </script>
