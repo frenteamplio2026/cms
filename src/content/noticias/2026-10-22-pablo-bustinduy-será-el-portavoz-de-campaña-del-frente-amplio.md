@@ -1,6 +1,6 @@
 ---
-title: Pablo Bustinduy será el portavoz de campaña del Frente Amplio
-updated_by: admin
+title: "Pablo Bustinduy será el portavoz de campaña del Frente Amplio "
+updated_by: admin <admin@frenteamplio.info>
 summary: El Frente Amplio avanza en su preparación para la próxima campaña
   electoral con el nombramiento de Pablo Bustinduy como portavoz, tras la
   multitudinaria presentación de la coalición en Madrid. El actual ministro de
