@@ -36,6 +36,8 @@ export const ORGANIZATION = {
     'https://x.com/Frente_Amplio_',
     'https://bsky.app/profile/frenteamplio.info',
     'https://www.youtube.com/@FrenteAmplioYa',
+    'https://whatsapp.com/channel/0029Vb9LywUFcow8dwKxpd25',
+    'https://t.me/elfrenteamplio',
     'https://es.wikipedia.org/wiki/Frente_Amplio_(Espa%C3%B1a)',
     'https://ca.wikipedia.org/wiki/Front_Ampli_(Espanya)',
     'https://gl.wikipedia.org/wiki/Frente_Amplio_(Espa%C3%B1a)',

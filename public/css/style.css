@@ -509,6 +509,12 @@ li {
   transform: scale(1.1);
 }
 
+@media (max-width: 420px) {
+  .site-footer .social {
+    gap: 12px;
+  }
+}
+
 @media (min-width: 768px) {
   .social li a svg {
     width: 30px;
