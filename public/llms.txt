@@ -1,6 +1,8 @@
 # Frente Amplio
 
-> Web oficial de la candidatura Frente Amplio (Front Ampli en catalán, Fronte Ampla en gallego, Fronte Zabala en euskera) para las elecciones generales del 29 de noviembre de 2026 (29N). Permite apoyar la candidatura, apuntarse como voluntario/a en la campaña y donar.
+> Web oficial de la candidatura Frente Amplio (Front Ampli en catalán, Fronte Ampla en gallego, Fronte Zabala en euskera) para las elecciones generales del 29 de noviembre de 2026 (29N) en España. Permite apoyar la candidatura, apuntarse como voluntario/a en la campaña y donar.
+
+Frente Amplio es una coalición electoral en España. No confundir con el Frente Amplio de Uruguay, Chile, Costa Rica, Perú, República Dominicana o Colombia.
 
 La web está disponible en castellano, catalán, gallego y euskera. El lema de la campaña es «Es la hora del Frente Amplio».
 
@@ -10,6 +12,7 @@ La web está disponible en castellano, catalán, gallego y euskera. El lema de l
 - [Front Ampli (català)](https://frenteamplio.info/cat/): versió en català
 - [Fronte Ampla (galego)](https://frenteamplio.info/gal/): versión en galego
 - [Fronte Zabala (euskara)](https://frenteamplio.info/eu/): euskarazko bertsioa
+- [Noticias](https://frenteamplio.info/noticias/): notas de prensa y comunicados, también como [RSS](https://frenteamplio.info/feed.xml)
 - [Donaciones](https://cause.lundadonate.org/frenteamplio/donar): plataforma de donaciones a la campaña
 
 ## Partidos de la coalición
@@ -19,10 +22,6 @@ La web está disponible en castellano, catalán, gallego y euskera. El lema de l
 - [Catalunya en Comú](https://comuns.cat/)
 - [Más Madrid](https://masmadrid.org/)
 
-## Más información
-
-- [Frente Amplio en Wikipedia](https://es.wikipedia.org/wiki/Frente_Amplio_(Espa%C3%B1a))
-
 ## Redes sociales
 
 - [Instagram](https://www.instagram.com/elfrenteamplio/)
@@ -30,6 +29,12 @@ La web está disponible en castellano, catalán, gallego y euskera. El lema de l
 - [X](https://x.com/Frente_Amplio_)
 - [Bluesky](https://bsky.app/profile/frenteamplio.info)
 - [Facebook](https://www.facebook.com/people/Frente-Amplio/61595389439288/)
+- [YouTube](https://www.youtube.com/@FrenteAmplioYa)
+
+## Más información
+
+- [Wikipedia](https://es.wikipedia.org/wiki/Frente_Amplio_(Espa%C3%B1a))
+- [Wikidata](https://www.wikidata.org/wiki/Q138573554)
 
 ## Optional
 
