@@ -102,6 +102,28 @@
 
     CMS.registerWidget('noticia-url', UrlControl, () => null);
 
+    const fileName = (path) => (path ? String(path).split('/').pop() : path);
+    const ImageWidget = CMS.getWidget('image');
+
+    const ImageControl = createClass({
+      componentWillUnmount() {
+        clearTimeout(this.retry);
+      },
+      getAsset(path, field) {
+        const asset = this.props.getAsset(fileName(path), field);
+        if (asset && asset.path === 'empty.svg') {
+          clearTimeout(this.retry);
+          this.retry = setTimeout(() => this.forceUpdate(), 300);
+        }
+        return asset;
+      },
+      render() {
+        return h(ImageWidget.control, { ...this.props, getAsset: (path, field) => this.getAsset(path, field) });
+      },
+    });
+
+    CMS.registerWidget('noticia-image', ImageControl, ImageWidget.preview);
+
     const NoticiaPreview = createClass({
       render() {
         const { entry, widgetFor, getAsset } = this.props;
@@ -129,7 +151,7 @@
             ),
           ),
           image && h('figure', { className: 'news-figure' },
-            h('img', { src: String(getAsset(image)), alt }),
+            h('img', { src: String(getAsset(fileName(image))), alt }),
             caption && h('figcaption', null, caption),
           ),
           h('div', { className: 'news-body' }, widgetFor('body')),
