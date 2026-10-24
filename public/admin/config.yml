@@ -28,17 +28,20 @@ collections:
     create: true
     delete: true
     slug: '{{fields.url}}'
-    summary: "{{title}} · {{date}} · editado por {{updated_by | default('—')}}"
+    summary: "{{draft | ternary('BORRADOR · ', '')}}{{title}} · {{date}} · editado por {{updated_by | default('—')}}"
     sortable_fields: ['date', 'title']
+    view_filters:
+      - { label: Borradores, field: draft, pattern: true }
     fields:
+      - { name: url, label: URL, widget: noticia-url, required: false, hint: 'Se fija al crear la noticia y no cambia aunque se edite el título.' }
       - name: title
         label: Título
         widget: string
         hint: 'Máximo 160 caracteres. Lo más importante, en los primeros 60: es lo que se ve en Google.'
         pattern: ['^.{1,160}$', 'Máximo 160 caracteres']
-      - { name: url, widget: hidden, required: false }
       - { name: created_by, widget: hidden, required: false }
       - { name: updated_by, widget: hidden, required: false }
+      - { name: was_draft, widget: hidden, required: false }
       - { name: summary, label: Resumen, widget: text, hint: 'Se muestra bajo el titular y al compartir la noticia en redes.' }
       - name: category
         label: Categoría
@@ -47,7 +50,8 @@ collections:
           - { label: Nota de prensa, value: press-release }
           - { label: Comunicado, value: statement }
       - { name: byline, label: Firma, widget: string, default: 'Prensa Frente Amplio' }
-      - { name: date, label: Fecha, widget: datetime, default: '' }
+      - { name: date, label: Fecha, widget: datetime, default: '', hint: 'Fecha y hora de publicación. Si es futura, la noticia se publicará sola a esa hora, con hasta 25 minutos de retraso.' }
+      - { name: draft, label: Borrador, widget: boolean, default: false, required: false, hint: 'No se publica mientras esté marcada. Al desmarcarla, si no has cambiado la fecha y ya ha pasado, se pone la de ese momento.' }
       - { name: image, label: Imagen, widget: image, hint: 'Mínimo 1600 px de ancho para que se vea nítida.' }
       - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.' }
       - { name: image_caption, label: Pie de foto, widget: string, hint: 'Se muestra bajo la foto. Puedes añadir el crédito: «… · Foto: Nombre Apellido».' }

@@ -1,0 +1,29 @@
+name: Noticias programadas (cada hora)
+
+# Cada hora de 7:17 a 0:17 en verano y de 6:17 a 23:17 en invierno (el cron va en UTC).
+# Solo está activo mientras hay noticias programadas: lo activa y desactiva scripts/programadas.mjs.
+on:
+  schedule:
+    - cron: '17 5-22 * * *' # mismas horas que LEJOS en scripts/programadas.mjs
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: programadas
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            src/content/noticias
+            scripts
+      - run: node scripts/programadas.mjs comprobar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

@@ -28,6 +28,33 @@ Astro (Vue) + Decap CMS + GitHub Actions/Pages.
   `admin/index.html` al guardar: las palabras clave del titular.
 - Contenido: sin h1 (el único h1 es el título), sin imágenes y sin modo Markdown, para no poder escribir "#" a mano.
 
+## Borradores y noticias programadas
+
+- **Borrador:** no se publica mientras la casilla esté marcada. En `/admin` el listado los marca con «BORRADOR ·» y
+  tiene el filtro «Borradores». Al desmarcarla, si la fecha ya ha pasado y no se ha cambiado desde el último guardado
+  como borrador, `admin/index.html` pone la de ese momento (el campo oculto `was_draft` guarda la fecha del borrador).
+- **Programada:** una noticia con fecha futura no se publica hasta esa hora. Sale sola con 10-25 minutos de retraso.
+  Para que salga a la hora exacta: Actions › Deploy to GitHub Pages › Run workflow, a esa hora.
+- **Vista previa:** el panel de vista previa de `/admin` muestra el artículo con los estilos de la web
+  (`/css/style.css` y `/admin/preview.css`, que sirve `src/styles/news.css`). Sin cabecera ni pie, y con la foto original.
+  Encima, la URL que tendrá la noticia: la del nombre del fichero o, si aún no se ha guardado, la que calculará
+  `shortUrl()` (si ya existe, Decap añadirá `-1`). El campo «URL» del formulario la muestra desde el primer guardado
+  (Decap no repinta un campo cuando cambia otro, así que antes de guardar no puede seguir al título).
+- La web solo muestra lo que no es borrador y tiene fecha anterior al build (`getNoticias()` en `src/lib/news.ts`).
+  El despliegue fija esa hora en `PUBLICAR_HASTA`.
+
+Cómo salen solas, gastando minutos de Actions solo mientras hay algo programado (`scripts/programadas.mjs`):
+
+- Tras cada build, `deploy.yml` mira la próxima noticia programada y activa o desactiva dos workflows:
+  - `programadas-lejos.yml`: cada hora a las :17, de 5 a 22 UTC (7:17-0:17 en verano, 6:17-23:17 en invierno).
+    Activo mientras haya algo programado. Si se cambian las horas, hay que cambiarlas también en `LEJOS` del script.
+  - `programadas-cerca.yml`: cada 10 minutos, a cualquier hora. Activo cuando la próxima sale antes de la siguiente
+    ejecución de `programadas-lejos` (con 15 minutos de margen). Así también salen a su hora las de madrugada.
+- Los dos ejecutan `comprobar`: si alguna noticia tiene fecha posterior al último despliegue correcto y ya ha llegado
+  su hora, lanzan `deploy.yml` (salvo que ya haya uno en marcha). Si no, ajustan qué workflow queda activo.
+- Todo con el `GITHUB_TOKEN` (`actions: write`), sin tokens ni servicios externos. En Actions se ve si están
+  activos (un workflow desactivado aparece como *disabled*).
+
 ## Desarrollo
 
 ```
