@@ -63,6 +63,20 @@ Cómo salen solas, gastando minutos de Actions solo mientras hay algo programado
 - Todo con el `GITHUB_TOKEN` (`actions: write`), sin tokens ni servicios externos. En Actions se ve si están
   activos (un workflow desactivado aparece como *disabled*).
 
+## SEO e IA
+
+- **Datos de la coalición (JSON-LD):** en `src/lib/organization.ts`, para la portada en castellano y las noticias.
+  Las portadas de `public/cat/`, `public/gal/` y `public/eu/` son HTML estático y llevan una copia: si cambia
+  uno, hay que cambiar los cuatro. `npm run build` termina con `scripts/comprobar-jsonld.mjs`, que falla si la
+  coalición no es idéntica en las cuatro portadas y en las noticias. El lema y la descripción van en los cuatro
+  idiomas, cada uno con su `@language`, para que la coalición sea la misma en todas las páginas.
+- **`public/llms.txt`:** escrito a mano. Si cambian los partidos, las redes o las páginas principales, hay que
+  cambiarlo también, igual que `sameAs` en el JSON-LD.
+- **RSS:** `/feed.xml` (`src/pages/feed.xml.ts`), con las mismas noticias que el listado.
+- **IndexNow:** tras el build, `scripts/indexnow.mjs` compara el `/sitemap.xml` publicado con el nuevo. Tras
+  publicar, el job de deploy avisa a `api.indexnow.org` de las URL nuevas, cambiadas o eliminadas. La clave es
+  pública por diseño (`public/<clave>.txt`, la misma que en el script). Si algo falla, el despliegue sigue.
+
 ## Desarrollo
 
 ```

@@ -20,6 +20,8 @@ jobs:
     permissions:
       contents: read
       actions: write # activar y desactivar las comprobaciones de noticias programadas
+    outputs:
+      indexnow: ${{ steps.indexnow.outputs.body }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,6 +34,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      - name: Cambios para IndexNow
+        id: indexnow
+        continue-on-error: true
+        run: node scripts/indexnow.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -50,3 +56,11 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Aviso a IndexNow
+        if: needs.build.outputs.indexnow != ''
+        continue-on-error: true
+        env:
+          BODY: ${{ needs.build.outputs.indexnow }}
+        run: >-
+          curl -sS --fail-with-body --max-time 30 -X POST https://api.indexnow.org/indexnow
+          -H "Content-Type: application/json; charset=utf-8" -d "$BODY"

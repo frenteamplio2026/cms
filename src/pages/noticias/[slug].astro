@@ -4,8 +4,9 @@ import Base from '../../layouts/Base.astro';
 import { withBase } from '../../lib/url';
 import {
   CATEGORIES, FULL_SIZES, altOf, captionOf, descriptionOf, formatDate, formatTime, getNoticias,
-  imagesOf, modifiedOf, modifiedText, slugOf, type Noticia,
+  imagesOf, modifiedOf, modifiedText, slugOf, urlOf, type Noticia,
 } from '../../lib/news';
+import { ORGANIZATION, ORGANIZATION_ID, breadcrumbs, jsonLd } from '../../lib/organization';
 
 export async function getStaticPaths() {
   const noticias = await getNoticias();
@@ -20,8 +21,7 @@ const images = await imagesOf(noticia);
 const description = descriptionOf(noticia);
 const url = new URL(Astro.url.pathname, Astro.site).href;
 
-const jsonLd = {
-  '@context': 'https://schema.org',
+const article = {
   '@type': 'NewsArticle',
   headline: title,
   description,
@@ -32,7 +32,11 @@ const jsonLd = {
   inLanguage: 'es',
   mainEntityOfPage: url,
   author: { '@type': 'Organization', name: byline, url: 'https://frenteamplio.info/' },
-  publisher: { '@id': 'https://frenteamplio.info/#organization' },
+  publisher: { '@id': ORGANIZATION_ID },
+};
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [article, breadcrumbs([['Inicio', '/'], ['Noticias', '/noticias/'], [title, urlOf(noticia)]]), ORGANIZATION],
 };
 ---
 <Base
@@ -47,7 +51,7 @@ const jsonLd = {
     {images && (
       <link rel="preload" as="image" type="image/webp" imagesrcset={images.full.webp} imagesizes={FULL_SIZES}>
     )}
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />
+    <script type="application/ld+json" set:html={jsonLd(graph)} />
   </Fragment>
 
   <article class="news-shell" data-category={category}>

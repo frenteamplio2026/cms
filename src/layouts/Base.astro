@@ -27,6 +27,7 @@ const ogImage = new URL(withBase(image), Astro.site).href;
   <title>{fullTitle}</title>
   <meta name="description" content={description}>
   <link rel="canonical" href={url}>
+  <link rel="alternate" type="application/rss+xml" title="Noticias – Frente Amplio" href={withBase('/feed.xml')}>
 
   <!-- Open Graph -->
   <meta property="og:title" content={title}>
