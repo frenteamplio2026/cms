@@ -28,6 +28,14 @@ Astro (Vue) + Decap CMS + GitHub Actions/Pages.
   `admin/index.html` al guardar: las palabras clave del titular.
 - Contenido: sin h1 (el único h1 es el título), sin imágenes y sin modo Markdown, para no poder escribir "#" a mano.
 
+## Fotos en /admin
+
+Las noticias guardan la foto como `/uploads/noticias/<fichero>` (`public_folder`), pero el fichero está en
+`src/assets/noticias` y esa URL no existe en la web. Decap toma toda ruta que empieza por `/` como URL pública,
+así que la miniatura del campo y la vista previa piden la foto por su nombre (`noticia-image` en `admin/index.html`),
+y Decap la busca en `media_folder`, en el repo. Mientras la descarga devuelve una imagen vacía (`empty.svg`)
+y el campo vuelve a pedirla.
+
 ## Borradores y noticias programadas
 
 - **Borrador:** no se publica mientras la casilla esté marcada. En `/admin` el listado los marca con «BORRADOR ·» y
