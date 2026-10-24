@@ -1,21 +1,19 @@
-// Tras el build: la coalición tiene que ser idéntica en el JSON-LD de las portadas y de las noticias
-// (src/lib/organization.ts y sus copias en public/cat/, public/gal/ y public/eu/). Ver README.
+// Tras el build, en cada página indexable de dist/ (las que no llevan noindex):
+// - la coalición y el sitio (WebSite) están en su JSON-LD e idénticos a los de la portada
+//   (src/lib/organization.ts y sus copias en el HTML estático de public/). Ver README.
+// - todo @id al que se hace referencia está definido en la propia página.
 //
 //   node scripts/comprobar-jsonld.mjs [dist]
 
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 
 const DIST = process.argv[2] || 'dist';
-const ID = 'https://frenteamplio.info/#organization';
+const SHARED = ['https://frenteamplio.info/#organization', 'https://frenteamplio.info/#website'];
 
-const pages = [
-  'index.html', 'cat/index.html', 'gal/index.html', 'eu/index.html',
-  ...(existsSync(`${DIST}/noticias`)
-    ? readdirSync(`${DIST}/noticias`, { withFileTypes: true })
-        .filter((d) => d.isDirectory())
-        .map((d) => `noticias/${d.name}/index.html`)
-    : []),
-];
+const pages = readdirSync(DIST, { recursive: true })
+  .filter((f) => f.endsWith('.html') && !f.startsWith('admin/'))
+  .filter((f) => !/<meta name="robots" content="noindex/.test(readFileSync(`${DIST}/${f}`, 'utf8')))
+  .sort((a, b) => (a === 'index.html' ? -1 : b === 'index.html' ? 1 : a.localeCompare(b)));
 
 /** Mismo JSON con las claves ordenadas, para comparar sin depender del orden. */
 const canonical = (v) =>
@@ -23,31 +21,47 @@ const canonical = (v) =>
   : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).sort().map((k) => [k, canonical(v[k])]))
   : v;
 
-function organizationOf(page) {
+function nodesOf(page) {
   const html = readFileSync(`${DIST}/${page}`, 'utf8');
-  const blocks = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)];
-  const nodes = blocks.flatMap(([, json]) => {
+  return [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap(([, json]) => {
     const data = JSON.parse(json);
     return data['@graph'] ?? [data];
   });
-  return nodes.find((n) => n['@id'] === ID && n.name);
 }
 
-const [first, ...rest] = pages;
-const reference = organizationOf(first);
-if (!reference) {
-  console.error(`${first} no tiene la coalición (${ID}) en su JSON-LD.`);
-  process.exit(1);
+/** @id a los que se hace referencia ({"@id": …} sin más campos) dentro de los nodos. */
+function references(value, found = new Set()) {
+  if (Array.isArray(value)) value.forEach((v) => references(v, found));
+  else if (value && typeof value === 'object') {
+    if (value['@id'] && Object.keys(value).length === 1) found.add(value['@id']);
+    Object.values(value).forEach((v) => references(v, found));
+  }
+  return found;
 }
-const expected = JSON.stringify(canonical(reference));
-const wrong = rest.filter((page) => {
-  const org = organizationOf(page);
-  return !org || JSON.stringify(canonical(org)) !== expected;
-});
 
-if (wrong.length) {
-  console.error(`La coalición del JSON-LD no coincide con la de ${first} (src/lib/organization.ts) en:`);
-  for (const page of wrong) console.error(`  - ${page}`);
+const errors = [];
+const expected = new Map();
+for (const page of pages) {
+  const nodes = nodesOf(page);
+  const defined = new Map(nodes.filter((n) => n['@id']).map((n) => [n['@id'], n]));
+  for (const id of SHARED) {
+    const node = defined.get(id);
+    if (!node) {
+      errors.push(`${page}: falta ${id}`);
+      continue;
+    }
+    const json = JSON.stringify(canonical(node));
+    if (!expected.has(id)) expected.set(id, json);
+    else if (expected.get(id) !== json) errors.push(`${page}: ${id} no coincide con el de ${pages[0]}`);
+  }
+  for (const id of references(nodes)) {
+    if (!defined.has(id)) errors.push(`${page}: hace referencia a ${id}, que no está en la página`);
+  }
+}
+
+if (errors.length) {
+  console.error('JSON-LD con errores (los datos compartidos salen de src/lib/organization.ts):');
+  for (const e of errors) console.error(`  - ${e}`);
   process.exit(1);
 }
-console.log(`JSON-LD: la coalición coincide en ${pages.length} páginas.`);
+console.log(`JSON-LD: la coalición y el sitio coinciden en ${pages.length} páginas, sin referencias sueltas.`);
