@@ -76,6 +76,9 @@ Cómo salen solas, gastando minutos de Actions solo mientras hay algo programado
 - **IndexNow:** tras el build, `scripts/indexnow.mjs` compara el `/sitemap.xml` publicado con el nuevo. Tras
   publicar, el job de deploy avisa a `api.indexnow.org` de las URL nuevas, cambiadas o eliminadas. La clave es
   pública por diseño (`public/<clave>.txt`, la misma que en el script). Si algo falla, el despliegue sigue.
+- **Páginas hechas a mano** (portadas, aviso legal, privacidad y cookies): al cambiar su contenido, hay que poner
+  la fecha del día en su `lastmod` de `src/sitemap-pages.xml`. Si no, ni el sitemap ni IndexNow lo reflejan.
+  Las noticias no hace falta: su fecha sale sola.
 
 ## Desarrollo
 

@@ -7,7 +7,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://frenteamplio.info/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-10-24</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/"/>
     <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/"/>
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://frenteamplio.info/cat/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-10-24</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/"/>
     <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/"/>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://frenteamplio.info/gal/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-10-24</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/"/>
     <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://frenteamplio.info/eu/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-10-24</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/"/>
     <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/"/>
@@ -43,14 +43,14 @@
   </url>
   <url>
     <loc>https://frenteamplio.info/legal.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-10-24</lastmod>
   </url>
   <url>
     <loc>https://frenteamplio.info/privacidad.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-10-24</lastmod>
   </url>
   <url>
     <loc>https://frenteamplio.info/cookies.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-10-24</lastmod>
   </url>
 </urlset>
