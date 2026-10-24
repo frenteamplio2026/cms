@@ -42,6 +42,7 @@ jobs:
         with:
           path: dist
       - name: Comprobaciones de noticias programadas
+        continue-on-error: true # si falla, la web se publica igual
         run: node scripts/programadas.mjs desplegado
         env:
           GH_TOKEN: ${{ github.token }}

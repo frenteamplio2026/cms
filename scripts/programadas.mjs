@@ -50,7 +50,11 @@ function state(now) {
 
 const api = (...args) => execFileSync('gh', ['api', ...args], { encoding: 'utf8' });
 const repo = () => `repos/${process.env.GH_REPO}/actions/workflows`;
-const toggle = (workflow, on) => api('-X', 'PUT', `${repo()}/${workflow}/${on ? 'enable' : 'disable'}`);
+// GitHub da error al desactivar un workflow que ya está desactivado: solo se cambia si hace falta.
+function toggle(workflow, on) {
+  const active = JSON.parse(api(`${repo()}/${workflow}`)).state === 'active';
+  if (active !== on) api('-X', 'PUT', `${repo()}/${workflow}/${on ? 'enable' : 'disable'}`);
+}
 
 function apply({ state, next }) {
   toggle('programadas-lejos.yml', state !== 'ninguna');
