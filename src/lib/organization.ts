@@ -20,6 +20,12 @@ export const ORGANIZATION = {
     gl: 'Coalición electoral en España',
     eu: 'Hauteskunde-koalizioa Espainian',
   }),
+  description: inLanguages({
+    es: 'Coalición electoral que se presenta a las elecciones generales del 29 de noviembre de 2026 (29N) en España.',
+    ca: 'Coalició electoral que es presenta a les eleccions generals del 29 de novembre de 2026 (29N) a Espanya.',
+    gl: 'Coalición electoral que se presenta ás eleccións xerais do 29 de novembro de 2026 (29N) en España.',
+    eu: 'Espainiako 2026ko azaroaren 29ko (29N) hauteskunde orokorretara aurkezten den hauteskunde-koalizioa.',
+  }),
   // El lema, como en el h1 de cada portada.
   slogan: inLanguages({
     es: 'Es la hora del Frente Amplio',
@@ -52,6 +58,7 @@ export const ORGANIZATION = {
     { '@type': 'PoliticalParty', name: 'Catalunya en Comú', url: 'https://comuns.cat/', sameAs: 'https://www.wikidata.org/wiki/Q28043093' },
     { '@type': 'PoliticalParty', name: 'Más Madrid', url: 'https://masmadrid.org/', sameAs: 'https://www.wikidata.org/wiki/Q59986766' },
   ],
+  potentialAction: { '@type': 'DonateAction', target: 'https://cause.lundadonate.org/frenteamplio/donar' },
 };
 
 export const WEBSITE = {

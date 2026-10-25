@@ -31,7 +31,10 @@ const article = {
   ...(category && { articleSection: CATEGORIES[category] }),
   inLanguage: 'es',
   mainEntityOfPage: { '@id': `${url}#webpage` },
-  author: { '@type': 'Organization', name: byline, url: 'https://frenteamplio.info/' },
+  // La firma es la coalición o un equipo suyo, como «Prensa Frente Amplio».
+  author: byline === ORGANIZATION.name
+    ? { '@id': ORGANIZATION_ID }
+    : { '@type': 'Organization', name: byline, parentOrganization: { '@id': ORGANIZATION_ID } },
   publisher: { '@id': ORGANIZATION_ID },
 };
 const graph = {
