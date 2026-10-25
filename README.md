@@ -65,11 +65,14 @@ Cómo salen solas, gastando minutos de Actions solo mientras hay algo programado
 
 ## SEO e IA
 
-- **Datos de la coalición (JSON-LD):** en `src/lib/organization.ts`, para la portada en castellano y las noticias.
-  Las portadas de `public/cat/`, `public/gal/` y `public/eu/` son HTML estático y llevan una copia: si cambia
-  uno, hay que cambiar los cuatro. `npm run build` termina con `scripts/comprobar-jsonld.mjs`, que falla si la
-  coalición no es idéntica en las cuatro portadas y en las noticias. El lema y la descripción van en los cuatro
-  idiomas, cada uno con su `@language`, para que la coalición sea la misma en todas las páginas.
+- **Datos estructurados (JSON-LD):** la coalición y el sitio (`WebSite`) están en `src/lib/organization.ts`, junto con
+  `webPage()` y `breadcrumbs()`, que usan la portada en castellano, el listado y las noticias. Las páginas estáticas
+  (portadas de `public/cat/`, `public/gal/` y `public/eu/`, `legal.html`, `privacidad.html` y `cookies.html`) llevan
+  una copia: si cambia uno, hay que cambiarlos todos. `npm run build` termina con `scripts/comprobar-jsonld.mjs`,
+  que falla si en alguna página indexable falta la coalición o el sitio, no coinciden con los de la portada o hay
+  un `@id` al que se hace referencia sin definirlo. El lema y la descripción van en los cuatro idiomas, cada uno con
+  su `@language`, para que la coalición sea la misma en todas las páginas. En privacidad y cookies, `dateModified`
+  es la fecha de actualización que dice el texto: si cambia el texto, hay que cambiarla.
 - **`public/llms.txt`:** escrito a mano. Si cambian los partidos, las redes o las páginas principales, hay que
   cambiarlo también, igual que `sameAs` en el JSON-LD.
 - **RSS:** `/feed.xml` (`src/pages/feed.xml.ts`), con las mismas noticias que el listado.

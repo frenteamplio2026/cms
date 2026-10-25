@@ -6,7 +6,7 @@ import {
   CATEGORIES, FULL_SIZES, altOf, captionOf, descriptionOf, formatDate, formatTime, getNoticias,
   imagesOf, modifiedOf, modifiedText, slugOf, urlOf, type Noticia,
 } from '../../lib/news';
-import { ORGANIZATION, ORGANIZATION_ID, breadcrumbs, jsonLd } from '../../lib/organization';
+import { ORGANIZATION, ORGANIZATION_ID, WEBSITE, breadcrumbs, jsonLd, webPage } from '../../lib/organization';
 
 export async function getStaticPaths() {
   const noticias = await getNoticias();
@@ -30,13 +30,27 @@ const article = {
   dateModified: (modified ?? date).toISOString(),
   ...(category && { articleSection: CATEGORIES[category] }),
   inLanguage: 'es',
-  mainEntityOfPage: url,
-  author: { '@type': 'Organization', name: byline, url: 'https://frenteamplio.info/' },
+  mainEntityOfPage: { '@id': `${url}#webpage` },
+  // La firma es la coalición o un equipo suyo, como «Prensa Frente Amplio».
+  author: byline === ORGANIZATION.name
+    ? { '@id': ORGANIZATION_ID }
+    : { '@type': 'Organization', name: byline, parentOrganization: { '@id': ORGANIZATION_ID } },
   publisher: { '@id': ORGANIZATION_ID },
 };
 const graph = {
   '@context': 'https://schema.org',
-  '@graph': [article, breadcrumbs([['Inicio', '/'], ['Noticias', '/noticias/'], [title, urlOf(noticia)]]), ORGANIZATION],
+  '@graph': [
+    webPage(urlOf(noticia), {
+      name: title,
+      description,
+      datePublished: date.toISOString(),
+      dateModified: (modified ?? date).toISOString(),
+    }),
+    article,
+    breadcrumbs([['Inicio', '/'], ['Noticias', '/noticias/'], [title, urlOf(noticia)]]),
+    WEBSITE,
+    ORGANIZATION,
+  ],
 };
 ---
 <Base

@@ -2,20 +2,13 @@
 // Home de castellano. Es public/index.html movida tal cual, más la sección de noticias.
 // Los <script> y <style> llevan is:inline para que Astro los deje como están.
 import NewsHome from '../components/NewsHome.astro';
-import { ORGANIZATION, ORGANIZATION_ID, SITE, jsonLd } from '../lib/organization';
+import { ORGANIZATION, ORGANIZATION_ID, SITE, WEBSITE, WEBSITE_ID, jsonLd } from '../lib/organization';
 
 const homeJsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     ORGANIZATION,
-    {
-      '@type': 'WebSite',
-      '@id': `${SITE}#website`,
-      url: SITE,
-      name: 'Frente Amplio',
-      publisher: { '@id': ORGANIZATION_ID },
-      inLanguage: ['es', 'ca', 'gl', 'eu'],
-    },
+    WEBSITE,
     {
       '@type': 'WebPage',
       '@id': `${SITE}#webpage`,
@@ -23,7 +16,7 @@ const homeJsonLd = {
       name: 'Frente Amplio – Elecciones generales 29N',
       description: 'Es la hora del Frente Amplio para las elecciones generales del 29N',
       inLanguage: 'es',
-      isPartOf: { '@id': `${SITE}#website` },
+      isPartOf: { '@id': WEBSITE_ID },
       about: { '@id': ORGANIZATION_ID },
       primaryImageOfPage: `${SITE}img/og.jpg`,
     },

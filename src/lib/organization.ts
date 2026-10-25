@@ -1,7 +1,9 @@
-// Datos de la coalición para el JSON-LD. Las portadas de public/cat/, public/gal/ y public/eu/
-// llevan una copia: si cambia aquí, hay que cambiarla allí (scripts/comprobar-jsonld.mjs lo comprueba).
+// Datos de la coalición y del sitio para el JSON-LD. Las páginas estáticas de public/ (portadas de
+// cat/, gal/ y eu/, aviso legal, privacidad y cookies) llevan una copia: si cambia aquí, hay que
+// cambiarla allí (scripts/comprobar-jsonld.mjs lo comprueba).
 export const SITE = 'https://frenteamplio.info/';
 export const ORGANIZATION_ID = `${SITE}#organization`;
+export const WEBSITE_ID = `${SITE}#website`;
 
 /** Un mismo texto en cada idioma de la web, como valores JSON-LD con su idioma. */
 const inLanguages = (texts: Record<string, string>) =>
@@ -17,6 +19,12 @@ export const ORGANIZATION = {
     ca: 'Coalició electoral a Espanya',
     gl: 'Coalición electoral en España',
     eu: 'Hauteskunde-koalizioa Espainian',
+  }),
+  description: inLanguages({
+    es: 'Coalición electoral que se presenta a las elecciones generales del 29 de noviembre de 2026 (29N) en España.',
+    ca: 'Coalició electoral que es presenta a les eleccions generals del 29 de novembre de 2026 (29N) a Espanya.',
+    gl: 'Coalición electoral que se presenta ás eleccións xerais do 29 de novembro de 2026 (29N) en España.',
+    eu: 'Espainiako 2026ko azaroaren 29ko (29N) hauteskunde orokorretara aurkezten den hauteskunde-koalizioa.',
   }),
   // El lema, como en el h1 de cada portada.
   slogan: inLanguages({
@@ -50,15 +58,41 @@ export const ORGANIZATION = {
     { '@type': 'PoliticalParty', name: 'Catalunya en Comú', url: 'https://comuns.cat/', sameAs: 'https://www.wikidata.org/wiki/Q28043093' },
     { '@type': 'PoliticalParty', name: 'Más Madrid', url: 'https://masmadrid.org/', sameAs: 'https://www.wikidata.org/wiki/Q59986766' },
   ],
+  potentialAction: { '@type': 'DonateAction', target: 'https://cause.lundadonate.org/frenteamplio/donar' },
 };
+
+export const WEBSITE = {
+  '@type': 'WebSite',
+  '@id': WEBSITE_ID,
+  url: SITE,
+  name: 'Frente Amplio',
+  publisher: { '@id': ORGANIZATION_ID },
+  inLanguage: ['es', 'ca', 'gl', 'eu'],
+};
+
+/** Página en castellano dentro del sitio, sobre la coalición, con sus migas (ver breadcrumbs). */
+export function webPage(path: string, fields: Record<string, unknown>) {
+  const url = new URL(path, SITE).href;
+  return {
+    '@type': 'WebPage',
+    '@id': `${url}#webpage`,
+    url,
+    inLanguage: 'es',
+    isPartOf: { '@id': WEBSITE_ID },
+    about: { '@id': ORGANIZATION_ID },
+    breadcrumb: { '@id': `${url}#breadcrumb` },
+    ...fields,
+  };
+}
 
 /** JSON para un <script type="application/ld+json">, sin que un "<" pueda cerrar la etiqueta. */
 export const jsonLd = (data: unknown) => JSON.stringify(data, null, 2).replace(/</g, '\\u003c');
 
-/** Migas de pan: [nombre, ruta] desde la portada. */
+/** Migas de pan: [nombre, ruta] desde la portada hasta la página. */
 export function breadcrumbs(items: [string, string][]) {
   return {
     '@type': 'BreadcrumbList',
+    '@id': `${new URL(items[items.length - 1][1], SITE).href}#breadcrumb`,
     itemListElement: items.map(([name, path], i) => ({
       '@type': 'ListItem',
       position: i + 1,
