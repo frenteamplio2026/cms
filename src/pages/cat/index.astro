@@ -1,3 +1,6 @@
+---
+import NewsHome from '../../components/NewsHome.astro';
+---
 <!doctype html>
 <html lang="ca">
 <head>
@@ -190,7 +193,7 @@
   <link rel="preload" href="/css/style.css?v=2" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/css/style.css?v=2"></noscript>
   <link rel="preload" as="image" href="/img/hero1.webp" type="image/webp" fetchpriority="high">
-  <style>
+  <style is:inline>
     *,*::before,*::after{box-sizing:border-box}
     body{margin:0;background:#fff;color:#18181b;font-family:"Special Gothic",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
     h1,p{overflow-wrap:break-word}
@@ -230,10 +233,11 @@
 
     <section class="join" id="apuntate">
       <div class="join-inner">
-        <script src="https://actionnetwork.org/widgets/v6/form/uneix-te-al-front-ampli-cat?format=js&source=widget"></script>
+        <script is:inline src="https://actionnetwork.org/widgets/v6/form/uneix-te-al-front-ampli-cat?format=js&source=widget"></script>
         <div id="can-form-area-uneix-te-al-front-ampli-cat" style="width: 100%"><!-- this div is the target for our HTML insertion --></div>
       </div>
     </section>
+    <NewsHome />
   </main>
 
   <footer class="site-footer">

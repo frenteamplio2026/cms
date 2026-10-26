@@ -1,23 +1,26 @@
+---
+import NewsHome from '../../components/NewsHome.astro';
+---
 <!doctype html>
-<html lang="eu">
+<html lang="gl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fronte Zabala – 29N hauteskunde orokorrak</title>
-  <meta name="description" content="Fronte Zabalaren garaia da 29N-ko hauteskunde orokorretarako">
-  <meta property="og:locale" content="eu_ES">
+  <title>Fronte Ampla – Eleccións xerais 29N</title>
+  <meta name="description" content="É a hora da Fronte Ampla para as eleccións xerais do 29N">
+  <meta property="og:locale" content="gl_ES">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Fronte Zabala">
-  <meta property="og:title" content="Fronte Zabala – 29N hauteskunde orokorrak">
-  <meta property="og:description" content="Fronte Zabalaren garaia da 29N-ko hauteskunde orokorretarako">
-  <meta property="og:url" content="https://frenteamplio.info/eu/">
+  <meta property="og:site_name" content="Fronte Ampla">
+  <meta property="og:title" content="Fronte Ampla – Eleccións xerais 29N">
+  <meta property="og:description" content="É a hora da Fronte Ampla para as eleccións xerais do 29N">
+  <meta property="og:url" content="https://frenteamplio.info/gal/">
   <meta property="og:image" content="https://frenteamplio.info/img/og.jpg">
-  <meta property="og:image:alt" content="Fronte Zabala">
+  <meta property="og:image:alt" content="Fronte Ampla">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@Frente_Amplio_">
-  <link rel="canonical" href="https://frenteamplio.info/eu/">
+  <link rel="canonical" href="https://frenteamplio.info/gal/">
   <link rel="alternate" hreflang="es" href="https://frenteamplio.info/">
   <link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/">
   <link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/">
@@ -163,11 +166,11 @@
       },
       {
         "@type": "WebPage",
-        "@id": "https://frenteamplio.info/eu/#webpage",
-        "url": "https://frenteamplio.info/eu/",
-        "name": "Fronte Zabala – 29N hauteskunde orokorrak",
-        "description": "Fronte Zabalaren garaia da 29N-ko hauteskunde orokorretarako",
-        "inLanguage": "eu",
+        "@id": "https://frenteamplio.info/gal/#webpage",
+        "url": "https://frenteamplio.info/gal/",
+        "name": "Fronte Ampla – Eleccións xerais 29N",
+        "description": "É a hora da Fronte Ampla para as eleccións xerais do 29N",
+        "inLanguage": "gl",
         "isPartOf": {
           "@id": "https://frenteamplio.info/#website"
         },
@@ -183,14 +186,14 @@
   <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
   <link rel="shortcut icon" href="/favicon/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
-  <meta name="apple-mobile-web-app-title" content="Fronte Zabala" />
+  <meta name="apple-mobile-web-app-title" content="Fronte Ampla" />
   <link rel="manifest" href="/favicon/site.webmanifest" />
   <link href="https://actionnetwork.org/css/style-embed-v3.css" rel="stylesheet" type="text/css" />
   <link rel="preload" href="/fonts/Special_Gothic/SpecialGothic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/css/style.css?v=2" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/css/style.css?v=2"></noscript>
   <link rel="preload" as="image" href="/img/hero1.webp" type="image/webp" fetchpriority="high">
-  <style>
+  <style is:inline>
     *,*::before,*::after{box-sizing:border-box}
     body{margin:0;background:#fff;color:#18181b;font-family:"Special Gothic",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
     h1,p{overflow-wrap:break-word}
@@ -211,35 +214,36 @@
 
 <body class="body-home">
   <header class="site-header">
-    <a class="logo" href="/eu/">
-      <img src="/img/logo.svg" alt="Fronte Zabalaren logotipoa" width="240" height="32">
+    <a class="logo" href="/gal/">
+      <img src="/img/logo.svg" alt="Logotipo da Fronte Ampla" width="240" height="32">
     </a>
     <div class="header-actions">
-      <nav class="lang-switch" aria-label="Hizkuntza"><a href="/" lang="es" hreflang="es" data-lang="es" title="Español">ES</a><a href="/cat/" lang="ca" hreflang="ca" data-lang="ca" title="Català">CAT</a><a href="/gal/" lang="gl" hreflang="gl" data-lang="gl" title="Galego">GAL</a><a href="/eu/" lang="eu" hreflang="eu" data-lang="eu" title="Euskara" aria-current="true">EUS</a></nav>
-      <a class="btn btn-small" href="https://cause.lundadonate.org/frenteamplio/donar" target="_blank" rel="noopener">Eman</a>
+      <nav class="lang-switch" aria-label="Idioma"><a href="/" lang="es" hreflang="es" data-lang="es" title="Español">ES</a><a href="/cat/" lang="ca" hreflang="ca" data-lang="ca" title="Català">CAT</a><a href="/gal/" lang="gl" hreflang="gl" data-lang="gl" title="Galego" aria-current="true">GAL</a><a href="/eu/" lang="eu" hreflang="eu" data-lang="eu" title="Euskara">EUS</a></nav>
+      <a class="btn btn-small" href="https://cause.lundadonate.org/frenteamplio/donar" target="_blank" rel="noopener">Doa</a>
     </div>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-text">
-        <h1>Fronte Zabalaren garaia da</h1>
+        <h1>É a hora da Fronte Ampla</h1>
       </div>
-      <div class="hero-image" role="img" aria-label="Irudi nagusia"></div>
+      <div class="hero-image" role="img" aria-label="Imaxe principal"></div>
     </section>
 
     <section class="join" id="apuntate">
       <div class="join-inner">
-        <script src="https://actionnetwork.org/widgets/v6/form/apoya-al-frente-amplio-para-las-elecciones-generales-del-29n?format=js&amp;source=widget"></script>
+        <script is:inline src="https://actionnetwork.org/widgets/v6/form/apoya-al-frente-amplio-para-las-elecciones-generales-del-29n?format=js&amp;source=widget"></script>
         <div id="can-form-area-apoya-al-frente-amplio-para-las-elecciones-generales-del-29n" style="width: 100%"><!-- this div is the target for our HTML insertion --></div>
       </div>
     </section>
+    <NewsHome />
   </main>
 
   <footer class="site-footer">
     <div class="site-footer-row">
-      <a class="logo" href="/eu/">
-        <img src="/img/logo.svg" alt="Fronte Zabalaren logotipoa" width="240" height="32">
+      <a class="logo" href="/gal/">
+        <img src="/img/logo.svg" alt="Logotipo da Fronte Ampla" width="240" height="32">
       </a>
       <ul class="social">
         <li>
@@ -295,9 +299,9 @@
     <div class="site-footer-row">
       <nav>
         <ul>
-          <li><a href="/legal.html">Lege-oharra</a></li>
-          <li><a href="/privacidad.html">Pribatutasun-politika</a></li>
-          <li><a href="/cookies.html">Cookien politika</a></li>
+          <li><a href="/legal.html">Aviso legal</a></li>
+          <li><a href="/privacidad.html">Política de privacidade</a></li>
+          <li><a href="/cookies.html">Política de cookies</a></li>
         </ul>
       </nav>
     </div>
