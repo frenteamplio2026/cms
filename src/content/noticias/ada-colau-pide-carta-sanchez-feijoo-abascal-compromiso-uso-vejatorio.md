@@ -15,7 +15,7 @@ date: 2026-10-26T20:00:00.000+01:00
 image: /uploads/noticias/adamostoles.jpg
 image_alt: Ada Colau, en un acto de precampaña en Móstoles.
 image_caption: "Ada Colau llama a regular el uso de la inteligencia artificial en campaña. "
-featured: true
+featured: false
 ---
 La candidata a la Presidencia del Gobierno por el Frente Amplio, Ada Colau, ha enviado una carta a Pedro Sánchez, Alberto Núñez Feijóo y Santiago Abascal pidiéndoles que se comprometan a evitar el uso vejatorio de la IA y la suplantación de identidad en las redes sociales durante la precampaña y la campaña a las Elecciones Generales del próximo 29 de noviembre.
 
