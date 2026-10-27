@@ -740,6 +740,24 @@ li {
   text-underline-offset: 3px;
 }
 
+/* Traducción secundaria bajo el texto principal (página bilingüe eu/es) */
+.thanks-alt {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.75em;
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+p .thanks-alt {
+  font-size: 0.9em;
+}
+
+.btn .thanks-alt {
+  margin-top: 2px;
+  font-size: 0.8em;
+}
+
 /** Join form **/
 
 .join {
