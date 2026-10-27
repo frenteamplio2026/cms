@@ -1,8 +1,8 @@
 ---
 draft: false
 url: ada-colau-pide-carta-sanchez-feijoo-abascal-compromiso-uso-vejatorio
-title: Ada Colau pide por carta a Sánchez, Feijóo y Abascal un compromiso contra
-  el uso vejatorio de la IA
+title: Colau pide por carta a Sánchez, Feijóo y Abascal un compromiso contra el
+  uso vejatorio de la IA
 created_by: Admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
 summary: 'La candidata a la presidencia del Gobierno por el Frente Amplio exige
