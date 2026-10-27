@@ -102,6 +102,20 @@
 
     CMS.registerWidget('noticia-url', UrlControl, () => null);
 
+    const MEDIA_FOLDER = 'src/assets/noticias/';
+    const Backend = CMS.getBackend('turbo-github')?.BackendClass;
+    const deleteFiles = Backend?.prototype.deleteFiles;
+    if (deleteFiles) {
+      Backend.prototype.deleteFiles = function (paths, ...rest) {
+        if (paths.some((path) => path.startsWith(MEDIA_FOLDER))) {
+          return Promise.reject(new Error('no se pueden borrar imágenes desde el CMS. Cambia la imagen en la noticia y deja la antigua.'));
+        }
+        return deleteFiles.call(this, paths, ...rest);
+      };
+    } else {
+      console.error('No se ha podido bloquear el borrado de imágenes: ha cambiado el backend de Decap.');
+    }
+
     const fileName = (path) => (path ? String(path).split('/').pop() : path);
     const ImageWidget = CMS.getWidget('image');
 
