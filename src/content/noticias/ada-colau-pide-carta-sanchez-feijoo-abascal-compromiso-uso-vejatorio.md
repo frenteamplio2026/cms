@@ -11,7 +11,7 @@ summary: 'La candidata a la presidencia del Gobierno por el Frente Amplio exige
   mentir para convencer", señala. '
 category: press-release
 byline: Prensa Frente Amplio
-date: 2026-10-27T22:03:00.000+01:00
+date: 2026-10-27T22:12:00.000+01:00
 image: /uploads/noticias/adamostoles.jpg
 image_alt: Ada Colau, en un acto de precampaña en Móstoles.
 image_caption: "Ada Colau llama a regular el uso de la inteligencia artificial en campaña. "
