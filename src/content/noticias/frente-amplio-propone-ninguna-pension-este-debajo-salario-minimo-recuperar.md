@@ -1,9 +1,9 @@
 ---
+url: frente-amplio-propone-ninguna-pension-este-debajo-salario-minimo-recuperar
 title: Frente Amplio propone que ninguna pensión esté por debajo del salario
   mínimo y recuperar la jubilación a los 65 años
-url: frente-amplio-propone-ninguna-pension-este-debajo-salario-minimo-recuperar
 created_by: Admin <admin@frenteamplio.info>
-updated_by: Admin <admin@frenteamplio.info>
+updated_by: admin <admin@frenteamplio.info>
 summary: >
   Casi 4,6 millones de pensionistas cobran hoy menos que el SMI (1.221 euros) y
   2 de cada 3 mujeres pensionistas no llegan a 1.000 euros.
@@ -16,7 +16,7 @@ date: 2026-10-24T13:26:00.000+02:00
 image: /uploads/noticias/photo_5974397112327802659_y.jpg
 image_caption: De izquierda a derecha, el portavoz de campaña del Frente Amplio,
   Pablo Bustinduy, y los candidatos Emilio Delgado y Ada Colau
-featured: true
+featured: false
 ---
 **Frente Amplio ha presentado hoy en Madrid, en el marco de la manifestación estatal en defensa de las pensiones públicas, dos medidas para el sistema de pensiones:** una **Pensión Mínima Garantizada** que impida que ninguna pensión quede por debajo del Salario Mínimo Interprofesional, y la **recuperación efectiva de la jubilación a los 65 años**.
 
