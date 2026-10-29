@@ -3,7 +3,7 @@ draft: false
 url: frente-amplio-propone-impuesto-acumulacion-vivienda
 title: Frente Amplio propone un impuesto a la acumulación de vivienda
 created_by: Admin <admin@frenteamplio.info>
-updated_by: Admin <admin@frenteamplio.info>
+updated_by: admin <admin@frenteamplio.info>
 summary: El objetivo de la medida es desincentivar el acaparamiento y la
   concentración especulativa de viviendas para facilitar el acceso a una
   vivienda asequible. El impuesto se aplicará desde la primera vivienda a las
@@ -18,7 +18,7 @@ image: /uploads/noticias/puñollaves1.jpg
 image_alt: Frente Amplio propone un impuesto a la acumulación de vivienda
 image_caption: El Frente Amplio ha propuesto este miércoles un impuesto para
   impedir la acumulación de vivienda.
-featured: true
+featured: false
 ---
 El Frente Amplio ha propuesto este miércoles un **impuesto** para impedir la **acumulación** de vivienda, tanto a las empresas como a personas físicas, para **proteger a inquilinos y pequeños propietarios**. Para las empresas, el impuesto se aplicará desde la primera vivienda, y a las personas físicas se hará a partir de la cuarta casa en adelante –en este caso, siempre que las propiedades tengan un valor conjunto de más de 800.000 euros–. Se gravará con un tipo del 10 % del valor de cada vivienda, salvo si se alquilan de forma asequible y estable.
 
