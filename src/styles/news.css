@@ -132,6 +132,20 @@
   line-height: 1.4;
 }
 
+.news-body .embed {
+  margin: 32px 0;
+}
+
+.news-body .embed iframe,
+.news-body .embed video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+}
+
 .news-body a {
   color: var(--color-news-link);
   text-underline-offset: 3px;

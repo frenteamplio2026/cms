@@ -178,6 +178,17 @@
     });
 
     CMS.registerPreviewTemplate('noticias', NoticiaPreview);
+
+    // Las líneas en blanco cortarían el bloque HTML en markdown, así que se eliminan.
+    CMS.registerEditorComponent({
+      id: 'html',
+      label: 'HTML (vídeo, embed…)',
+      fields: [{ name: 'code', label: 'Código HTML', widget: 'text', hint: 'Por ejemplo, el iframe de YouTube. Se inserta tal cual.' }],
+      pattern: /^<div class="embed">\n([\s\S]*?)\n<\/div><!--embed-->$/,
+      fromBlock: (match) => ({ code: match[1] }),
+      toBlock: ({ code }) => `<div class="embed">\n${String(code || '').trim().replace(/\n\s*\n/g, '\n')}\n</div><!--embed-->`,
+      toPreview: ({ code }) => `<div class="embed">${code || ''}</div>`,
+    });
   </script>
 </body>
 </html>
