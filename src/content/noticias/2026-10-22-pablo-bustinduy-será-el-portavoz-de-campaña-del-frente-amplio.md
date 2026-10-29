@@ -14,7 +14,7 @@ date: 2026-10-22T13:19:00.000+02:00
 image: /uploads/noticias/busty-acto.jpg
 image_alt: Pablo Bustinduy en el acto de presentación del Frente Amplio.
 image_caption: Pablo Bustinduy en el acto de presentación del Frente Amplio.
-featured: true
+featured: false
 ---
 El impulso colectivo que  llenó Madrid el pasado sábado no se detiene. Tras la multitudinaria presentación del Frente Amplio, la coalición  electoral avanza con el nombramiento de Pablo Bustinduy como portavoz de campaña.
 
