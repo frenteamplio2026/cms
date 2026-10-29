@@ -15,7 +15,7 @@ export async function getStaticPaths() {
 
 const { noticia } = Astro.props as { noticia: Noticia };
 const { Content } = await render(noticia);
-const { title, summary, category, byline, date } = noticia.data;
+const { title, summary, category, byline, date, hide_image } = noticia.data;
 const modified = modifiedOf(noticia);
 const images = await imagesOf(noticia);
 const description = descriptionOf(noticia);
@@ -62,7 +62,7 @@ const graph = {
   modified={modified}
 >
   <Fragment slot="head">
-    {images && (
+    {images && !hide_image && (
       <link rel="preload" as="image" type="image/webp" imagesrcset={images.full.webp} imagesizes={FULL_SIZES}>
     )}
     <script type="application/ld+json" set:html={jsonLd(graph)} />
@@ -85,7 +85,7 @@ const graph = {
       </p>
     </header>
 
-    {images && (
+    {images && !hide_image && (
       <figure class="news-figure">
         <picture>
           <source type="image/webp" srcset={images.full.webp} sizes={FULL_SIZES}>

@@ -55,7 +55,8 @@ collections:
       - { name: image, label: Imagen, widget: noticia-image, hint: 'Mínimo 1600 px de ancho para que se vea nítida.' }
       - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.' }
       - { name: image_caption, label: Pie de foto, widget: string, hint: 'Se muestra bajo la foto. Puedes añadir el crédito: «… · Foto: Nombre Apellido».' }
-      - { name: featured, label: Destacada, widget: boolean, default: false, required: false, hint: 'Aparece la primera en la página de inicio.' }
+      - { name: hide_image, label: Ocultar imagen en detalle de la noticia, widget: boolean, default: false, required: false, hint: 'Si marcas este campo, la imagen no será visible dentro de la noticia' }
+      - { name: featured, label: Destacada, widget: boolean, default: false, required: false, hint: 'Si marcas esta casilla, la noticia se pondrá la primera independientemente de su fecha de publicación' }
       - name: body
         label: Contenido
         widget: markdown

@@ -167,7 +167,7 @@
               date && !isNaN(date) && h('time', null, `${dateFormat.format(date)}, ${timeFormat.format(date)}h`),
             ),
           ),
-          image && h('figure', { className: 'news-figure' },
+          image && !data.get('hide_image') && h('figure', { className: 'news-figure' },
             h('img', { src: String(getAsset(fileName(image))), alt }),
             caption && h('figcaption', null, caption),
           ),
