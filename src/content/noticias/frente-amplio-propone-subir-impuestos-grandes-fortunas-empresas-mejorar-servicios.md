@@ -15,9 +15,13 @@ date: 2026-11-05T09:43:00.000+01:00
 image: /uploads/noticias/_ocr9483.jpg
 image_caption: Ada Colau presenta el programa económico del Frente Amplio en
   Madrid. Olmo Calvo
-hide_image: false
+hide_image: true
 featured: false
 ---
+<div class="embed">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/upMKtvr4k7k?si=c0IBL6nqzrBa62SB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div><!--embed-->
+
 La candidata del Frente Amplio a la presidencia del Gobierno, Ada Colau, ha presentado este jueves tres impuestos que formarán parte del programa económico del Frente Amplio para estas elecciones. El objetivo de esta subida de impuestos a las grandes fortunas y empresas es mejorar los servicios públicos y redistribuir la riqueza. Con estas medidas se podrían recaudar 10.000 millones de euros más al año, que servirían para mejorar la vida de la gente: más financiación para políticas de vivienda, servicios públicos, pensiones y un sistema ferroviario digno.
 
 **Tasar las grandes fortunas: Un impuesto a los ultrarricos**
