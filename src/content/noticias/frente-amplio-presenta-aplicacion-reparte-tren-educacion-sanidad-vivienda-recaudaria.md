@@ -20,7 +20,7 @@ image_alt: ""
 image_caption: "La app Tax the rich te permite destinar a servicios y tranporte
   públicos los impuestos de los más ricos. "
 hide_image: false
-featured: false
+featured: true
 ---
 El **Frente Amplio** presenta '**Tax the Rich'**, una **aplicación** para comprobar que hay dinero y decidir en qué se gasta. Es **gratuita**, funciona desde el **móvil**, sin registro ni descarga, y permite a cualquier persona hacer su propio **presupuesto con el dinero de las grandes fortunas**. Tras presentar en el Ritz su impuesto a los ultrarricos, el Frente Amplio lleva el debate a la pantalla de cada casa para responder con números qué país tendríamos si pagasen lo que les toca.
 
