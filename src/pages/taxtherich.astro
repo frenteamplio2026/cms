@@ -1,0 +1,23 @@
+---
+import { readFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { breadcrumbs, jsonLd, ORGANIZATION, WEBSITE, webPage } from '../lib/organization';
+
+const source = await readFile(resolve(process.cwd(), 'src/assets/taxtherich.html'), 'utf8');
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    ORGANIZATION,
+    WEBSITE,
+    webPage('/taxtherich/', {
+      name: 'Tax the Rich · Frente Amplio',
+      headline: 'Tax the Rich',
+      description: 'Calcula qué se podría hacer con un impuesto a las 50 mayores fortunas de España.',
+    }),
+    breadcrumbs([['Inicio', '/'], ['Tax the Rich', '/taxtherich/']]),
+  ],
+};
+const html = source.replace('</head>', `<script type="application/ld+json">${jsonLd(graph)}</script></head>`);
+---
+
+<Fragment set:html={html} />
