@@ -1,8 +1,64 @@
 @font-face {
-  font-family: "Special Gothic";
-  src: url("../fonts/Special_Gothic/SpecialGothic.woff2") format("woff2");
+  font-family: "Marr Sans";
+  src: url("../fonts/MarrSans/MarrSans-Medium.otf") format("opentype");
   font-style: normal;
-  font-weight: 400 700;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marr Sans";
+  src: url("../fonts/MarrSans/MarrSans-MediumItalic.otf") format("opentype");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marr Sans";
+  src: url("../fonts/MarrSans/MarrSans-Bold.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marr Sans";
+  src: url("../fonts/MarrSans/MarrSans-BoldItalic.otf") format("opentype");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marr Sans Condensed";
+  src: url("../fonts/MarrSans/MarrSansCondensed-Semibold.otf") format("opentype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marr Sans Condensed";
+  src: url("../fonts/MarrSans/MarrSansCondensed-SemiboldItalic.otf") format("opentype");
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marr Sans Condensed";
+  src: url("../fonts/MarrSans/MarrSansCondensed-Bold.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marr Sans Condensed";
+  src: url("../fonts/MarrSans/MarrSansCondensed-BoldItalic.otf") format("opentype");
+  font-style: italic;
+  font-weight: 700;
   font-display: swap;
 }
 
@@ -132,6 +188,8 @@ h6 {
 
   --color-legal-link: var(--color-red);
   --color-textpage-back: var(--color-red);
+
+  --header-height: 62px;
 }
 
 *::selection {
@@ -145,10 +203,19 @@ h6 {
 }
 
 body {
-  font-family: "Special Gothic", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "Marr Sans", sans-serif;
   background: var(--color-bg);
   color: var(--color-text);
   line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Marr Sans Condensed", sans-serif;
 }
 
 h1,
@@ -241,86 +308,18 @@ li {
   }
 }
 
-.btn-small {
-  padding: 8px 20px;
-}
-
 .primary {
   color: var(--color-red) !important;
 }
 
-/** Header **/
-.site-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px clamp(16px, 4vw, 48px);
-  gap: 10px;
-  background: var(--color-red);
-  position: fixed;
-  width: 100vw;
-  z-index: 999;
-}
-
-.site-header a {
-  color: inherit;
-}
-
-.site-header a.btn {
-  color: var(--color-text);
-  padding: 4px 12px 3px;
-}
-
-.site-header a.btn::before {
-  display: none !important;
-  content: none;
-}
-
-.header-actions {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.lang-switch {
-  display: flex;
-  gap: 0;
-}
-
-.lang-switch a {
-  padding: 4px 6px;
-  border-radius: 4px;
-  font-size: 12px;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-@media screen and (min-width: 760px) {
-  .header-actions {
-    gap: 20px;
-  }
-  .lang-switch {
-    gap: 4px;
-  }
-  .lang-switch a {
-    padding: 4px 8px;
-    font-size: 14px;
-  }
-}
-
-.lang-switch a[aria-current] {
-  background: var(--color-text);
-  color: var(--color-bg);
-}
-
-.logo {
+.site-footer .logo {
   font-size: 22px;
   font-weight: 700;
   text-decoration: none;
   text-transform: uppercase;
 }
 
-.logo img {
+.site-footer .logo img {
   height: 32px;
   width: auto;
 }
@@ -328,7 +327,7 @@ li {
 /** Main **/
 
 main {
-  padding-top: 52px;
+  padding-top: var(--header-height);
 }
 
 /** Hero section **/
@@ -534,6 +533,7 @@ main {
   width: min(100% - 40px, 820px);
   margin-left: auto;
   margin-right: auto;
+  min-height: calc(100vh - 112px);
 }
 
 .textpage-back {
@@ -791,6 +791,11 @@ main {
 .can_embed.v5 #can_embed_form *,
 .can_embed.v6 #can_embed_form * {
   font-family: inherit !important;
+}
+
+.can_embed.v5 #can_embed_form :is(h1, h2, h3, h4, h5, h6),
+.can_embed.v6 #can_embed_form :is(h1, h2, h3, h4, h5, h6) {
+  font-family: "Marr Sans Condensed", sans-serif !important;
 }
 
 .can_embed.v5 #can_embed_form h4,
