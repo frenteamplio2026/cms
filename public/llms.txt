@@ -40,6 +40,6 @@ La web está disponible en castellano, catalán, gallego y euskera. El lema de l
 
 ## Optional
 
-- [Aviso legal](https://frenteamplio.info/legal.html)
-- [Política de privacidad](https://frenteamplio.info/privacidad.html)
-- [Política de cookies](https://frenteamplio.info/cookies.html)
+- [Aviso legal](https://frenteamplio.info/legal/)
+- [Política de privacidad](https://frenteamplio.info/privacidad/)
+- [Política de cookies](https://frenteamplio.info/cookies/)
