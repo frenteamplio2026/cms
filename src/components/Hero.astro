@@ -1,0 +1,16 @@
+---
+interface Props {
+  title: string;
+  imageLabel: string;
+}
+
+const { title, imageLabel } = Astro.props;
+---
+<section class="hero">
+  <div class="hero-wrap">
+    <div class="hero-text">
+      <h1>{title}</h1>
+    </div>
+    <div class="hero-image" role="img" aria-label={imageLabel}></div>
+  </div>
+</section>

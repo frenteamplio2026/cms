@@ -257,6 +257,9 @@ li {
   padding: 10px clamp(16px, 4vw, 48px);
   gap: 10px;
   background: var(--color-red);
+  position: fixed;
+  width: 100vw;
+  z-index: 999;
 }
 
 .site-header a {
@@ -310,21 +313,6 @@ li {
   color: var(--color-bg);
 }
 
-.body-thanks .lang-switch a[aria-current] {
-  background: var(--color-bg);
-  color: var(--color-red);
-}
-
-.body-thanks .site-header,
-.body-textpage .site-header {
-  background: var(--color-red);
-}
-
-.body-thanks .site-header a.btn {
-  background: var(--color-bg);
-  color: var(--color-text);
-}
-
 .logo {
   font-size: 22px;
   font-weight: 700;
@@ -335,6 +323,12 @@ li {
 .logo img {
   height: 32px;
   width: auto;
+}
+
+/** Main **/
+
+main {
+  padding-top: 52px;
 }
 
 /** Hero section **/
@@ -538,8 +532,8 @@ li {
 
 .textpage-shell {
   width: min(100% - 40px, 820px);
-  margin: 0 auto;
-  padding: 36px 0 72px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .textpage-back {
@@ -572,6 +566,7 @@ li {
   font-size: 16px;
   line-height: 1.75;
   overflow-wrap: anywhere;
+  margin-top: 40px;
 }
 
 .textpage-content h1,
@@ -634,7 +629,6 @@ li {
 @media (max-width: 520px) {
   .textpage-shell {
     width: min(100% - 28px, 820px);
-    padding: 24px 0 40px;
   }
 }
 

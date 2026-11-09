@@ -1,6 +1,7 @@
 ---
 import NewsHome from '../../components/NewsHome.astro';
 import Header from '../../components/Header.astro';
+import Hero from '../../components/Hero.astro';
 ---
 <!doctype html>
 <html lang="eu">
@@ -44,14 +45,7 @@ import Header from '../../components/Header.astro';
   <Header lang="eu" />
 
   <main>
-    <section class="hero">
-      <div class="hero-wrap">
-        <div class="hero-text">
-          <h1>Fronte Zabalaren garaia da</h1>
-        </div>
-        <div class="hero-image" role="img" aria-label="Irudi nagusia"></div>
-      </div>
-    </section>
+    <Hero title="Etxe bat bezalako boto bat" imageLabel="Irudi nagusia" />
 
     <NewsHome title="Azken albisteak" moreLabel="Albiste guztiak ikusi →" />
   </main>
