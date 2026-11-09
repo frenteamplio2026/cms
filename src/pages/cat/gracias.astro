@@ -1,5 +1,6 @@
 ---
 import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
 ---
 <!doctype html>
 <html lang="ca">
@@ -106,27 +107,11 @@ import Header from '../../components/Header.astro';
             </a>
           </li>
         </ul>
-        <a class="thanks-back" href="/cat/">Tornar a l'inici</a>
+        <a class="thanks-back link" href="/cat/">Tornar a l'inici</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer-row">
-      <a class="logo" href="/cat/">
-        <img src="/img/logo-cat.svg" alt="Logotip del Front Ampli" width="240" height="32">
-      </a>
-      <ul class="social"></ul>
-    </div>
-    <div class="site-footer-row">
-      <nav>
-        <ul>
-          <li><a href="/legal/">Avís legal</a></li>
-          <li><a href="/privacidad/">Política de privacitat</a></li>
-          <li><a href="/cookies/">Política de cookies</a></li>
-        </ul>
-      </nav>
-    </div>
-  </footer>
+  <Footer lang="ca" thanks />
 </body>
 </html>

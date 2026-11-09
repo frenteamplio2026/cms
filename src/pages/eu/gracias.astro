@@ -1,5 +1,6 @@
 ---
 import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
 ---
 <!doctype html>
 <html lang="eu">
@@ -106,27 +107,11 @@ import Header from '../../components/Header.astro';
             </a>
           </li>
         </ul>
-        <a class="thanks-back" href="/eu/">Itzuli hasierara</a>
+        <a class="thanks-back link" href="/eu/">Itzuli hasierara</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer-row">
-      <a class="logo" href="/eu/">
-        <img src="/img/logo.svg" alt="Fronte Zabalaaren logotipoa" width="240" height="32">
-      </a>
-      <ul class="social"></ul>
-    </div>
-    <div class="site-footer-row">
-      <nav>
-        <ul>
-          <li><a href="/legal/">Lege-oharra</a></li>
-          <li><a href="/privacidad/">Pribatutasun-politika</a></li>
-          <li><a href="/cookies/">Cookien politika</a></li>
-        </ul>
-      </nav>
-    </div>
-  </footer>
+  <Footer lang="eu" thanks />
 </body>
 </html>
