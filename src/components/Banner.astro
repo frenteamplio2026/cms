@@ -1,0 +1,189 @@
+---
+interface Props {
+  lang: 'es' | 'ca' | 'gl' | 'eu';
+}
+
+const { lang } = Astro.props;
+const parties = [
+  { src: '/img/parties/masmadrid.svg', alt: 'Más Madrid' },
+  { src: '/img/parties/iu.svg', alt: 'Izquierda Unida' },
+  { src: '/img/parties/sumar.svg', alt: 'Movimiento Sumar' },
+  { src: '/img/parties/comuns.svg', alt: 'Comuns' },
+];
+const copy = {
+  es: {
+    lines: [
+      'Más grandes que un fondo buitre.',
+      'Más fuertes que los tecno oligarcas.',
+      'Más ganas de morder que el perro.',
+    ],
+    link: 'Quienes forman parte del Frente Amplio',
+    parties: 'Organizaciones que forman el Frente Amplio',
+  },
+  ca: {
+    lines: [
+      'Més grans que un fons voltor.',
+      'Més forts que els tecnooligarques.',
+      'Més ganes de mossegar que el gos.',
+    ],
+    link: 'Qui forma part del Front Ampli',
+    parties: 'Organitzacions que formen el Front Ampli',
+  },
+  gl: {
+    lines: [
+      'Máis grandes ca un fondo voitre.',
+      'Máis fortes ca os tecno-oligarcas.',
+      'Máis ganas de morder ca o can.',
+    ],
+    link: 'Quen forma parte da Fronte Ampla',
+    parties: 'Organizacións que forman a Fronte Ampla',
+  },
+  eu: {
+    lines: [
+      'Putre-funts bat baino handiagoak.',
+      'Teknooligarkak baino indartsuagoak.',
+      'Txakurrak baino hozka egiteko gogo handiagoa.',
+    ],
+    link: 'Fronte Zabala osatzen dutenak',
+    parties: 'Fronte Zabala osatzen duten erakundeak',
+  },
+}[lang];
+---
+<section class="home-banner" aria-labelledby="home-banner-title">
+  <div class="home-banner-content">
+    <h2 id="home-banner-title">
+      {copy.lines.map((line) => <span>{line}</span>)}
+    </h2>
+    <a class="btn" href="/quienes-somos/">{copy.link}</a>
+  </div>
+  <div class="logo-marquee" role="group" aria-label={copy.parties}>
+    <div class="logo-track">
+      <ul class="logo-set">
+        {parties.map(({ src, alt }) => (
+          <li><img src={src} alt={alt} height="50" loading="lazy" decoding="async"></li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.logo-marquee').forEach((marquee) => {
+    const track = marquee.querySelector<HTMLElement>('.logo-track');
+    const firstSet = track?.querySelector<HTMLElement>('.logo-set');
+    if (!track || !firstSet) return;
+
+    const fillTrack = () => {
+      const setWidth = firstSet.getBoundingClientRect().width;
+      if (!setWidth) return;
+
+      const setCount = Math.ceil(marquee.clientWidth / setWidth) + 1;
+      const existingCopies = track.querySelectorAll('.logo-set[aria-hidden="true"]');
+      existingCopies.forEach((copy, index) => {
+        if (index >= setCount - 1) copy.remove();
+      });
+
+      while (track.querySelectorAll('.logo-set[aria-hidden="true"]').length < setCount - 1) {
+        const copy = firstSet.cloneNode(true) as HTMLElement;
+        copy.setAttribute('aria-hidden', 'true');
+        copy.querySelectorAll('img').forEach((image) => image.setAttribute('alt', ''));
+        track.append(copy);
+      }
+
+      track.style.setProperty('--logo-shift', `-${setWidth}px`);
+      track.classList.add('is-ready');
+    };
+
+    fillTrack();
+    requestAnimationFrame(fillTrack);
+    if (document.readyState !== 'complete') {
+      window.addEventListener('load', fillTrack, { once: true });
+    }
+    const observer = new ResizeObserver(fillTrack);
+    observer.observe(marquee);
+    observer.observe(firstSet);
+  });
+</script>
+
+<style>
+  .home-banner {
+    background: var(--color-brown);
+    color: var(--color-text);
+    text-align: center;
+  }
+
+  .home-banner-content {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px;
+    padding-top: clamp(48px, 8vw, 96px);
+    padding-bottom: clamp(28px, 6vw, 76px);
+  }
+
+  .home-banner h2 {
+    margin: 0;
+    font-size: clamp(24px, 5vw, 32px);
+    line-height: 1.05;
+  }
+
+  .home-banner h2 span {
+    display: block;
+  }
+
+  .home-banner .btn {
+    margin-top: 18px;
+  }
+
+  .logo-marquee {
+    padding: 20px 0;
+    overflow: hidden;
+    width: 100%;
+  }
+
+  .logo-track {
+    display: flex;
+    width: max-content;
+  }
+
+  .logo-track.is-ready {
+    animation: logo-scroll 28s linear infinite;
+  }
+
+  .logo-set {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 60px;
+    padding-right: 60px;
+  }
+
+  .logo-set li {
+    flex: none;
+  }
+
+  .logo-set img {
+    display: block;
+    width: auto;
+    height: 50px;
+    max-width: none;
+    object-fit: contain;
+  }
+
+  @keyframes logo-scroll {
+    to {
+      transform: translateX(var(--logo-shift));
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .logo-track.is-ready {
+      margin: 0 auto;
+      animation: none;
+    }
+
+    .logo-set[aria-hidden="true"] {
+      display: none;
+    }
+
+  }
+</style>
