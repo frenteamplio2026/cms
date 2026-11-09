@@ -43,6 +43,7 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
       <nav class="mobile-nav" aria-label={details.navigation}>
         {pages.map((href, index) => <a href={href}>{details.pages[index]}</a>)}
       </nav>
+      <a class="btn mobile-donate" href="https://cause.lundadonate.org/frenteamplio/donar" target="_blank" rel="noopener">{details.donate}</a>
       <nav class="mobile-languages" aria-label={details.language}>
         <span class="mobile-language-label">{details.language}</span>
         <div>{languages.map((language) => <a href={thanks ? language.thanks : language.home} lang={language.lang} hreflang={language.lang} data-lang={language.lang} title={language.title} aria-current={lang === language.lang ? 'true' : undefined}>{language.label}</a>)}</div>
@@ -152,6 +153,9 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
     background: var(--color-red);
     box-shadow: 0 8px 12px rgb(0 0 0 / 0.15);
   }
+  .mobile-donate {
+    display: none;
+  }
   .mobile-nav { display: grid; }
   .mobile-nav a {
     padding: 12px 0;
@@ -180,6 +184,23 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
   .mobile-languages a[aria-current] {
     background: var(--color-text);
     color: var(--color-bg);
+  }
+
+  @media (max-width: 767px) {
+    .site-header {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas: 'logo menu';
+    }
+    .logo {
+      justify-self: start;
+    }
+    .header-actions {
+      display: none;
+    }
+    .mobile-donate {
+      display: inline-block;
+      margin-top: 20px;
+    }
   }
 
   @media (min-width: 1024px) {
