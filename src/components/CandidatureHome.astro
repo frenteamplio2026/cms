@@ -1,0 +1,182 @@
+---
+const candidates = [
+  { name: 'Ada', surname: 'Colau', role: 'Candidata a la presidencia', image: '/img/candidates/ada.png' },
+  { name: 'Emilio', surname: 'Delgado', role: 'Cabeza de lista por Madrid', image: '/img/candidates/emilio.png' },
+  { name: 'Tesh', surname: 'Sidi', role: 'Candidata por Madrid', image: '/img/candidates/tesh.png' },
+  { name: 'Ernest', surname: 'Urtasun', role: 'Candidato por Barcelona', image: '/img/candidates/ernest.png' },
+];
+---
+
+<section class="candidature-home" aria-labelledby="candidature-home-title">
+  <div class="candidature-home-content">
+    <p class="candidature-home-subtitle">Candidatura</p>
+    <h2 id="candidature-home-title">Un equipo para hacerlo posible</h2>
+    <div class="candidature-grid">
+      {candidates.map((c, index) => (
+        <article class={`candidature-card${index === 0 ? ' is-default' : ''}`} style={`background-image: url('${c.image}')`} tabindex="0">
+          <div class="candidature-card-texts">
+            <h3>
+              <span>{c.name}</span>
+              <span>{c.surname}</span>
+            </h3>
+            <h4>{c.role}</h4>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .candidature-home {
+    padding: 64px 20px;
+    text-align: center;
+  }
+
+  .candidature-home-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .candidature-home-subtitle {
+    margin: 0 0 8px;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: min(24px, 6vw);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  .candidature-home h2 {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: min(100px, 14vw);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-red);
+
+  }
+
+  .candidature-grid {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr 1fr 1fr;
+    gap: 16px;
+    transition: grid-template-columns 300ms ease;
+  }
+
+  .candidature-grid:has(.candidature-card:not(.is-default):hover),
+  .candidature-grid:has(.candidature-card:not(.is-default):focus) {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+
+  .candidature-grid:has(.candidature-card:nth-child(2):hover),
+  .candidature-grid:has(.candidature-card:nth-child(2):focus) {
+    grid-template-columns: 1fr 2.5fr 1fr 1fr;
+  }
+
+  .candidature-grid:has(.candidature-card:nth-child(3):hover),
+  .candidature-grid:has(.candidature-card:nth-child(3):focus) {
+    grid-template-columns: 1fr 1fr 2.5fr 1fr;
+  }
+
+  .candidature-grid:has(.candidature-card:nth-child(4):hover),
+  .candidature-grid:has(.candidature-card:nth-child(4):focus) {
+    grid-template-columns: 1fr 1fr 1fr 2.5fr;
+  }
+
+  .candidature-card {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    min-width: 0;
+    height: 400px;
+    padding: 20px;
+    overflow: hidden;
+    border-radius: 16px;
+    background-color: var(--color-red);
+    background-repeat: no-repeat;
+    background-position: center;
+    color: var(--color-green);
+    text-align: left;
+    outline: none;
+  }
+
+  .candidature-card-texts {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .candidature-card h3 {
+    margin: 0;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 0.95;
+  }
+
+  .candidature-card h3 span {
+    display: block;
+    white-space: nowrap;
+  }
+
+  .candidature-card h4 {
+    flex: 0 0 200px;
+    margin: 0;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.1;
+    opacity: 0;
+    transition: opacity 300ms ease ;
+    text-align: right;
+  }
+
+  .candidature-card *::selection {
+  background: var(--color-purple);
+  }
+  .candidature-card *::-moz-selection {
+    background: var(--color-purple);
+  }
+  .candidature-card *::-webkit-selection {
+    background: var(--color-purple);
+  }
+
+  .candidature-card.is-default h4 {
+    opacity: 1;
+  }
+
+  .candidature-card:hover h4,
+  .candidature-card:focus h4 {
+    opacity: 1;
+  }
+
+  .candidature-grid:has(.candidature-card:not(.is-default):hover) .is-default h4,
+  .candidature-grid:has(.candidature-card:not(.is-default):focus) .is-default h4 {
+    opacity: 0;
+  }
+
+  @media (max-width: 800px) {
+    .candidature-grid {
+      grid-template-columns: repeat(2, 1fr) !important;
+      gap: 12px;
+    }
+
+    .candidature-card {
+      height: auto;
+      aspect-ratio: 1;
+      padding: 12px;
+      background-size: cover;
+    }
+
+    .candidature-card h3 {
+      font-size: clamp(28px, 9vw, 56px);
+    }
+
+    .candidature-card h4 {
+      display: none;
+    }
+  }
+</style>
