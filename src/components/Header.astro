@@ -274,6 +274,12 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
       display: none;
     }
   }
+
+  @media (min-width: 1300px) {
+    .site-header {
+      padding-inline: calc(50vw - 600px);
+    }
+  }
 </style>
 
 <script>
