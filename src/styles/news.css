@@ -164,12 +164,6 @@
 .news-back {
   color: var(--color-news-link);
   font-weight: 700;
-  text-decoration: none;
-}
-
-.news-back:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 /* Listado y parrilla */
@@ -224,24 +218,12 @@
   line-height: 1.2;
 }
 
-.news-card h2 a,
-.news-card h3 a {
-  text-decoration: none;
-}
-
 /* Toda la tarjeta es clicable */
 .news-card h2 a::after,
 .news-card h3 a::after {
   content: "";
   position: absolute;
   inset: 0;
-}
-
-.news-card:hover h2 a,
-.news-card:hover h3 a,
-.news-card a:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .news-card-date {

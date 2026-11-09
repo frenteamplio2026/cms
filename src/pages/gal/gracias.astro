@@ -1,5 +1,6 @@
 ---
 import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
 ---
 <!doctype html>
 <html lang="gl">
@@ -106,27 +107,11 @@ import Header from '../../components/Header.astro';
             </a>
           </li>
         </ul>
-        <a class="thanks-back" href="/gal/">Volver ao inicio</a>
+        <a class="thanks-back link" href="/gal/">Volver ao inicio</a>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer-row">
-      <a class="logo" href="/gal/">
-        <img src="/img/logo.svg" alt="Logotipo da Fronte Ampla" width="240" height="32">
-      </a>
-      <ul class="social"></ul>
-    </div>
-    <div class="site-footer-row">
-      <nav>
-        <ul>
-          <li><a href="/legal/">Aviso legal</a></li>
-          <li><a href="/privacidad/">Política de privacidade</a></li>
-          <li><a href="/cookies/">Política de cookies</a></li>
-        </ul>
-      </nav>
-    </div>
-  </footer>
+  <Footer lang="gl" thanks />
 </body>
 </html>

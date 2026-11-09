@@ -14,3 +14,73 @@ const { title, imageLabel } = Astro.props;
     <div class="hero-image" role="img" aria-label={imageLabel}></div>
   </div>
 </section>
+
+<style>
+  .hero {
+    --color-hero-title: var(--color-green);
+    --color-hero-text: var(--color-text);
+    --color-hero-selection: var(--color-purple);
+    --color-hero-selection-text: var(--color-green);
+    background: var(--color-red);
+    color: var(--color-hero-text);
+  }
+
+  .hero-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: space-between;
+    justify-content: center;
+    padding: clamp(24px, 6vw, 80px) clamp(16px, 4.2vw, 56px);
+  }
+
+  .hero-text *::selection {
+    background: var(--color-hero-selection);
+  }
+  .hero-text *::-moz-selection {
+    background: var(--color-hero-selection);
+  }
+  .hero-text *::-webkit-selection {
+    background: var(--color-hero-selection);
+  }
+
+  .hero-text h1 {
+    color: var(--color-hero-title) !important;
+    font-size: clamp(40px, 10vw, 120px);
+  }
+
+  .hero-image {
+    min-height: 420px;
+    background-image: url(/img/hero1.png) !important;
+    background-size: contain;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+  }
+
+  @media (max-width: 760px) {
+    .hero {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+      min-height: 240px;
+    }
+  }
+
+  @media (min-width: 1300px) {
+    .hero-text {
+      padding-left: 0;
+    }
+
+    .hero-text h1 {
+      font-size: 112px;
+    }
+  }
+</style>

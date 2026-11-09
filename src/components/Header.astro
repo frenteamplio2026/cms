@@ -13,20 +13,20 @@ const languages = [
   { lang: 'eu', label: 'EUS', title: 'Euskara', home: '/eu/', thanks: '/eu/gracias/' },
 ];
 const details = {
-  es: { home: '/', logo: '/img/logo.svg', alt: 'Logo del Frente Amplio', donate: 'Dona', menu: 'Menú', language: 'Idioma', navigation: 'Navegación principal', pages: ['Quiénes somos', 'Programa', 'Participa', 'Noticias'] },
-  ca: { home: '/cat/', logo: '/img/logo.svg', alt: 'Logotip del Front Ampli', donate: 'Dona', menu: 'Menú', language: 'Idioma', navigation: 'Navegació principal', pages: ['Qui som', 'Programa', 'Participa', 'Notícies'] },
-  gl: { home: '/gal/', logo: '/img/logo.svg', alt: 'Logotipo da Fronte Ampla', donate: 'Doa', menu: 'Menú', language: 'Idioma', navigation: 'Navegación principal', pages: ['Quen somos', 'Programa', 'Participa', 'Noticias'] },
-  eu: { home: '/eu/', logo: '/img/logo.svg', alt: thanks ? 'Fronte Zabalaaren logotipoa' : 'Fronte Zabalaren logotipoa', donate: 'Eman', menu: 'Menua', language: 'Hizkuntza', navigation: 'Nabigazio nagusia', pages: ['Nor gara', 'Programa', 'Parte hartu', 'Albisteak'] },
+  es: { home: '/', alt: 'Logo del Frente Amplio', donate: 'Hacer una donación', menu: 'Menú', language: 'Idioma', navigation: 'Navegación principal', pages: ['Quiénes somos', 'Programa', 'Participa', 'Noticias'] },
+  ca: { home: '/cat/', alt: 'Logotip del Front Ampli', donate: 'Fes una donació', menu: 'Menú', language: 'Idioma', navigation: 'Navegació principal', pages: ['Qui som', 'Programa', 'Participa', 'Notícies'] },
+  gl: { home: '/gal/', alt: 'Logotipo da Fronte Ampla', donate: 'Fai unha doazón', menu: 'Menú', language: 'Idioma', navigation: 'Navegación principal', pages: ['Quen somos', 'Programa', 'Participa', 'Noticias'] },
+  eu: { home: '/eu/', alt: 'Fronte Zabalaaren logotipoa', donate: 'Egin dohaintza bat', menu: 'Menua', language: 'Hizkuntza', navigation: 'Nabigazio nagusia', pages: ['Nor gara', 'Programa', 'Parte hartu', 'Albisteak'] },
 }[lang];
 const pages = ['/quienes-somos/', '/programa/', '/participa/', '/noticias/'];
 const currentLanguage = languages.find((language) => language.lang === lang)!;
 ---
 <header class="site-header">
-  <a class="logo" href={logoHref ?? details.home}>
-    <img src={details.logo} alt={details.alt} width="240" height="32">
+  <a class="logo" href={details.home}>
+    <img src="/img/logo-green.svg" alt={details.alt} width="126" height="44.5">
   </a>
   <nav class="header-nav" aria-label={details.navigation}>
-    {pages.map((href, index) => <a href={href}>{details.pages[index]}</a>)}
+    {pages.map((href, index) => <a class="link" href={href}>{details.pages[index]}</a>)}
   </nav>
   <div class="header-actions">
     <a class="btn" href="https://cause.lundadonate.org/frenteamplio/donar" target="_blank" rel="noopener">{details.donate}</a>
@@ -68,36 +68,79 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
     z-index: 999;
     color: var(--color-text);
   }
-
-  .site-header a { color: inherit; }
-  .logo { grid-area: logo; font-size: 22px; font-weight: 700; text-decoration: none; text-transform: uppercase; }
-  .logo img { width: min(190px, 37vw); height: auto; }
-  .header-actions { grid-area: actions; justify-self: start; display: flex; align-items: center; }
+  .site-header a {
+    color: inherit;
+  }
+  .logo {
+    grid-area: logo;
+    font-size: 22px;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+  .logo img {
+    width: min(190px, 126px);
+    height: auto;
+  }
+  .header-actions {
+    grid-area: actions;
+    justify-self: start;
+    display: flex;
+    align-items: center;
+  }
   .site-header a.btn {
     color: var(--color-text);
-    padding: 4px 12px 3px;
-    border: 1px solid currentColor;
-    box-shadow: none;
+    background: var(--color-green);
     white-space: nowrap;
   }
-  .site-header a.btn::before { display: none !important; content: none; }
-  .header-nav, .header-language { display: none; }
-  .header-mobile { grid-area: menu; justify-self: end; }
+  .site-header a.btn::before {
+    display: none !important;
+    content: none;
+  }
+  .header-nav, .header-language {
+    display: none;
+  }
+  .header-mobile {
+    grid-area: menu;
+    justify-self: end;
+  }
 
-  summary { cursor: pointer; list-style: none; }
-  summary::-webkit-details-marker { display: none; }
-  summary:focus-visible, a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  summary {
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary:focus-visible,
+  a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
   .header-mobile > summary {
     display: grid;
     place-items: center;
     width: 44px;
     height: 44px;
   }
-  .menu-icon { display: grid; gap: 5px; width: 24px; }
-  .menu-icon span { display: block; height: 2px; background: currentColor; }
-  .header-mobile[open] .menu-icon span:first-child { transform: translateY(7px) rotate(45deg); }
-  .header-mobile[open] .menu-icon span:nth-child(2) { visibility: hidden; }
-  .header-mobile[open] .menu-icon span:last-child { transform: translateY(-7px) rotate(-45deg); }
+  .menu-icon {
+    display: grid;
+    gap: 5px;
+    width: 24px;
+  }
+  .menu-icon span {
+    display: block;
+    height: 2px;
+    background: currentColor;
+  }
+  .header-mobile[open] .menu-icon span:first-child {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .header-mobile[open] .menu-icon span:nth-child(2) {
+    visibility: hidden;
+  }
+  .header-mobile[open] .menu-icon span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+  }
   .mobile-panel {
     position: absolute;
     top: 100%;
@@ -114,46 +157,101 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
     padding: 12px 0;
     border-bottom: 1px solid rgb(24 24 27 / 0.25);
     font-size: 20px;
-    font-weight: 700;
-    text-decoration: none;
   }
-  .mobile-languages { padding-top: 20px; }
-  .mobile-language-label { display: block; margin-bottom: 10px; font-size: 14px; }
-  .mobile-languages div { display: flex; flex-wrap: wrap; gap: 8px; }
+  .mobile-languages {
+    padding-top: 20px;
+  }
+  .mobile-language-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+  .mobile-languages div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
   .mobile-languages a {
     min-width: 44px;
     padding: 6px 8px;
     text-align: center;
-    text-decoration: none;
-    font-weight: 700;
     border: 1px solid currentColor;
   }
-  .mobile-languages a[aria-current] { background: var(--color-text); color: var(--color-bg); }
+  .mobile-languages a[aria-current] {
+    background: var(--color-text);
+    color: var(--color-bg);
+  }
 
   @media (min-width: 1024px) {
-    .site-header { grid-template-areas: 'logo navigation actions'; gap: 24px; }
-    .logo { justify-self: start; }
-    .logo img { width: 215px; }
-    .header-nav { grid-area: navigation; display: flex; align-items: center; gap: 24px; }
-    .header-nav a { font-weight: 700; text-decoration: none; white-space: nowrap; }
-    .header-nav a:hover, .mobile-nav a:hover { text-decoration: underline; }
-    .header-actions { justify-self: end; gap: 16px; }
-    .header-language { display: block; position: relative; }
-    .header-language summary { display: flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; }
-    .chevron { width: 7px; height: 7px; border-right: 2px solid; border-bottom: 2px solid; transform: rotate(45deg); margin-top: -4px; }
+    .site-header {
+      grid-template-areas: 'logo navigation actions'; gap: 24px; }
+    .logo {
+      justify-self: start;
+    }
+    .logo img {
+      width: 126px;
+    }
+    .header-nav {
+      grid-area: navigation;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .header-nav a {
+      white-space: nowrap;
+    }
+    .header-actions {
+      justify-self: end;
+      gap: 16px;
+    }
+    .header-language {
+      display: block;
+      position: relative;
+    }
+    .header-language summary {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      font-weight: 700;
+    }
+    .chevron {
+      width: 7px;
+      height: 7px;
+      border-right: 2px solid;
+      border-bottom: 2px solid;
+      transform: rotate(45deg);
+      margin-top: -4px;
+    }
     .language-options {
       position: absolute;
       top: 100%;
       right: 0;
       min-width: 150px;
       padding: 6px;
-      background: var(--color-red);
+      background: var(--color-green);
       box-shadow: 0 6px 12px rgb(0 0 0 / 0.18);
     }
-    .language-options a { display: flex; gap: 10px; padding: 8px; font-weight: 700; text-decoration: none; }
-    .language-options a span { font-weight: 400; }
-    .language-options a:hover, .language-options a[aria-current] { background: var(--color-text); color: var(--color-bg); }
-    .header-mobile { display: none; }
+    .language-options a {
+      display: flex;
+      gap: 10px;
+      padding: 8px;
+      font-weight: 700;
+    }
+    .language-options a span {
+      font-weight: 400;
+    }
+    .language-options a:hover {
+      background: var(--color-purple);
+      color: var(--color-red);
+    }
+    .language-options a[aria-current] {
+      background: var(--color-red);
+      color: var(--color-green);
+    }
+    .header-mobile {
+      display: none;
+    }
   }
 </style>
 

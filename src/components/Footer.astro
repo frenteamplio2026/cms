@@ -1,10 +1,22 @@
 ---
-// Copia de public/index.html: si cambia allí, hay que cambiarlo aquí.
+interface Props {
+  lang?: 'es' | 'ca' | 'gl' | 'eu';
+  thanks?: boolean;
+  logoHref?: string;
+}
+
+const { lang = 'es', thanks = false, logoHref } = Astro.props;
+const details = {
+  es: { home: '/', logo: '/img/logo.svg', alt: 'Logo del Frente Amplio', legal: 'Aviso legal', privacy: 'Política de privacidad', cookies: 'Política de cookies' },
+  ca: { home: '/cat/', logo: '/img/logo-cat.svg', alt: 'Logotip del Front Ampli', legal: 'Avís legal', privacy: 'Política de privacitat', cookies: 'Política de cookies' },
+  gl: { home: '/gal/', logo: '/img/logo.svg', alt: 'Logotipo da Fronte Ampla', legal: 'Aviso legal', privacy: 'Política de privacidade', cookies: 'Política de cookies' },
+  eu: { home: '/eu/', logo: '/img/logo.svg', alt: thanks ? 'Fronte Zabalaaren logotipoa' : 'Fronte Zabalaren logotipoa', legal: 'Lege-oharra', privacy: 'Pribatutasun-politika', cookies: 'Cookien politika' },
+}[lang];
 ---
 <footer class="site-footer">
   <div class="site-footer-row">
-    <a class="logo" href="/">
-      <img src="/img/logo.svg" alt="Logo del Frente Amplio" width="240" height="32">
+    <a class="logo" href={logoHref ?? details.home}>
+      <img src={details.logo} alt={details.alt} width="240" height="32">
     </a>
     <ul class="social">
       <li>
@@ -60,10 +72,113 @@
   <div class="site-footer-row">
     <nav>
       <ul>
-        <li><a href="/legal/">Aviso legal</a></li>
-        <li><a href="/privacidad/">Política de privacidad</a></li>
-        <li><a href="/cookies/">Política de cookies</a></li>
+        <li><a class="link" href="/legal/">{details.legal}</a></li>
+        <li><a class="link" href="/privacidad/">{details.privacy}</a></li>
+        <li><a class="link" href="/cookies/">{details.cookies}</a></li>
       </ul>
     </nav>
   </div>
 </footer>
+
+<style>
+  .site-footer {
+    --color-footer-bg: var(--color-brown);
+    --color-footer-text: var(--color-text);
+    padding: 36px clamp(16px, 4vw, 48px) 20px;
+    background-color: var(--color-footer-bg);
+    color: var(--color-footer-text);
+  }
+
+  .site-footer .logo {
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .site-footer .logo img {
+    height: 32px;
+    width: auto;
+  }
+
+  .site-footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 32px 16px;
+    margin-bottom: 16px;
+  }
+
+  @media screen and (min-width: 572px) {
+    .site-footer-row { justify-content: space-between; }
+  }
+
+  .site-footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .site-footer ul li {
+    list-style: none;
+    font-size: 16px;
+  }
+  .site-footer ul li a {
+    color: inherit;
+    font-weight: 600;
+  }
+  .site-footer nav ul li a:hover::before {
+    transform: scaleX(1);
+  }
+  .site-footer nav {
+    margin-top: 16px;
+  }
+
+  .social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+  }
+  .social li {
+    list-style: none;
+  }
+  .social li a {
+    color: inherit;
+  }
+  .social li a span {
+    position: absolute;
+    height: 1px;
+    width: 1px;
+    clip: rect(1px, 1px, 1px, 1px);
+    overflow: hidden;
+  }
+  .social li a svg {
+    fill: var(--color-text) !important;
+    transition: fill 0.2s ease, transform 0.2s ease;
+    height: auto;
+  }
+  .social li a:hover svg {
+    fill: var(--color-red) !important;
+    transform: scale(1.1);
+  }
+
+  @media (max-width: 420px) {
+    .site-footer .social {
+      gap: 12px;
+    }
+  }
+  @media (min-width: 768px) {
+    .social li a svg {
+      width: 30px;
+    }
+  }
+  @media (min-width: 1200px) {
+    .social li a svg {
+      width: 38px;
+    }
+  }
+</style>
