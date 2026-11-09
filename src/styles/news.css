@@ -3,10 +3,10 @@
 :root {
   --color-nav-border: #e4e4e7;
   --color-news-meta: var(--color-muted);
-  --color-news-link: var(--color-primary);
-  --color-news-quote: var(--color-primary);
-  --color-category-press-release: var(--color-secondary);
-  --color-category-statement: var(--color-terciary);
+  --color-news-link: var(--color-red);
+  --color-news-quote: var(--color-red);
+  --color-category-press-release: var(--color-green);
+  --color-category-statement: var(--color-purple);
 }
 
 /** News **/
