@@ -3,6 +3,7 @@
 // Los <script> y <style> llevan is:inline para que Astro los deje como están.
 import NewsHome from '../components/NewsHome.astro';
 import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
 ---
 <!doctype html>
 <html lang="es">
@@ -47,14 +48,7 @@ import Header from '../components/Header.astro';
   <Header logoHref="./" />
 
   <main>
-    <section class="hero">
-      <div class="hero-wrap">
-        <div class="hero-text">
-          <h1>Un voto como una casa</h1>
-        </div>
-        <div class="hero-image" role="img" aria-label="Imagen principal"></div>
-      </div>
-    </section>
+    <Hero title="Un voto como una casa" imageLabel="Imagen principal" />
     <NewsHome title="Últimas noticias" moreLabel="Ver todas las noticias →" />
   </main>
 

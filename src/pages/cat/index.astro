@@ -1,6 +1,7 @@
 ---
 import NewsHome from '../../components/NewsHome.astro';
 import Header from '../../components/Header.astro';
+import Hero from '../../components/Hero.astro';
 ---
 <!doctype html>
 <html lang="ca">
@@ -44,14 +45,7 @@ import Header from '../../components/Header.astro';
   <Header lang="ca" />
 
   <main>
-    <section class="hero">
-      <div class="hero-wrap">
-        <div class="hero-text">
-          <h1>És l'hora del Front Ampli</h1>
-        </div>
-        <div class="hero-image" role="img" aria-label="Imatge principal"></div>
-      </div>
-    </section>
+    <Hero title="Un vot com una casa" imageLabel="Imatge principal" />
 
     <NewsHome title="Últimes notícies" moreLabel="Veure totes les notícies →" />
   </main>
