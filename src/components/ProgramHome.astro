@@ -1,0 +1,168 @@
+---
+interface Props {
+  lang: 'es' | 'ca' | 'gl' | 'eu';
+}
+
+const { lang } = Astro.props;
+const copy = {
+  es: {
+    title: 'Un programa para vivir a lo grande',
+    links: [
+      { title: 'Tax the rich', subtitle: 'Un impuesto a las grandes fortunas para cambiar el país' },
+      { title: 'Casas para todos', subtitle: 'Vamos a acabar con el negocio del rentismo' },
+    ],
+    button: 'Consulta todo el programa',
+  },
+  ca: {
+    title: 'Un programa per viure a l’engròs',
+    links: [
+      { title: 'Tax the rich', subtitle: 'Un impost a les grans fortunes per canviar el país' },
+      { title: 'Cases per a tothom', subtitle: 'Acabarem amb el negoci del rendisme' },
+    ],
+    button: 'Consulta tot el programa',
+  },
+  gl: {
+    title: 'Un programa para vivir ao grande',
+    links: [
+      { title: 'Tax the rich', subtitle: 'Un imposto ás grandes fortunas para cambiar o país' },
+      { title: 'Casas para todos', subtitle: 'Imos acabar co negocio do rendismo' },
+    ],
+    button: 'Consulta todo o programa',
+  },
+  eu: {
+    title: 'Handi bizitzeko programa bat',
+    links: [
+      { title: 'Tax the rich', subtitle: 'Fortuna handiei zerga bat, herrialdea aldatzeko' },
+      { title: 'Etxebizitzak guztiontzat', subtitle: 'Errentismoaren negozioarekin amaituko dugu' },
+    ],
+    button: 'Kontsultatu programa osoa',
+  },
+}[lang];
+const urls = ['/programa-tax-the-rich', '/programa-rentismo'];
+---
+
+<section class="program-home" aria-labelledby="program-home-title">
+  <div class="program-home-content">
+    <h2 id="program-home-title">{copy.title}</h2>
+    <div class="program-links">
+      {copy.links.map((link, index) => (
+        <a class="program-link" href={urls[index]}>
+          <span class="program-link-title-reserve" aria-hidden="true">{link.title}</span>
+          <span class="program-link-title">{link.title}</span>
+          <span class="program-link-subtitle">{link.subtitle}</span>
+        </a>
+      ))}
+    </div>
+    <a class="btn" href="/programa/">{copy.button}</a>
+  </div>
+</section>
+
+<style>
+  .program-home {
+    background: var(--color-green);
+    color: var(--color-text);
+    text-align: center;
+    overflow: clip;
+  }
+
+  .program-home-content {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 64px 20px;
+  }
+
+  .program-home h2 {
+    margin: 0 0 32px;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+
+  .program-home .btn {
+    border: 1px solid var(--color-text);
+  }
+
+  .program-links {
+    display: grid;
+    gap: 20px;
+    margin-bottom: 32px;
+  }
+
+  .program-link {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'title' 'subtitle';
+    align-items: center;
+    justify-items: center;
+    color: inherit;
+  }
+
+  .program-link-title,
+  .program-link-title-reserve {
+    grid-area: title;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1.05;
+    overflow-wrap: anywhere;
+  }
+
+  .program-link-title {
+    transition: font-size 200ms ease;
+  }
+
+  .program-link-title-reserve {
+    visibility: hidden;
+    font-size: 100px;
+  }
+
+  .program-link-subtitle {
+    grid-area: subtitle;
+    font-size: 20px;
+    line-height: 1.3;
+    opacity: 0;
+    transition: opacity 200ms ease;
+  }
+
+  .program-link:hover .program-link-title,
+  .program-link:focus-visible .program-link-title {
+    font-size: 100px;
+  }
+
+  .program-link:hover .program-link-subtitle,
+  .program-link:focus-visible .program-link-subtitle {
+    opacity: 1;
+  }
+
+  @media (max-width: 700px) {
+    .program-home-content {
+      padding: 48px 20px;
+    }
+
+    .program-link-title,
+    .program-link-title-reserve,
+    .program-link:hover .program-link-title,
+    .program-link:focus-visible .program-link-title {
+      font-size: 40px;
+    }
+
+    .program-link-subtitle {
+      font-size: 18px;
+    }
+  }
+
+  @media (hover: none) {
+    .program-link-subtitle {
+      opacity: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .program-link-title,
+    .program-link-subtitle {
+      transition: none;
+    }
+  }
+</style>

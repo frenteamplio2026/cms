@@ -256,35 +256,6 @@ li {
   border: none;
   user-select: none;
   cursor: pointer;
-  transition: all 100ms linear;
-  isolation: isolate;
-}
-
-.btn:active {
-  box-shadow: inset 0 0 0 4px #043b3f6b;
-}
-
-.btn::before {
-  content: "";
-  width: 100%;
-  height: 100%;
-  background-color: var(--color-button-bg);
-  color: var(--color-button-text);
-  position: absolute;
-  border-radius: inherit;
-  z-index: -1;
-  top: 0;
-  left: 0;
-  transition: all 500ms ease-in-out;
-  opacity: 0;
-  animation: flash 100ms ease-in-out;
-  transform: scaleX(2) scaleY(2);
-  pointer-events: none;
-}
-
-.btn:hover::before {
-  opacity: 1;
-  transform: scaleX(1) scaleY(1);
 }
 
 @keyframes flash {
@@ -387,7 +358,7 @@ main {
   width: min(100% - 40px, 820px);
   margin-left: auto;
   margin-right: auto;
-  min-height: calc(100vh - 112px);
+  min-height: calc(100vh - 168px);
 }
 
 .textpage-back {
