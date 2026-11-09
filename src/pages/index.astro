@@ -1,10 +1,9 @@
 ---
-// Home de castellano. Es public/index.html movida tal cual, más la sección de noticias.
-// Los <script> y <style> llevan is:inline para que Astro los deje como están.
 import NewsHome from '../components/NewsHome.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Hero from '../components/Hero.astro';
+import Banner from '../components/Banner.astro';
 ---
 <!doctype html>
 <html lang="es">
@@ -50,6 +49,7 @@ import Hero from '../components/Hero.astro';
 
   <main>
     <Hero title="Un voto como una casa" imageLabel="Imagen principal" />
+    <Banner lang="es" />
     <NewsHome title="Últimas noticias" moreLabel="Ver todas las noticias →" />
   </main>
 
