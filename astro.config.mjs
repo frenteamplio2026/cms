@@ -5,5 +5,8 @@ import vue from '@astrojs/vue';
 export default defineConfig({
   site: process.env.SITE_URL || 'https://frenteamplio.info',
   base: process.env.BASE_PATH || '/',
+  devToolbar: {
+    enabled: false,
+  },
   integrations: [vue()],
 });

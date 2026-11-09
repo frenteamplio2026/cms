@@ -1,12 +1,30 @@
 ---
-// Copia de public/index.html: si cambia allí, hay que cambiarlo aquí.
+interface Props {
+  lang?: 'es' | 'ca' | 'gl' | 'eu';
+  thanks?: boolean;
+  logoHref?: string;
+}
+
+const { lang = 'es', thanks = false, logoHref } = Astro.props;
+const languages = [
+  { lang: 'es', label: 'ES', title: 'Español', home: '/', thanks: '/gracias/' },
+  { lang: 'ca', label: 'CAT', title: 'Català', home: '/cat/', thanks: '/cat/gracias/' },
+  { lang: 'gl', label: 'GAL', title: 'Galego', home: '/gal/', thanks: '/gal/gracias/' },
+  { lang: 'eu', label: 'EUS', title: 'Euskara', home: '/eu/', thanks: '/eu/gracias/' },
+];
+const details = {
+  es: { home: '/', logo: '/img/logo.svg', alt: 'Logo del Frente Amplio', donate: 'Dona' },
+  ca: { home: '/cat/', logo: '/img/logo.svg', alt: 'Logotip del Front Ampli', donate: 'Dona' },
+  gl: { home: '/gal/', logo: '/img/logo.svg', alt: 'Logotipo da Fronte Ampla', donate: 'Doa' },
+  eu: { home: '/eu/', logo: '/img/logo.svg', alt: thanks ? 'Fronte Zabalaaren logotipoa' : 'Fronte Zabalaren logotipoa', donate: 'Eman' },
+}[lang];
 ---
 <header class="site-header">
-  <a class="logo" href="/">
-    <img src="/img/logo.svg" alt="Logo del Frente Amplio" width="240" height="32">
+  <a class="logo" href={logoHref ?? details.home}>
+    <img src={details.logo} alt={details.alt} width="240" height="32">
   </a>
   <div class="header-actions">
-    <nav class="lang-switch" aria-label="Idioma"><a href="/" lang="es" hreflang="es" data-lang="es" title="Español" aria-current="true">ES</a><a href="/cat/" lang="ca" hreflang="ca" data-lang="ca" title="Català">CAT</a><a href="/gal/" lang="gl" hreflang="gl" data-lang="gl" title="Galego">GAL</a><a href="/eu/" lang="eu" hreflang="eu" data-lang="eu" title="Euskara">EUS</a></nav>
-    <a class="btn btn-small" href="https://cause.lundadonate.org/frenteamplio/donar" target="_blank" rel="noopener">Dona</a>
+    <nav class="lang-switch" aria-label={lang === 'eu' ? 'Hizkuntza' : 'Idioma'}>{languages.map((language) => <a href={thanks ? language.thanks : language.home} lang={language.lang} hreflang={language.lang} data-lang={language.lang} title={language.title} aria-current={lang === language.lang ? 'true' : undefined}>{language.label}</a>)}</nav>
+    <a class="btn btn-small" href="https://cause.lundadonate.org/frenteamplio/donar" target="_blank" rel="noopener">{details.donate}</a>
   </div>
 </header>

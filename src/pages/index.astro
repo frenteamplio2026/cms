@@ -2,26 +2,7 @@
 // Home de castellano. Es public/index.html movida tal cual, más la sección de noticias.
 // Los <script> y <style> llevan is:inline para que Astro los deje como están.
 import NewsHome from '../components/NewsHome.astro';
-import { ORGANIZATION, ORGANIZATION_ID, SITE, WEBSITE, WEBSITE_ID, jsonLd } from '../lib/organization';
-
-const homeJsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    ORGANIZATION,
-    WEBSITE,
-    {
-      '@type': 'WebPage',
-      '@id': `${SITE}#webpage`,
-      url: SITE,
-      name: 'Frente Amplio - Elecciones generales 29N',
-      description: 'Es la hora del Frente Amplio para las elecciones generales de en España el 29N',
-      inLanguage: 'es',
-      isPartOf: { '@id': WEBSITE_ID },
-      about: { '@id': ORGANIZATION_ID },
-      primaryImageOfPage: `${SITE}img/og.jpg`,
-    },
-  ],
-};
+import Header from '../components/Header.astro';
 ---
 <!doctype html>
 <html lang="es">
@@ -49,7 +30,6 @@ const homeJsonLd = {
   <link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/">
   <link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/">
   <link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/">
-  <script type="application/ld+json" set:html={jsonLd(homeJsonLd)} />
   <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
   <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
   <link rel="shortcut icon" href="/favicon/favicon.ico" />
@@ -64,15 +44,7 @@ const homeJsonLd = {
 </head>
 
 <body class="body-home">
-  <header class="site-header">
-    <a class="logo" href="./">
-      <img src="/img/logo.svg" alt="Logo del Frente Amplio" width="240" height="32">
-    </a>
-    <div class="header-actions">
-      <nav class="lang-switch" aria-label="Idioma"><a href="/" lang="es" hreflang="es" data-lang="es" title="Español" aria-current="true">ES</a><a href="/cat/" lang="ca" hreflang="ca" data-lang="ca" title="Català">CAT</a><a href="/gal/" lang="gl" hreflang="gl" data-lang="gl" title="Galego">GAL</a><a href="/eu/" lang="eu" hreflang="eu" data-lang="eu" title="Euskara">EUS</a></nav>
-      <a class="btn btn-small" href="https://cause.lundadonate.org/frenteamplio/donar" target="_blank" rel="noopener">Dona</a>
-    </div>
-  </header>
+  <Header logoHref="./" />
 
   <main>
     <section class="hero">
@@ -81,13 +53,6 @@ const homeJsonLd = {
           <h1>Un voto como una casa</h1>
         </div>
         <div class="hero-image" role="img" aria-label="Imagen principal"></div>
-      </div>
-    </section>
-
-    <section class="join" id="apuntate">
-      <div class="join-inner">
-        <script is:inline src="https://actionnetwork.org/widgets/v6/form/apoya-al-frente-amplio-para-las-elecciones-generales-del-29n?format=js&amp;source=widget"></script>
-        <div id="can-form-area-apoya-al-frente-amplio-para-las-elecciones-generales-del-29n" style="width: 100%"><!-- this div is the target for our HTML insertion --></div>
       </div>
     </section>
     <NewsHome title="Últimas noticias" moreLabel="Ver todas las noticias →" />
@@ -152,9 +117,9 @@ const homeJsonLd = {
     <div class="site-footer-row">
       <nav>
         <ul>
-          <li><a href="/legal.html">Aviso legal</a></li>
-          <li><a href="/privacidad.html">Política de privacidad</a></li>
-          <li><a href="/cookies.html">Política de cookies</a></li>
+          <li><a href="/legal/">Aviso legal</a></li>
+          <li><a href="/privacidad/">Política de privacidad</a></li>
+          <li><a href="/cookies/">Política de cookies</a></li>
         </ul>
       </nav>
     </div>

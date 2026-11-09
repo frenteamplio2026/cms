@@ -90,47 +90,48 @@ h6 {
 /** Common styles **/
 
 :root {
-  --color-primary: #F03C00;
-  --color-primary-alt: #f4ada1;
-  --color-primary-text: #ffffff;
-  --color-secondary: #CAE776;
-  --color-secondary-alt: #d6ff56;
-  --color-terciary: #CAB9EE;
-  --color-terciary-alt: #7370fd;
+  --color-red: #F03C00;
+  --color-red-alt: #f4ada1;
+  --color-red-text: #ffffff;
+  --color-green: #CAE776;
+  --color-green-alt: #d6ff56;
+  --color-purple: #CAB9EE;
+  --color-purple-alt: #7370fd;
+  --color-brown: #ECE1DB;
 
   --color-bg: #ffffff;
   --color-text: #18181b;
-  --color-selection: var(--color-secondary);
+  --color-selection: var(--color-green);
   --color-muted: #555555;
-  --color-social: var(--color-primary);
-  --color-social-hover: var(--color-primary-alt);
+  --color-social: var(--color-red);
+  --color-social-hover: var(--color-red-alt);
   --color-whatsapp: #25d366;
   --color-whatsapp-text: #ffffff;
   
-  --color-button-bg: var(--color-primary);
-  --color-button-text: var(--color-primary-text);
+  --color-button-bg: var(--color-red);
+  --color-button-text: var(--color-red-text);
   
-  --color-hero-title: var(--color-secondary);
+  --color-hero-title: var(--color-green);
   --color-hero-text: var(--color-text);
-  --color-hero-selection: var(--color-terciary);
-  --color-hero-selection-text: var(--color-secondary);
+  --color-hero-selection: var(--color-purple);
+  --color-hero-selection-text: var(--color-green);
   
   --color-form-bg: #FFFFFF;
   --color-form-text: var(--color-text);
-  --color-form-selection: var(--color-terciary);
+  --color-form-selection: var(--color-purple);
   --color-form-border: var(--color-text);
-  --color-form-required: var(--color-primary);
-  --color-form-focus: var(--color-terciary-alt);
-  --color-form-checkbox: var(--color-secondary);
-  --color-form-message-error: var(--color-primary);
-  --color-form-message-invalid: var(--color-primary);
-  --color-form-message-success: var(--color-secondary);
+  --color-form-required: var(--color-red);
+  --color-form-focus: var(--color-purple-alt);
+  --color-form-checkbox: var(--color-green);
+  --color-form-message-error: var(--color-red);
+  --color-form-message-invalid: var(--color-red);
+  --color-form-message-success: var(--color-green);
   
-  --color-footer-bg: var(--color-primary);
+  --color-footer-bg: var(--color-brown);
   --color-footer-text: var(--color-text);
 
-  --color-legal-link: var(--color-primary);
-  --color-textpage-back: var(--color-primary);
+  --color-legal-link: var(--color-red);
+  --color-textpage-back: var(--color-red);
 }
 
 *::selection {
@@ -245,7 +246,7 @@ li {
 }
 
 .primary {
-  color: var(--color-primary) !important;
+  color: var(--color-red) !important;
 }
 
 /** Header **/
@@ -255,7 +256,7 @@ li {
   justify-content: space-between;
   padding: 10px clamp(16px, 4vw, 48px);
   gap: 10px;
-  background: var(--color-primary);
+  background: var(--color-red);
 }
 
 .site-header a {
@@ -311,12 +312,12 @@ li {
 
 .body-thanks .lang-switch a[aria-current] {
   background: var(--color-bg);
-  color: var(--color-primary);
+  color: var(--color-red);
 }
 
 .body-thanks .site-header,
 .body-textpage .site-header {
-  background: var(--color-primary);
+  background: var(--color-red);
 }
 
 .body-thanks .site-header a.btn {
@@ -339,7 +340,7 @@ li {
 /** Hero section **/
 
 .hero {
-  background: var(--color-primary) !important;
+  background: var(--color-red) !important;
   color: var(--color-hero-text);
 }
 
@@ -718,7 +719,7 @@ li {
 }
 
 .share-whatsapp-alt {
-  background: var(--color-primary);
+  background: var(--color-red);
 }
 
 .share-whatsapp::before {
@@ -738,7 +739,7 @@ li {
 
 .thanks-social li a svg {
   width: 42px !important;
-  fill: var(--color-primary) !important;
+  fill: var(--color-red) !important;
 }
 
 .thanks-back {
@@ -878,5 +879,5 @@ li {
 }
 
 #can_embed_form a {
-  color: var(--color-primary) !important;
+  color: var(--color-red) !important;
 }
