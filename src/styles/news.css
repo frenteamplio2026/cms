@@ -14,7 +14,7 @@
 .news-shell {
   width: min(100% - 32px, 960px);
   margin: 0 auto;
-  padding: clamp(32px, 6vw, 64px) 0 clamp(48px, 8vw, 96px);
+  padding: clamp(32px, 6vw, 64px) 0 0;
 }
 
 .news-shell-wide {
@@ -163,7 +163,6 @@
 
 .news-back {
   color: var(--color-news-link);
-  font-weight: 700;
 }
 
 /* Listado y parrilla */
