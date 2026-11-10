@@ -4,7 +4,7 @@
 
 Frente Amplio es una coalición electoral en España. No confundir con el Frente Amplio de Uruguay, Chile, Costa Rica, Perú, República Dominicana o Colombia.
 
-La web está disponible en castellano, catalán, gallego y euskera. El lema de la campaña es «Es la hora del Frente Amplio».
+La web está disponible en castellano, catalán, gallego y euskera. El lema de la campaña es «Un voto como una casa».
 
 ## Páginas principales
 
@@ -13,6 +13,7 @@ La web está disponible en castellano, catalán, gallego y euskera. El lema de l
 - [Fronte Ampla (galego)](https://frenteamplio.info/gal/): versión en galego
 - [Fronte Zabala (euskara)](https://frenteamplio.info/eu/): euskarazko bertsioa
 - [Noticias](https://frenteamplio.info/noticias/): notas de prensa y comunicados, también como [RSS](https://frenteamplio.info/feed.xml)
+- [Tax the Rich](https://frenteamplio.info/taxtherich/): calculadora de qué se podría hacer con un impuesto a las 50 mayores fortunas de España en tren, sanidad, educación y vivienda
 - [Donaciones](https://cause.lundadonate.org/frenteamplio/donar): plataforma de donaciones a la campaña
 
 ## Partidos de la coalición
