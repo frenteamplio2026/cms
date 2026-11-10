@@ -10,6 +10,10 @@ backend:
     deleteMedia: 'Imagen: borrar "{{path}}"'
 
 publish_mode: simple
+i18n:
+  structure: multiple_folders
+  locales: [es, ca, gl, eu]
+  default_locale: es
 locale: es
 site_url: https://frenteamplio.info
 media_folder: src/assets/noticias
@@ -72,6 +76,7 @@ collections:
     create: true
     delete: true
     slug: '{{fields.url}}'
+    i18n: true
     media_folder: /src/assets/medidas
     public_folder: /uploads/medidas
     summary: "{{draft | ternary('BORRADOR · ', '')}}{{principal | ternary('★ ', '')}}{{title}} · {{category}} · editado por {{updated_by | default('—')}}"
@@ -82,18 +87,20 @@ collections:
       - { label: Principales, field: principal, pattern: true }
       - { label: Borradores, field: draft, pattern: true }
     fields:
-      - { name: draft, label: Borrador, widget: boolean, default: false, required: false, hint: 'Mientras esté marcada, la medida no se publica.' }
-      - { name: url, label: URL, widget: noticia-url, required: false, hint: 'Se fija al crear la medida y no cambia aunque se edite el título.' }
+      - { name: draft, label: Borrador, widget: boolean, default: false, required: false, hint: 'Mientras esté marcada, la medida no se publica.', i18n: duplicate }
+      - { name: url, label: URL, widget: noticia-url, required: false, hint: 'Se fija al guardar por primera vez la medida en este idioma y no cambia aunque se edite el título.', i18n: true }
       - name: title
         label: Título
+        i18n: true
         widget: string
         hint: 'El nombre de la medida, corto: sale en grande en la tarjeta.'
         pattern: ['^.{1,160}$', 'Máximo 160 caracteres']
-      - { name: created_by, widget: hidden, required: false }
-      - { name: updated_by, widget: hidden, required: false }
-      - { name: summary, label: Resumen, widget: text, hint: 'Una o dos frases sobre de qué va la medida. Sale en la tarjeta, bajo el título y al compartir en redes.' }
+      - { name: created_by, widget: hidden, required: false, i18n: duplicate }
+      - { name: updated_by, widget: hidden, required: false, i18n: duplicate }
+      - { name: summary, label: Resumen, widget: text, hint: 'Una o dos frases sobre de qué va la medida. Sale en la tarjeta, bajo el título y al compartir en redes.', i18n: true }
       - name: category
         label: Categoría
+        i18n: duplicate
         widget: select
         options:
           - { label: Vivienda, value: vivienda }
@@ -102,23 +109,25 @@ collections:
           - { label: Impuestos, value: impuestos }
           - { label: Trabajo, value: trabajo }
           - { label: Exterior, value: exterior }
-      - { name: principal, label: Principal, widget: boolean, default: false, required: false, hint: 'Sale en «Principales medidas», que es lo que se ve al entrar en el programa.' }
-      - { name: order, label: Orden, widget: number, value_type: int, required: false, hint: 'Las medidas con número más bajo salen primero. Sin número, van al final, por orden alfabético.' }
-      - { name: image, label: Imagen, widget: noticia-image, required: false, hint: 'Para la tarjeta y para compartir en redes. Mínimo 1200 px de ancho. Sin imagen, la tarjeta lleva un bloque naranja.' }
-      - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.' }
+      - { name: principal, label: Principal, widget: boolean, default: false, required: false, hint: 'Sale en «Principales medidas», que es lo que se ve al entrar en el programa.', i18n: duplicate }
+      - { name: order, label: Orden, widget: number, value_type: int, required: false, hint: 'Las medidas con número más bajo salen primero. Sin número, van al final, por orden alfabético.', i18n: duplicate }
+      - { name: image, label: Imagen, widget: noticia-image, required: false, hint: 'Para la tarjeta y para compartir en redes. Mínimo 1200 px de ancho. Sin imagen, la tarjeta lleva un bloque naranja.', i18n: duplicate }
+      - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.', i18n: true }
       - name: body
         label: Texto
+        i18n: true
         widget: markdown
         modes: [rich_text]
         buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list]
         editor_components: []
       - name: faq
         label: Preguntas y respuestas
+        i18n: true
         label_singular: pregunta
         widget: list
         required: false
         summary: '{{fields.question}}'
-        hint: 'Salen al final de la medida, en desplegables.'
+        hint: 'Salen al final de la medida, en desplegables. Buscadores y asistentes de IA citan cada respuesta suelta, fuera de la página: escríbelas para que se entiendan solas.'
         fields:
-          - { name: question, label: Pregunta, widget: string }
-          - { name: answer, label: Respuesta, widget: text, hint: 'Texto sin formato. Deja una línea en blanco entre párrafos.' }
+          - { name: question, label: Pregunta, widget: string, i18n: true, hint: 'Como la haría la gente, con sus palabras. Por ejemplo: «¿Cuánto pagaría una persona con un sueldo normal?»' }
+          - { name: answer, label: Respuesta, widget: text, i18n: true, hint: 'La primera frase responde directamente. Nombra al Frente Amplio y la medida en vez de «esta medida» y da datos concretos: cifras, plazos y a quién afecta. Texto sin formato; deja una línea en blanco entre párrafos.' }

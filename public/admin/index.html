@@ -46,15 +46,50 @@
       }
     }
 
-    const PROGRAM_CATEGORIES = {
-      vivienda: 'Vivienda', 'cambio-climatico': 'Cambio climático', sanidad: 'Sanidad',
-      impuestos: 'Impuestos', trabajo: 'Trabajo', exterior: 'Exterior',
+    const PROGRAM_TEXT = {
+      es: {
+        prefix: '', back: '← Todo el programa', faq: 'Preguntas y respuestas',
+        categories: { vivienda: 'Vivienda', 'cambio-climatico': 'Cambio climático', sanidad: 'Sanidad', impuestos: 'Impuestos', trabajo: 'Trabajo', exterior: 'Exterior' },
+      },
+      ca: {
+        prefix: 'cat/', back: '← Tot el programa', faq: 'Preguntes i respostes',
+        categories: { vivienda: 'Habitatge', 'cambio-climatico': 'Canvi climàtic', sanidad: 'Sanitat', impuestos: 'Impostos', trabajo: 'Treball', exterior: 'Exterior' },
+      },
+      gl: {
+        prefix: 'gal/', back: '← Todo o programa', faq: 'Preguntas e respostas',
+        categories: { vivienda: 'Vivenda', 'cambio-climatico': 'Cambio climático', sanidad: 'Sanidade', impuestos: 'Impostos', trabajo: 'Traballo', exterior: 'Exterior' },
+      },
+      eu: {
+        prefix: 'eu/', back: '← Programa osoa', faq: 'Galderak eta erantzunak',
+        categories: { vivienda: 'Etxebizitza', 'cambio-climatico': 'Klima-aldaketa', sanidad: 'Osasuna', impuestos: 'Zergak', trabajo: 'Lana', exterior: 'Kanpo-politika' },
+      },
     };
-    const PROGRAM_RESERVED = new Set([...Object.keys(PROGRAM_CATEGORIES), 'todas']);
 
-    function newUrl(collection, title) {
+    function previewLocale(entry) {
+      const data = entry.get('data');
+      return ['ca', 'gl', 'eu'].find((locale) => entry.getIn(['i18n', locale, 'data']) === data) || 'es';
+    }
+    const PROGRAM_RESERVED = {
+      es: ['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior', 'todas'],
+      ca: ['habitatge', 'canvi-climatic', 'sanitat', 'impostos', 'treball', 'exterior', 'totes'],
+      gl: ['vivenda', 'cambio-climatico', 'sanidade', 'impostos', 'traballo', 'exterior', 'todas'],
+      eu: ['etxebizitza', 'klima-aldaketa', 'osasuna', 'zergak', 'lana', 'kanpo-politika', 'guztiak'],
+    };
+
+    function newUrl(collection, title, locale = 'es') {
       const url = shortUrl(title || '');
-      return collection === 'medidas' && PROGRAM_RESERVED.has(url) ? `${url}-1` : url;
+      return collection === 'medidas' && PROGRAM_RESERVED[locale].includes(url) ? `${url}-1` : url;
+    }
+
+    function translationUrls(entry) {
+      let result = entry;
+      for (const locale of ['ca', 'gl', 'eu']) {
+        const data = result.getIn(['i18n', locale, 'data']);
+        if (data && data.get('title') && !data.get('url')) {
+          result = result.setIn(['i18n', locale, 'data', 'url'], newUrl('medidas', data.get('title'), locale));
+        }
+      }
+      return result;
     }
 
     CMS.registerEventListener({
@@ -69,7 +104,9 @@
           if (who) data = data.set('created_by', who);
         }
         if (who) data = data.set('updated_by', who);
-        return entry.get('collection') === 'noticias' ? publishDate(data) : data;
+        if (entry.get('collection') === 'noticias') return publishDate(data);
+        if (entry.get('collection') === 'medidas') return translationUrls(entry.set('data', data));
+        return data;
       },
     });
 
@@ -96,8 +133,12 @@
       const isNew = entry.get('newRecord');
       const name = isNew ? data.get('url') || newUrl(entry.get('collection'), data.get('title')) : entry.get('slug') || '';
       const slug = urlSlug(name);
-      const section = entry.get('collection') === 'medidas' ? 'programa' : 'noticias';
-      return slug && { href: new URL(`../${section}/${slug}/`, location.href).href, isNew };
+      if (entry.get('collection') !== 'medidas') {
+        return slug && { href: new URL(`../noticias/${slug}/`, location.href).href, isNew };
+      }
+      const locale = previewLocale(entry);
+      const localeSlug = locale === 'es' ? slug : urlSlug(data.get('url') || newUrl('medidas', data.get('title'), locale));
+      return localeSlug && { href: new URL(`../${PROGRAM_TEXT[locale].prefix}programa/${localeSlug}/`, location.href).href, isNew };
     }
 
     const URL_STYLE = {
@@ -198,12 +239,16 @@
         const faq = data.get('faq');
         const items = faq && faq.toJS ? faq.toJS() : [];
         const url = previewUrl(entry);
+        const text = PROGRAM_TEXT[previewLocale(entry)];
+        if (!data.get('title')) {
+          return h('p', { style: URL_STYLE }, 'Sin traducir: esta medida no se publica en este idioma hasta que tenga título, resumen y texto.');
+        }
         return h('div', null,
           url && h('p', { style: URL_STYLE }, h('strong', null, 'URL: '), url.href),
           h('div', { className: 'measure-band' },
             h('div', { className: 'measure-column measure-band-nav' },
-              h('span', { className: 'measure-back' }, '← Todo el programa'),
-              data.get('category') && h('span', { className: 'program-tag' }, PROGRAM_CATEGORIES[data.get('category')]),
+              h('span', { className: 'measure-back' }, text.back),
+              data.get('category') && h('span', { className: 'program-tag' }, text.categories[data.get('category')]),
             ),
           ),
           h('article', { className: 'measure-column measure' },
@@ -213,9 +258,9 @@
             ),
             h('div', { className: 'measure-body' }, widgetFor('body')),
             items.length > 0 && h('section', { className: 'faq' },
-              h('h2', null, 'Preguntas y respuestas'),
+              h('h2', null, text.faq),
               items.map((item, i) => h('details', { className: 'faq-item', key: i, open: true },
-                h('summary', null, h('span', null, item.question), h('span', { className: 'faq-icon' })),
+                h('summary', null, h('h3', { className: 'faq-question' }, item.question), h('span', { className: 'faq-icon' })),
                 h('div', { className: 'faq-answer' },
                   String(item.answer || '').split(/\n\s*\n/).filter((p) => p.trim()).map((p, j) => h('p', { key: j }, p.trim())),
                 ),
