@@ -2,6 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
+import { imageFinder, slugOfFile } from './slug';
 
 export type Noticia = CollectionEntry<'noticias'>;
 
@@ -10,32 +11,13 @@ export const DEFAULT_OG_IMAGE = '/img/og.jpg';
 const TZ = 'Europe/Madrid';
 
 // Imágenes subidas desde /admin. La noticia guarda una ruta; se busca el fichero por su nombre.
-const assets = import.meta.glob<ImageMetadata>('/src/assets/noticias/*.{jpg,jpeg,png,webp,avif}', {
-  eager: true,
-  import: 'default',
-});
-const assetsByName = new Map(
-  Object.entries(assets).map(([path, img]) => [path.split('/').pop()!.normalize('NFC'), img]),
+const findImage = imageFinder(
+  import.meta.glob<ImageMetadata>('/src/assets/noticias/*.{jpg,jpeg,png,webp,avif}', { eager: true, import: 'default' }),
+  'src/assets/noticias/',
 );
 
-function findImage(path: string): ImageMetadata {
-  const name = path.split('/').pop()!.normalize('NFC');
-  const img = assetsByName.get(name);
-  if (!img) throw new Error(`No existe la imagen ${name} en src/assets/noticias/`);
-  return img;
-}
-
 /** Slug de la URL: el nombre del fichero, sin la fecha delante (noticias antiguas) y sin tildes. */
-export function slugOf(n: Noticia): string {
-  const name = n.filePath!.split('/').pop()!.replace(/\.md$/, '');
-  return name
-    .replace(/^\d{4}-\d{2}-\d{2}-/, '')
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
+export const slugOf = (n: Noticia) => slugOfFile(n.filePath!);
 
 export const urlOf = (n: Noticia) => `/noticias/${slugOf(n)}/`;
 

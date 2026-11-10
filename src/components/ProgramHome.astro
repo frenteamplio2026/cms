@@ -1,4 +1,6 @@
 ---
+import { getMedidas, programUrl, urlOf } from '../lib/programa';
+
 interface Props {
   lang: 'es' | 'ca' | 'gl' | 'eu';
 }
@@ -38,7 +40,13 @@ const copy = {
     button: 'Kontsultatu programa osoa',
   },
 }[lang];
-const urls = ['/programa-tax-the-rich', '/programa-rentismo'];
+// Las medidas enlazadas, por su nombre de fichero: en el idioma de la Home o, si no están traducidas, su programa.
+const featured = ['tax-the-rich', 'casas-para-todos'];
+const medidas = await getMedidas(lang);
+const urls = featured.map((key) => {
+  const m = medidas.find((o) => o.key === key);
+  return m ? urlOf(m) : programUrl(lang);
+});
 ---
 
 <section class="program-home" aria-labelledby="program-home-title">
@@ -53,7 +61,7 @@ const urls = ['/programa-tax-the-rich', '/programa-rentismo'];
         </a>
       ))}
     </div>
-    <a class="btn" href="/programa/">{copy.button}</a>
+    <a class="btn" href={programUrl(lang)}>{copy.button}</a>
   </div>
 </section>
 

@@ -3,6 +3,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { withBase } from '../lib/url';
 import { DEFAULT_OG_IMAGE } from '../lib/news';
+import { DEFAULT_LANG, LANGS, OG_LOCALE, type Lang } from '../lib/i18n';
 import '../styles/news.css';
 
 interface Props {
@@ -13,20 +14,35 @@ interface Props {
   type?: 'website' | 'article';
   published?: Date;
   modified?: Date;
+  lang?: Lang;
+  /** La misma página en otros idiomas (ruta por idioma, incluido el de esta), para hreflang. */
+  translations?: Partial<Record<Lang, string>>;
+  /** A dónde lleva el selector de idioma de la cabecera. Por defecto, a cada portada. */
+  languageLinks?: Partial<Record<Lang, string>>;
+  /** Para páginas que no deben salir en buscadores, como el programa de un idioma aún sin medidas. */
+  noindex?: boolean;
 }
-const { title, description = 'Frente Amplio', image = DEFAULT_OG_IMAGE, type = 'website', published, modified } = Astro.props;
+const {
+  title, description = 'Frente Amplio', image = DEFAULT_OG_IMAGE, type = 'website', published, modified,
+  lang = DEFAULT_LANG, translations = {}, languageLinks, noindex = false,
+} = Astro.props;
+const alternates = LANGS.filter((l) => translations[l]).map((l) => [l, new URL(withBase(translations[l]!), Astro.site).href]);
+const xDefault = translations[DEFAULT_LANG] && new URL(withBase(translations[DEFAULT_LANG]!), Astro.site).href;
 const fullTitle = `${title} – Frente Amplio`;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const ogImage = new URL(withBase(image), Astro.site).href;
 ---
 <!doctype html>
-<html lang="es">
+<html lang={lang}>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{fullTitle}</title>
   <meta name="description" content={description}>
+  {noindex && <meta name="robots" content="noindex, follow">}
   <link rel="canonical" href={url}>
+  {alternates.length > 1 && alternates.map(([l, href]) => <link rel="alternate" hreflang={l} href={href}>)}
+  {alternates.length > 1 && xDefault && <link rel="alternate" hreflang="x-default" href={xDefault}>}
   <link rel="alternate" type="application/rss+xml" title="Noticias – Frente Amplio" href={withBase('/feed.xml')}>
 
   <!-- Open Graph -->
@@ -38,7 +54,7 @@ const ogImage = new URL(withBase(image), Astro.site).href;
   <meta property="og:url" content={url}>
   <meta property="og:type" content={type}>
   <meta property="og:site_name" content="Frente Amplio">
-  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale" content={OG_LOCALE[lang]}>
   {published && <meta property="article:published_time" content={published.toISOString()}>}
   {modified && <meta property="article:modified_time" content={modified.toISOString()}>}
 
@@ -59,8 +75,8 @@ const ogImage = new URL(withBase(image), Astro.site).href;
   <slot name="head" />
 </head>
 <body>
-  <Header />
+  <Header lang={lang} languageLinks={languageLinks} />
   <main><slot /></main>
-  <Footer />
+  <Footer lang={lang} />
 </body>
 </html>

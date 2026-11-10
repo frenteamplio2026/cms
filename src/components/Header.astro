@@ -3,9 +3,11 @@ interface Props {
   lang?: 'es' | 'ca' | 'gl' | 'eu';
   thanks?: boolean;
   logoHref?: string;
+  /** A dónde lleva cada idioma del selector, si la página tiene traducciones (por defecto, a cada portada). */
+  languageLinks?: Partial<Record<'es' | 'ca' | 'gl' | 'eu', string>>;
 }
 
-const { lang = 'es', thanks = false, logoHref } = Astro.props;
+const { lang = 'es', thanks = false, logoHref, languageLinks = {} } = Astro.props;
 const languages = [
   { lang: 'es', label: 'ES', title: 'Español', home: '/', thanks: '/gracias/' },
   { lang: 'ca', label: 'CAT', title: 'Català', home: '/cat/', thanks: '/cat/gracias/' },
@@ -18,7 +20,10 @@ const details = {
   gl: { home: '/gal/', alt: 'Logotipo da Fronte Ampla', donate: 'Fai unha doazón', menu: 'Menú', language: 'Idioma', navigation: 'Navegación principal', pages: ['Quen somos', 'Programa', 'Participa', 'Noticias'] },
   eu: { home: '/eu/', alt: 'Fronte Zabalaaren logotipoa', donate: 'Egin dohaintza bat', menu: 'Menua', language: 'Hizkuntza', navigation: 'Nabigazio nagusia', pages: ['Nor gara', 'Programa', 'Parte hartu', 'Albisteak'] },
 }[lang];
-const pages = ['/quienes-somos/', '/programa/', '/participa/', '/noticias/'];
+const programPath = { es: '/programa/', ca: '/cat/programa/', gl: '/gal/programa/', eu: '/eu/programa/' }[lang];
+const pages = ['/quienes-somos/', programPath, '/participa/', '/noticias/'];
+const languageHref = (language: (typeof languages)[number]) =>
+  languageLinks[language.lang as keyof typeof languageLinks] ?? (thanks ? language.thanks : language.home);
 const currentLanguage = languages.find((language) => language.lang === lang)!;
 ---
 <header class="site-header">
@@ -33,7 +38,7 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
     <details class="header-language">
       <summary aria-label={`${details.language}: ${currentLanguage.title}`}>{currentLanguage.label}<span class="chevron" aria-hidden="true"></span></summary>
       <nav class="language-options" aria-label={details.language}>
-        {languages.map((language) => <a href={thanks ? language.thanks : language.home} lang={language.lang} hreflang={language.lang} data-lang={language.lang} aria-current={lang === language.lang ? 'true' : undefined}>{language.label}<span>{language.title}</span></a>)}
+        {languages.map((language) => <a href={languageHref(language)} lang={language.lang} hreflang={language.lang} data-lang={language.lang} aria-current={lang === language.lang ? 'true' : undefined}>{language.label}<span>{language.title}</span></a>)}
       </nav>
     </details>
   </div>
@@ -46,7 +51,7 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
       <a class="btn mobile-donate" href="https://cause.lundadonate.org/frenteamplio/donar" target="_blank" rel="noopener">{details.donate}</a>
       <nav class="mobile-languages" aria-label={details.language}>
         <span class="mobile-language-label">{details.language}</span>
-        <div>{languages.map((language) => <a href={thanks ? language.thanks : language.home} lang={language.lang} hreflang={language.lang} data-lang={language.lang} title={language.title} aria-current={lang === language.lang ? 'true' : undefined}>{language.label}</a>)}</div>
+        <div>{languages.map((language) => <a href={languageHref(language)} lang={language.lang} hreflang={language.lang} data-lang={language.lang} title={language.title} aria-current={lang === language.lang ? 'true' : undefined}>{language.label}</a>)}</div>
       </nav>
     </div>
   </details>

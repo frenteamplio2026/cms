@@ -13,6 +13,7 @@ La web está disponible en castellano, catalán, gallego y euskera. El lema de l
 - [Fronte Ampla (galego)](https://frenteamplio.info/gal/): versión en galego
 - [Fronte Zabala (euskara)](https://frenteamplio.info/eu/): euskarazko bertsioa
 - [Noticias](https://frenteamplio.info/noticias/): notas de prensa y comunicados, también como [RSS](https://frenteamplio.info/feed.xml)
+- [Programa](https://frenteamplio.info/programa/): las medidas del programa por categorías (vivienda, cambio climático, sanidad, impuestos, trabajo y exterior), cada una con sus preguntas y respuestas
 - [Tax the Rich](https://frenteamplio.info/taxtherich/): calculadora de qué se podría hacer con un impuesto a las 50 mayores fortunas de España en tren, sanidad, educación y vivienda
 - [Donaciones](https://cause.lundadonate.org/frenteamplio/donar): plataforma de donaciones a la campaña
 

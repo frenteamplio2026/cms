@@ -1,0 +1,407 @@
+/* Estilos de la sección Programa (Figma: WEB-FA, «Programa» y «Programa / Medida»).
+   Usan los tokens de public/css/style.css. */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Al pasar de un listado a otro, fundido en vez de salto (navegadores que lo admiten). */
+@view-transition {
+  navigation: auto;
+}
+
+/* Etiqueta: filtros del listado y categoría de la medida */
+
+.program-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 4px;
+  background: var(--color-brown);
+  color: #000;
+  font-family: "Marr Sans Condensed", sans-serif;
+  font-size: clamp(18px, 1.7vw, 24px);
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.program-tag:hover,
+.program-tag[aria-current="page"] {
+  background: var(--color-green);
+}
+
+.program-tag:focus-visible,
+.measure-card a:focus-visible,
+.measure-back:focus-visible,
+.share-buttons a:focus-visible,
+.faq-item summary:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 3px;
+}
+
+/* Listado */
+
+.program-hero {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: clamp(24px, 4vw, 48px);
+  min-height: clamp(280px, 32vw, 457px);
+  padding: clamp(40px, 4vw, 52px) 16px;
+  background: var(--color-green);
+  color: #000;
+  text-align: center;
+}
+
+.program-hero h1 {
+  max-width: 982px;
+  margin: 0;
+  font-size: clamp(56px, 10vw, 144px);
+  font-weight: 700;
+  line-height: 0.9;
+}
+
+.program-hero p {
+  margin: 0;
+  font-family: "Marr Sans Condensed", sans-serif;
+  font-size: clamp(22px, 2.2vw, 32px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.program-shell {
+  width: min(100% - 32px, 1280px);
+  margin: 0 auto;
+  padding: clamp(24px, 3vw, 41px) 0 clamp(64px, 8vw, 120px);
+}
+
+.program-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: clamp(32px, 3.5vw, 52px);
+}
+
+.program-filters-separator {
+  align-self: stretch;
+  width: 1px;
+  min-height: 40px;
+  background: #000;
+}
+
+.measure-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(32px, 4vw, 56px) clamp(20px, 2.6vw, 32px);
+}
+
+.measure-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  color: #000;
+}
+
+.measure-card-image,
+.measure-card-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 405 / 229;
+  object-fit: cover;
+  background: var(--color-red);
+}
+
+.measure-card-text {
+  display: grid;
+  gap: 11px;
+  padding: 16px;
+  background: #fff;
+}
+
+.measure-card h2 {
+  margin: 0;
+  font-size: clamp(32px, 3.4vw, 48px);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.measure-card h2 a {
+  color: inherit;
+}
+
+/* Toda la tarjeta es clicable */
+.measure-card h2 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.measure-card:hover h2 a {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.measure-card p {
+  margin: 0;
+  font-family: "Marr Sans Condensed", sans-serif;
+  font-size: clamp(19px, 1.7vw, 24px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+@media (max-width: 1023px) {
+  .measure-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 639px) {
+  .measure-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Página de medida */
+
+.measure-column {
+  width: min(100% - 32px, 624px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.measure-band {
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(160px, 23.6vw, 340px);
+  padding: 24px 0;
+  background: var(--color-green);
+  color: #000;
+}
+
+.measure-band-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.measure-back {
+  color: inherit;
+  font-family: "Marr Sans Condensed", sans-serif;
+  font-size: clamp(18px, 1.7vw, 24px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.measure-back:hover {
+  text-decoration: underline;
+}
+
+.measure-band .program-tag {
+  background: var(--color-brown);
+}
+
+.measure-band .program-tag:hover {
+  background: #fff;
+}
+
+.measure {
+  padding: 30px 0 clamp(64px, 8vw, 120px);
+  color: #000;
+}
+
+.measure-head h1 {
+  margin: 0 0 16px;
+  font-size: clamp(36px, 4vw, 48px);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.measure-summary {
+  margin: 0 0 16px;
+  font-family: "Marr Sans Condensed", sans-serif;
+  font-size: clamp(20px, 2vw, 24px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.share-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 24px;
+}
+
+.share-buttons a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #8c8c8c;
+  transition: background-color 0.15s ease;
+}
+
+.share-buttons a:hover {
+  background: #000;
+}
+
+.share-buttons svg {
+  fill: #fff;
+}
+
+.measure-body p,
+.measure-body li {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.measure-body li {
+  margin-bottom: 6px;
+}
+
+.measure-body ul,
+.measure-body ol {
+  margin: 0 0 16px;
+  padding-left: 24px;
+}
+
+.measure-body h2 {
+  margin: 32px 0 12px;
+  font-size: clamp(26px, 2.6vw, 32px);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.measure-body h3 {
+  margin: 24px 0 8px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.measure-body blockquote {
+  margin: 24px 0;
+  padding-left: 16px;
+  border-left: 4px solid var(--color-red);
+}
+
+.measure-body a,
+.faq-answer a {
+  color: var(--color-red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Preguntas y respuestas */
+
+.faq {
+  margin-top: 48px;
+}
+
+.faq h2 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.faq-item {
+  border-top: 1px solid #000;
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
+.faq-item:last-child {
+  border-bottom: 1px solid #000;
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: "Marr Sans Condensed", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.faq-question {
+  margin: 0;
+  font: inherit;
+  line-height: inherit;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-icon {
+  position: relative;
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+
+.faq-icon::before,
+.faq-icon::after {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 0;
+  width: 16px;
+  height: 2px;
+  background: currentColor;
+  transition: transform 0.2s ease;
+}
+
+.faq-icon::after {
+  transform: rotate(90deg);
+}
+
+.faq-item[open] .faq-icon::after {
+  transform: rotate(0deg);
+}
+
+.faq-answer {
+  padding: 0 0 16px;
+}
+
+.faq-answer p {
+  margin: 0 0 12px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+
+  .program-tag,
+  .share-buttons a,
+  .faq-icon::before,
+  .faq-icon::after {
+    transition: none;
+  }
+}

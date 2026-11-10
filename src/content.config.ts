@@ -22,4 +22,25 @@ const noticias = defineCollection({
   }),
 });
 
-export const collections = { noticias };
+// Medidas del programa, una carpeta por idioma (es, ca, gl, eu) con el mismo nombre de fichero.
+// Mismos campos que la colección «medidas» de public/admin/config.yml. Título y resumen son opcionales
+// porque /admin guarda las traducciones vacías solo con los campos comunes (ver src/lib/programa.ts).
+// Las claves de category están en src/lib/programa.ts (CATEGORY_KEYS).
+const medidas = defineCollection({
+  loader: glob({ pattern: '*/*.md', base: './src/content/medidas' }),
+  // Decap escribe null en los campos vacíos de las traducciones: aquí cuentan como no puestos.
+  schema: z.object({
+    url: z.string().nullish(),
+    title: z.string().max(160).nullish(),
+    summary: z.string().nullish(),
+    category: z.enum(['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior']),
+    principal: z.boolean().nullish().transform((v) => v ?? false),
+    order: z.number().nullish(),
+    image: z.string().nullish(),
+    image_alt: z.string().nullish(),
+    faq: z.array(z.object({ question: z.string(), answer: z.string() })).nullish().transform((v) => v ?? []),
+    draft: z.boolean().nullish().transform((v) => v ?? false),
+  }),
+});
+
+export const collections = { noticias, medidas };

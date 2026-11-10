@@ -1,0 +1,42 @@
+---
+// Preguntas y respuestas en acordeón. Cada pregunta es un h3, para que buscadores y asistentes de IA
+// la tomen como un bloque con su respuesta, y tiene un ancla (#…) que la abre al entrar con el enlace.
+import { faqAnchors, paragraphsOf } from '../lib/programa';
+
+interface Props {
+  items: { question: string; answer: string }[];
+  title: string;
+}
+const { items, title } = Astro.props;
+const anchors = faqAnchors(items);
+---
+{items.length > 0 && (
+  <section class="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">{title}</h2>
+    {items.map(({ question, answer }, i) => (
+      <details class="faq-item" id={anchors[i]}>
+        <summary><h3 class="faq-question">{question}</h3><span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer">
+          {paragraphsOf(answer).map((p) => <p>{p}</p>)}
+        </div>
+      </details>
+    ))}
+  </section>
+)}
+
+<script>
+  // Al entrar con #pregunta (o cambiar a ella), se abre. Al abrir una, la URL pasa a llevar su ancla
+  // sin saltar, para que se pueda copiar y compartir.
+  const openTarget = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const target = id && document.getElementById(id);
+    if (target instanceof HTMLDetailsElement && target.classList.contains('faq-item')) target.open = true;
+  };
+  openTarget();
+  addEventListener('hashchange', openTarget);
+  document.querySelectorAll<HTMLDetailsElement>('.faq-item').forEach((item) => {
+    item.addEventListener('toggle', () => {
+      if (item.open && item.id) history.replaceState(null, '', `#${item.id}`);
+    });
+  });
+</script>
