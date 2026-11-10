@@ -1,4 +1,6 @@
 ---
+import { aboutPath } from '../lib/i18n';
+
 interface Props {
   lang: 'es' | 'ca' | 'gl' | 'eu';
 }
@@ -54,7 +56,7 @@ const copy = {
     <h2 id="home-banner-title">
       {copy.lines.map((line) => <span>{line}</span>)}
     </h2>
-    <a class="btn" href="/quienes-somos/">{copy.link}</a>
+    <a class="btn" href={aboutPath(lang)}>{copy.link}</a>
   </div>
   <div class="logo-marquee" role="group" aria-label={copy.parties}>
     <div class="logo-track">
