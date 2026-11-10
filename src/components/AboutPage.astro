@@ -75,10 +75,10 @@ const graph = {
 
 <style>
   .about-hero {
-    min-height: 700px;
+    min-height: clamp(380px, 70vw, 700px);
     display: grid;
     place-items: center;
-    padding: 120px 24px 72px;
+    padding: clamp(88px, 14vw, 120px) 24px clamp(40px, 8vw, 72px);
     background: linear-gradient(rgb(0 0 0 / 0.48), rgb(0 0 0 / 0.48)), url('/img/about-us.png') center / cover;
     color: white;
     text-align: center;

@@ -14,6 +14,8 @@ export const homePath = (lang: Lang) => localePath(lang, '/');
 
 export const aboutPath = (lang: Lang) => localePath(lang, '/quienes-somos/');
 
+export const participatePath = (lang: Lang) => localePath(lang, '/participa/');
+
 export const OG_LOCALE: Record<Lang, string> = { es: 'es_ES', ca: 'ca_ES', gl: 'gl_ES', eu: 'eu_ES' };
 
 /** Primer paso de las migas de pan. */

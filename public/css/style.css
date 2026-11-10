@@ -645,9 +645,6 @@ main {
   border: none !important;
   user-select: none !important;
   cursor: pointer !important;
-  transition: all 100ms linear !important;
-  box-shadow: inset 0 4px 6px -1px rgb(0 0 0 / 0.1), 
-              0 2px 4px -2px rgb(0 0 0 / 0.1) !important;
   isolation: isolate !important;
 }
 
