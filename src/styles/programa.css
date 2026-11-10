@@ -11,6 +11,11 @@
   white-space: nowrap;
 }
 
+/* Al pasar de un listado a otro, fundido en vez de salto (navegadores que lo admiten). */
+@view-transition {
+  navigation: auto;
+}
+
 /* Etiqueta: filtros del listado y categoría de la medida */
 
 .program-tag {
@@ -30,7 +35,7 @@
 }
 
 .program-tag:hover,
-.program-tag[aria-pressed="true"] {
+.program-tag[aria-current="page"] {
   background: var(--color-green);
 }
 
@@ -87,10 +92,6 @@
   margin-bottom: clamp(32px, 3.5vw, 52px);
 }
 
-.program-filters[hidden] {
-  display: none;
-}
-
 .program-filters-separator {
   align-self: stretch;
   width: 1px;
@@ -109,10 +110,6 @@
   display: flex;
   flex-direction: column;
   color: #000;
-}
-
-.measure-card[hidden] {
-  display: none;
 }
 
 .measure-card-image,
@@ -390,6 +387,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+
   .program-tag,
   .share-buttons a,
   .faq-icon::before,
