@@ -2,7 +2,8 @@
 
 Astro (Vue) + Decap CMS + GitHub Actions/Pages.
 
-- `public/`: web estática original (copiada de `frenteamplio-web`) servida tal cual.
+- `src/pages/` y `src/components/`: portadas en los cuatro idiomas, páginas legales y de agradecimiento.
+- `public/`: ficheros estáticos servidos tal cual (CSS, fuentes, imágenes, `llms.txt`, `robots.txt`, `/admin/`).
 - `src/content/noticias/*.md`: noticias (título, resumen, fecha, imagen opcional, contenido).
 - `/noticias/`: listado y detalle. `/admin/`: Decap CMS (login con GitHub).
 - Cada guardado en Decap hace un commit a `main` y `.github/workflows/deploy.yml` construye y despliega.
