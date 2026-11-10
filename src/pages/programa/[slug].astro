@@ -1,68 +1,21 @@
 ---
-import { render } from 'astro:content';
-import Base from '../../layouts/Base.astro';
-import Faq from '../../components/Faq.astro';
-import ShareButtons from '../../components/ShareButtons.astro';
-import { withBase } from '../../lib/url';
-import {
-  CATEGORIES, categoryUrl, descriptionOf, getMedidas, imagesOf, paragraphsOf, slugOf, urlOf, type Medida,
-} from '../../lib/programa';
-import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../../lib/organization';
-import '../../styles/programa.css';
+// /programa/<x>/ es una medida, una categoría o «todas». Comparten ruta, así que salen de esta página;
+// getMedidas() falla si una medida usa la URL de un listado.
+import MeasurePage from '../../components/MeasurePage.astro';
+import ProgramListing from '../../components/ProgramListing.astro';
+import { getListings, getMedidas, slugOf, type Listing, type Medida } from '../../lib/programa';
 
 export async function getStaticPaths() {
+  const listings = await getListings();
   const medidas = await getMedidas();
-  return medidas.map((m) => ({ params: { slug: slugOf(m) }, props: { medida: m } }));
+  return [
+    ...listings
+      .filter((l) => l.path !== '/programa/')
+      .map((listing) => ({ params: { slug: listing.path.split('/')[2] }, props: { listing, listings } })),
+    ...medidas.map((medida) => ({ params: { slug: slugOf(medida) }, props: { medida } })),
+  ];
 }
 
-const { medida } = Astro.props as { medida: Medida };
-const { Content } = await render(medida);
-const { title, summary, category, faq } = medida.data;
-const images = await imagesOf(medida);
-const description = descriptionOf(medida);
-const url = new URL(Astro.url.pathname, Astro.site).href;
-
-const graph = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    webPage(urlOf(medida), { name: title, description }),
-    ...(faq.length
-      ? [{
-          '@type': 'FAQPage',
-          '@id': `${url}#faq`,
-          url,
-          inLanguage: 'es',
-          isPartOf: { '@id': `${url}#webpage` },
-          mainEntity: faq.map(({ question, answer }) => ({
-            '@type': 'Question',
-            name: question,
-            acceptedAnswer: { '@type': 'Answer', text: paragraphsOf(answer).join('\n\n') },
-          })),
-        }]
-      : []),
-    breadcrumbs([['Inicio', '/'], ['Programa', '/programa/'], [title, urlOf(medida)]]),
-    WEBSITE,
-    ORGANIZATION,
-  ],
-};
+const { listing, listings, medida } = Astro.props as { listing?: Listing; listings?: Listing[]; medida?: Medida };
 ---
-<Base title={title} description={description} image={images?.og.src}>
-  <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
-  <div class="measure-band">
-    <nav class="measure-column measure-band-nav" aria-label="Migas de pan">
-      <a class="measure-back" href={withBase('/programa/')}>← Todo el programa</a>
-      <a class="program-tag" href={withBase(categoryUrl(category))}>{CATEGORIES[category]}</a>
-    </nav>
-  </div>
-  <article class="measure-column measure">
-    <header class="measure-head">
-      <h1>{title}</h1>
-      <p class="measure-summary">{summary}</p>
-      <ShareButtons url={url} title={title} />
-    </header>
-    <div class="measure-body">
-      <Content />
-    </div>
-    <Faq items={faq} />
-  </article>
-</Base>
+{medida ? <MeasurePage medida={medida} /> : <ProgramListing listing={listing!} listings={listings!} />}

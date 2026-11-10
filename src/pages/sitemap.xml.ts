@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import pages from '../sitemap-pages.xml?raw';
 import { getNoticias, modifiedOf, urlOf } from '../lib/news';
-import { getMedidas, urlOf as medidaUrlOf } from '../lib/programa';
+import { getListings, getMedidas, latestOf, modifiedOf as medidaModifiedOf, urlOf as medidaUrlOf } from '../lib/programa';
 
 // /sitemap.xml = las páginas de src/sitemap-pages.xml (a mano) + las noticias y el programa.
 export const GET: APIRoute = async ({ site }) => {
@@ -16,10 +16,14 @@ export const GET: APIRoute = async ({ site }) => {
       updated.map(({ n, lastmod }) => entry(urlOf(n), lastmod)).join('')
     : '';
 
-  // Las medidas no guardan fecha: sin <lastmod>, para no dar una falsa.
+  // Medidas: la fecha del último commit de cada una; cada listado, la más reciente de las suyas.
   const medidas = await getMedidas();
-  const plain = (path: string) => `  <url>\n    <loc>${url(path)}</loc>\n  </url>\n`;
-  const programa = medidas.length ? plain('/programa/') + medidas.map((m) => plain(medidaUrlOf(m))).join('') : '';
+  const listings = await getListings();
+  const maybe = (path: string, lastmod?: Date) =>
+    lastmod ? entry(path, lastmod) : `  <url>\n    <loc>${url(path)}</loc>\n  </url>\n`;
+  const programa = medidas.length
+    ? listings.map((l) => maybe(l.path, latestOf(l.medidas))).join('') + medidas.map((m) => maybe(medidaUrlOf(m), medidaModifiedOf(m))).join('')
+    : '';
 
   // Sin los comentarios de src/sitemap-pages.xml, que son para quien lo edita.
   const manual = pages.replace(/<!--[\s\S]*?-->\n?/g, '');

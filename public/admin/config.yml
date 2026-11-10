@@ -3,9 +3,9 @@ backend:
   turbo_site_id: 201e4743-66f2-40fb-9309-737352bbd266
   branch: main
   commit_messages:
-    create: 'Noticia: crear "{{slug}}"'
-    update: 'Noticia: editar "{{slug}}"'
-    delete: 'Noticia: borrar "{{slug}}"'
+    create: '{{collection}}: crear "{{slug}}"'
+    update: '{{collection}}: editar "{{slug}}"'
+    delete: '{{collection}}: borrar "{{slug}}"'
     uploadMedia: 'Imagen: subir "{{path}}"'
     deleteMedia: 'Imagen: borrar "{{path}}"'
 

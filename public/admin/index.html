@@ -46,6 +46,17 @@
       }
     }
 
+    const PROGRAM_CATEGORIES = {
+      vivienda: 'Vivienda', 'cambio-climatico': 'Cambio climático', sanidad: 'Sanidad',
+      impuestos: 'Impuestos', trabajo: 'Trabajo', exterior: 'Exterior',
+    };
+    const PROGRAM_RESERVED = new Set([...Object.keys(PROGRAM_CATEGORIES), 'todas']);
+
+    function newUrl(collection, title) {
+      const url = shortUrl(title || '');
+      return collection === 'medidas' && PROGRAM_RESERVED.has(url) ? `${url}-1` : url;
+    }
+
     CMS.registerEventListener({
       name: 'preSave',
       handler: ({ author, entry }) => {
@@ -54,11 +65,10 @@
         const email = sessionEmail();
         const who = name && email && name !== email ? `${name} <${email}>` : name || email;
         if (entry.get('newRecord')) {
-          if (!data.get('url')) data = data.set('url', shortUrl(data.get('title') || ''));
+          if (!data.get('url')) data = data.set('url', newUrl(entry.get('collection'), data.get('title')));
           if (who) data = data.set('created_by', who);
         }
         if (who) data = data.set('updated_by', who);
-        // La fecha de publicación solo existe en las noticias.
         return entry.get('collection') === 'noticias' ? publishDate(data) : data;
       },
     });
@@ -84,7 +94,7 @@
     function previewUrl(entry) {
       const data = entry.get('data');
       const isNew = entry.get('newRecord');
-      const name = isNew ? data.get('url') || shortUrl(data.get('title') || '') : entry.get('slug') || '';
+      const name = isNew ? data.get('url') || newUrl(entry.get('collection'), data.get('title')) : entry.get('slug') || '';
       const slug = urlSlug(name);
       const section = entry.get('collection') === 'medidas' ? 'programa' : 'noticias';
       return slug && { href: new URL(`../${section}/${slug}/`, location.href).href, isNew };
@@ -180,12 +190,6 @@
     });
 
     CMS.registerPreviewTemplate('noticias', NoticiaPreview);
-
-    // Mismas claves y nombres que src/lib/programa.ts (CATEGORIES).
-    const PROGRAM_CATEGORIES = {
-      vivienda: 'Vivienda', 'cambio-climatico': 'Cambio climático', sanidad: 'Sanidad',
-      impuestos: 'Impuestos', trabajo: 'Trabajo', exterior: 'Exterior',
-    };
 
     const MedidaPreview = createClass({
       render() {

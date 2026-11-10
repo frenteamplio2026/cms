@@ -1,0 +1,73 @@
+---
+// Página de una medida: /programa/<medida>/.
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Faq from './Faq.astro';
+import ShareButtons from './ShareButtons.astro';
+import { withBase } from '../lib/url';
+import {
+  CATEGORIES, categoryUrl, descriptionOf, imagesOf, modifiedOf, paragraphsOf, urlOf, type Medida,
+} from '../lib/programa';
+import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
+import '../styles/programa.css';
+
+interface Props {
+  medida: Medida;
+}
+const { medida } = Astro.props;
+const { Content } = await render(medida);
+const { title, summary, category, faq } = medida.data;
+const images = await imagesOf(medida);
+const description = descriptionOf(medida);
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const modified = modifiedOf(medida);
+
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPage(urlOf(medida), { name: title, description, ...(modified && { dateModified: modified.toISOString() }) }),
+    ...(faq.length
+      ? [{
+          '@type': 'FAQPage',
+          '@id': `${url}#faq`,
+          url,
+          inLanguage: 'es',
+          isPartOf: { '@id': `${url}#webpage` },
+          mainEntity: faq.map(({ question, answer }) => ({
+            '@type': 'Question',
+            name: question,
+            acceptedAnswer: { '@type': 'Answer', text: paragraphsOf(answer).join('\n\n') },
+          })),
+        }]
+      : []),
+    breadcrumbs([
+      ['Inicio', '/'],
+      ['Programa', '/programa/'],
+      [CATEGORIES[category], categoryUrl(category)],
+      [title, urlOf(medida)],
+    ]),
+    WEBSITE,
+    ORGANIZATION,
+  ],
+};
+---
+<Base title={title} description={description} image={images?.og.src}>
+  <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
+  <div class="measure-band">
+    <nav class="measure-column measure-band-nav" aria-label="Migas de pan">
+      <a class="measure-back" href={withBase('/programa/')}>← Todo el programa</a>
+      <a class="program-tag" href={withBase(categoryUrl(category))}>{CATEGORIES[category]}</a>
+    </nav>
+  </div>
+  <article class="measure-column measure">
+    <header class="measure-head">
+      <h1>{title}</h1>
+      <p class="measure-summary">{summary}</p>
+      <ShareButtons url={url} title={title} />
+    </header>
+    <div class="measure-body">
+      <Content />
+    </div>
+    <Faq items={faq} />
+  </article>
+</Base>

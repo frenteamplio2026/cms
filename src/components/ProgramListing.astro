@@ -1,0 +1,69 @@
+---
+// Página de un listado del programa: /programa/, /programa/todas/ o /programa/<categoría>/.
+import Base from '../layouts/Base.astro';
+import MeasureCard from './MeasureCard.astro';
+import ProgramFilters from './ProgramFilters.astro';
+import { withBase } from '../lib/url';
+import { altOf, imagesOf, latestOf, urlOf, type Listing } from '../lib/programa';
+import { ORGANIZATION, SITE, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
+import '../styles/programa.css';
+
+interface Props {
+  listing: Listing;
+  listings: Listing[];
+}
+const { listing, listings } = Astro.props;
+const isRoot = listing.path === '/programa/';
+const cards = await Promise.all(listing.medidas.map(async (m) => ({ m, images: await imagesOf(m) })));
+const modified = latestOf(listing.medidas);
+
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPage(listing.path, {
+      '@type': 'CollectionPage',
+      name: listing.name,
+      description: listing.description,
+      ...(modified && { dateModified: modified.toISOString() }),
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: listing.medidas.map((m, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: m.data.title,
+          url: new URL(urlOf(m), SITE).href,
+        })),
+      },
+    }),
+    breadcrumbs([
+      ['Inicio', '/'],
+      ['Programa', '/programa/'],
+      ...(isRoot ? [] : [[listing.name, listing.path] as [string, string]]),
+    ]),
+    WEBSITE,
+    ORGANIZATION,
+  ],
+};
+---
+<Base title={isRoot ? 'Programa' : `${listing.name} · Programa`} description={listing.description}>
+  <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
+  <header class="program-hero">
+    <h1>{listing.heading}</h1>
+    <p>{listing.intro}</p>
+  </header>
+  <section class="program-shell" id="medidas" aria-label="Medidas">
+    {listing.medidas.length === 0 && <p>Todavía no hay medidas publicadas.</p>}
+    {listings.length > 1 && <ProgramFilters listings={listings} current={listing.key} />}
+    <div class="measure-grid">
+      {cards.map(({ m, images }) => (
+        <MeasureCard
+          title={m.data.title}
+          summary={m.data.summary}
+          href={withBase(urlOf(m))}
+          thumb={images?.thumb}
+          alt={altOf(m)}
+        />
+      ))}
+    </div>
+  </section>
+</Base>
