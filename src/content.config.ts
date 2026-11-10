@@ -22,4 +22,21 @@ const noticias = defineCollection({
   }),
 });
 
-export const collections = { noticias };
+// Medidas del programa. Mismos campos que la colección «medidas» de public/admin/config.yml.
+// Las claves de category están en src/lib/programa.ts (CATEGORIES).
+const medidas = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/medidas' }),
+  schema: z.object({
+    title: z.string().max(160),
+    summary: z.string(),
+    category: z.enum(['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior']),
+    principal: z.boolean().default(false),
+    order: z.number().optional(),
+    image: z.string().optional(),
+    image_alt: z.string().optional(),
+    faq: z.array(z.object({ question: z.string(), answer: z.string() })).default([]),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { noticias, medidas };

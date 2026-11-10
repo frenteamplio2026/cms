@@ -1,0 +1,26 @@
+---
+interface Props {
+  title: string;
+  summary: string;
+  href: string;
+  category: string;
+  principal: boolean;
+  thumb?: { webp: string; jpg: string; width: number; height: number };
+  alt?: string;
+}
+const { title, summary, href, category, principal, thumb, alt = '' } = Astro.props;
+---
+<article class="measure-card" data-category={category} data-principal={principal ? '' : undefined}>
+  {thumb ? (
+    <picture class="measure-card-image">
+      <source type="image/webp" srcset={thumb.webp}>
+      <img src={thumb.jpg} width={thumb.width} height={thumb.height} alt={alt} loading="lazy" decoding="async">
+    </picture>
+  ) : (
+    <div class="measure-card-image" aria-hidden="true"></div>
+  )}
+  <div class="measure-card-text">
+    <h2><a href={href}>{title}</a></h2>
+    <p>{summary}</p>
+  </div>
+</article>

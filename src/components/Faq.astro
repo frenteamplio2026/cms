@@ -1,0 +1,22 @@
+---
+import { paragraphsOf } from '../lib/programa';
+
+interface Props {
+  items: { question: string; answer: string }[];
+  title?: string;
+}
+const { items, title = 'Preguntas y respuestas' } = Astro.props;
+---
+{items.length > 0 && (
+  <section class="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">{title}</h2>
+    {items.map(({ question, answer }) => (
+      <details class="faq-item">
+        <summary><span>{question}</span><span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-answer">
+          {paragraphsOf(answer).map((p) => <p>{p}</p>)}
+        </div>
+      </details>
+    ))}
+  </section>
+)}
