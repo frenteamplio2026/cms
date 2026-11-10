@@ -1,19 +1,12 @@
 ---
 // /programa/<x>/ es una medida, una categoría o «todas». Comparten ruta, así que salen de esta página;
-// getMedidas() falla si una medida usa la URL de un listado.
+// las medidas no pueden usar la URL de un listado (ver src/lib/programa.ts).
 import MeasurePage from '../../components/MeasurePage.astro';
 import ProgramListing from '../../components/ProgramListing.astro';
-import { getListings, getMedidas, slugOf, type Listing, type Medida } from '../../lib/programa';
+import { programPaths, type Listing, type Medida } from '../../lib/programa';
 
-export async function getStaticPaths() {
-  const listings = await getListings();
-  const medidas = await getMedidas();
-  return [
-    ...listings
-      .filter((l) => l.path !== '/programa/')
-      .map((listing) => ({ params: { slug: listing.path.split('/')[2] }, props: { listing, listings } })),
-    ...medidas.map((medida) => ({ params: { slug: slugOf(medida) }, props: { medida } })),
-  ];
+export function getStaticPaths() {
+  return programPaths('es');
 }
 
 const { listing, listings, medida } = Astro.props as { listing?: Listing; listings?: Listing[]; medida?: Medida };

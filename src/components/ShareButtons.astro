@@ -3,8 +3,11 @@
 interface Props {
   url: string;
   title: string;
+  /** «Compartir» y «Compartir en X» en el idioma de la página. */
+  label: string;
+  labelFor: (network: string) => string;
 }
-const { url, title } = Astro.props;
+const { url, title, label, labelFor } = Astro.props;
 const u = encodeURIComponent(url);
 const text = encodeURIComponent(title);
 const both = encodeURIComponent(`${title} ${url}`);
@@ -41,12 +44,12 @@ const networks = [
   },
 ];
 ---
-<ul class="share-buttons" aria-label="Compartir">
+<ul class="share-buttons" aria-label={label}>
   {networks.map((n) => (
     <li>
-      <a href={n.href} target="_blank" rel="noopener" title={`Compartir en ${n.name}`}>
+      <a href={n.href} target="_blank" rel="noopener" title={labelFor(n.name)}>
         <svg width="20" height="20" viewBox={n.viewBox} aria-hidden="true" focusable="false"><path d={n.path} /></svg>
-        <span class="visually-hidden">Compartir en {n.name}</span>
+        <span class="visually-hidden">{labelFor(n.name)}</span>
       </a>
     </li>
   ))}

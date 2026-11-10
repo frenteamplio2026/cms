@@ -321,6 +321,7 @@
 
 .faq-item {
   border-top: 1px solid #000;
+  scroll-margin-top: calc(var(--header-height) + 16px);
 }
 
 .faq-item:last-child {
@@ -339,6 +340,12 @@
   font-size: 20px;
   font-weight: 600;
   line-height: 1.2;
+}
+
+.faq-question {
+  margin: 0;
+  font: inherit;
+  line-height: inherit;
 }
 
 .faq-item summary::-webkit-details-marker {

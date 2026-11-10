@@ -1,12 +1,14 @@
 ---
-// Página de una medida: /programa/<medida>/.
+// Página de una medida en un idioma: /programa/<medida>/, /cat/programa/<mesura>/…
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Faq from './Faq.astro';
 import ShareButtons from './ShareButtons.astro';
 import { withBase } from '../lib/url';
+import { HOME_NAME, LANGS, homePath } from '../lib/i18n';
 import {
-  CATEGORIES, categoryUrl, descriptionOf, imagesOf, modifiedOf, paragraphsOf, urlOf, type Medida,
+  TEXT, categoryName, categoryUrl, descriptionOf, imagesOf, modifiedOf, paragraphsOf, programUrl,
+  translationsOf, urlOf, faqAnchors, type Medida,
 } from '../lib/programa';
 import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
 import '../styles/programa.css';
@@ -15,35 +17,44 @@ interface Props {
   medida: Medida;
 }
 const { medida } = Astro.props;
-const { Content } = await render(medida);
-const { title, summary, category, faq } = medida.data;
+const { lang, title, summary } = medida;
+const { category, faq } = medida.data;
+const t = TEXT[lang];
+const { Content } = await render(medida.entry);
 const images = await imagesOf(medida);
 const description = descriptionOf(medida);
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const modified = modifiedOf(medida);
+const anchors = faqAnchors(faq);
+
+// La misma medida en otros idiomas; si no está traducida a alguno, el selector lleva a su programa.
+const others = await translationsOf(medida);
+const translations = Object.fromEntries(Object.entries(others).map(([l, m]) => [l, urlOf(m!)]));
+const languageLinks = Object.fromEntries(LANGS.map((l) => [l, translations[l] ?? programUrl(l)]));
 
 const graph = {
   '@context': 'https://schema.org',
   '@graph': [
-    webPage(urlOf(medida), { name: title, description, ...(modified && { dateModified: modified.toISOString() }) }),
+    webPage(urlOf(medida), { name: title, description, ...(modified && { dateModified: modified.toISOString() }) }, lang),
     ...(faq.length
       ? [{
           '@type': 'FAQPage',
           '@id': `${url}#faq`,
           url,
-          inLanguage: 'es',
+          inLanguage: lang,
           isPartOf: { '@id': `${url}#webpage` },
-          mainEntity: faq.map(({ question, answer }) => ({
+          mainEntity: faq.map(({ question, answer }, i) => ({
             '@type': 'Question',
             name: question,
+            url: `${url}#${anchors[i]}`,
             acceptedAnswer: { '@type': 'Answer', text: paragraphsOf(answer).join('\n\n') },
           })),
         }]
       : []),
     breadcrumbs([
-      ['Inicio', '/'],
-      ['Programa', '/programa/'],
-      [CATEGORIES[category], categoryUrl(category)],
+      [HOME_NAME[lang], homePath(lang)],
+      [t.program, programUrl(lang)],
+      [categoryName(category, lang), categoryUrl(category, lang)],
       [title, urlOf(medida)],
     ]),
     WEBSITE,
@@ -51,23 +62,30 @@ const graph = {
   ],
 };
 ---
-<Base title={title} description={description} image={images?.og.src}>
+<Base
+  title={title}
+  description={description}
+  image={images?.og.src}
+  lang={lang}
+  translations={translations}
+  languageLinks={languageLinks}
+>
   <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
   <div class="measure-band">
-    <nav class="measure-column measure-band-nav" aria-label="Migas de pan">
-      <a class="measure-back" href={withBase('/programa/')}>← Todo el programa</a>
-      <a class="program-tag" href={withBase(categoryUrl(category))}>{CATEGORIES[category]}</a>
+    <nav class="measure-column measure-band-nav" aria-label={t.breadcrumbs}>
+      <a class="measure-back" href={withBase(programUrl(lang))}>{t.back}</a>
+      <a class="program-tag" href={withBase(categoryUrl(category, lang))}>{categoryName(category, lang)}</a>
     </nav>
   </div>
   <article class="measure-column measure">
     <header class="measure-head">
       <h1>{title}</h1>
       <p class="measure-summary">{summary}</p>
-      <ShareButtons url={url} title={title} />
+      <ShareButtons url={url} title={title} label={t.share} labelFor={t.shareOn} />
     </header>
     <div class="measure-body">
       <Content />
     </div>
-    <Faq items={faq} />
+    <Faq items={faq} title={t.faq} />
   </article>
 </Base>

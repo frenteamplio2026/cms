@@ -70,14 +70,14 @@ export const WEBSITE = {
   inLanguage: ['es', 'ca', 'gl', 'eu'],
 };
 
-/** Página en castellano dentro del sitio, sobre la coalición, con sus migas (ver breadcrumbs). */
-export function webPage(path: string, fields: Record<string, unknown>) {
+/** Página dentro del sitio (en castellano si no se dice otro idioma), sobre la coalición, con sus migas (ver breadcrumbs). */
+export function webPage(path: string, fields: Record<string, unknown>, lang = 'es') {
   const url = new URL(path, SITE).href;
   return {
     '@type': 'WebPage',
     '@id': `${url}#webpage`,
     url,
-    inLanguage: 'es',
+    inLanguage: lang,
     isPartOf: { '@id': WEBSITE_ID },
     about: { '@id': ORGANIZATION_ID },
     breadcrumb: { '@id': `${url}#breadcrumb` },

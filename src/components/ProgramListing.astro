@@ -1,10 +1,14 @@
 ---
-// Página de un listado del programa: /programa/, /programa/todas/ o /programa/<categoría>/.
+// Página de un listado del programa en un idioma: /programa/, /programa/todas/ o /programa/<categoría>/,
+// y lo mismo bajo /cat/, /gal/ y /eu/.
 import Base from '../layouts/Base.astro';
 import MeasureCard from './MeasureCard.astro';
 import ProgramFilters from './ProgramFilters.astro';
 import { withBase } from '../lib/url';
-import { altOf, imagesOf, latestOf, urlOf, type Listing } from '../lib/programa';
+import { HOME_NAME, LANGS, homePath } from '../lib/i18n';
+import {
+  TEXT, altOf, imagesOf, latestOf, programUrl, translationsOfListing, urlOf, type Listing,
+} from '../lib/programa';
 import { ORGANIZATION, SITE, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
 import '../styles/programa.css';
 
@@ -13,9 +17,16 @@ interface Props {
   listings: Listing[];
 }
 const { listing, listings } = Astro.props;
-const isRoot = listing.path === '/programa/';
+const { lang } = listing;
+const t = TEXT[lang];
+const isRoot = listing.path === programUrl(lang);
 const cards = await Promise.all(listing.medidas.map(async (m) => ({ m, images: await imagesOf(m) })));
 const modified = latestOf(listing.medidas);
+
+// El mismo listado en otros idiomas; si no existe en alguno, el selector lleva a su programa.
+const others = await translationsOfListing(listing);
+const translations = Object.fromEntries(Object.entries(others).map(([l, o]) => [l, o!.path]));
+const languageLinks = Object.fromEntries(LANGS.map((l) => [l, translations[l] ?? programUrl(l)]));
 
 const graph = {
   '@context': 'https://schema.org',
@@ -30,14 +41,14 @@ const graph = {
         itemListElement: listing.medidas.map((m, i) => ({
           '@type': 'ListItem',
           position: i + 1,
-          name: m.data.title,
+          name: m.title,
           url: new URL(urlOf(m), SITE).href,
         })),
       },
-    }),
+    }, lang),
     breadcrumbs([
-      ['Inicio', '/'],
-      ['Programa', '/programa/'],
+      [HOME_NAME[lang], homePath(lang)],
+      [t.program, programUrl(lang)],
       ...(isRoot ? [] : [[listing.name, listing.path] as [string, string]]),
     ]),
     WEBSITE,
@@ -45,20 +56,27 @@ const graph = {
   ],
 };
 ---
-<Base title={isRoot ? 'Programa' : `${listing.name} · Programa`} description={listing.description}>
+<Base
+  title={isRoot ? t.program : `${listing.name} · ${t.program}`}
+  description={listing.description}
+  lang={lang}
+  translations={translations}
+  languageLinks={languageLinks}
+  noindex={listing.medidas.length === 0}
+>
   <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
   <header class="program-hero">
     <h1>{listing.heading}</h1>
     <p>{listing.intro}</p>
   </header>
-  <section class="program-shell" id="medidas" aria-label="Medidas">
-    {listing.medidas.length === 0 && <p>Todavía no hay medidas publicadas.</p>}
+  <section class="program-shell" id="medidas" aria-label={t.measures}>
+    {listing.medidas.length === 0 && <p>{t.empty}</p>}
     {listings.length > 1 && <ProgramFilters listings={listings} current={listing.key} />}
     <div class="measure-grid">
       {cards.map(({ m, images }) => (
         <MeasureCard
-          title={m.data.title}
-          summary={m.data.summary}
+          title={m.title}
+          summary={m.summary}
           href={withBase(urlOf(m))}
           thumb={images?.thumb}
           alt={altOf(m)}
