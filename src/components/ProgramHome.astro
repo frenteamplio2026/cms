@@ -8,19 +8,19 @@ interface Props {
 const { lang } = Astro.props as Props;
 const copy = {
   es: {
-    title: 'Un programa para vivir a lo grande',
+    title: 'Un programa para que vivir no cueste tanto',
     button: 'Consulta todo el programa',
   },
   ca: {
-    title: 'Un programa per viure a l’engròs',
+    title: 'Un programa perquè viure no costi tant',
     button: 'Consulta tot el programa',
   },
   gl: {
-    title: 'Un programa para vivir ao grande',
+    title: 'Un programa para que vivir non custe tanto',
     button: 'Consulta todo o programa',
   },
   eu: {
-    title: 'Handi bizitzeko programa bat',
+    title: 'Bizitzea hainbeste kosta ez dadin programa bat',
     button: 'Kontsultatu programa osoa',
   },
 }[lang];
@@ -52,6 +52,16 @@ const featured = medidas.filter((medida) => medida.data.portada);
     overflow: clip;
   }
 
+  .program-home *::selection {
+    background: var(--color-purple);
+  }
+  .program-home *::-moz-selection {
+    background: var(--color-purple);
+  }
+  .program-home *::-webkit-selection {
+    background: var(--color-purple);
+  }
+
   .program-home-content {
     max-width: 1120px;
     margin: 0 auto;
@@ -68,7 +78,8 @@ const featured = medidas.filter((medida) => medida.data.portada);
   }
 
   .program-home h2.program-home-title-empty {
-    font-size: 80px;
+    font-size: clamp(40px, 7vw, 88px);
+    font-family: 'Marr Sans Condensed', sans-serif;
   }
 
   .program-home .btn {
