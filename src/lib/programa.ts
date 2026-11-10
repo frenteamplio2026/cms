@@ -77,7 +77,7 @@ export const TEXT = {
   es: {
     program: 'Programa',
     title: 'Un programa de andar por casa',
-    intro: 'loren ipsum',
+    intro: 'Un programa para recuperar el derecho al futuro',
     principales: 'Principales medidas',
     all: 'Todas',
     allSlug: 'todas',
@@ -97,7 +97,7 @@ export const TEXT = {
   ca: {
     program: 'Programa',
     title: 'Un programa d’estar per casa',
-    intro: 'loren ipsum',
+    intro: 'Un programa per recuperar el dret al futur',
     principales: 'Mesures principals',
     all: 'Totes',
     allSlug: 'totes',
@@ -117,7 +117,7 @@ export const TEXT = {
   gl: {
     program: 'Programa',
     title: 'Un programa de andar pola casa',
-    intro: 'loren ipsum',
+    intro: 'Un programa para recuperar o dereito ao futuro',
     principales: 'Medidas principais',
     all: 'Todas',
     allSlug: 'todas',
@@ -137,7 +137,7 @@ export const TEXT = {
   eu: {
     program: 'Programa',
     title: 'Etxean ibiltzeko programa bat',
-    intro: 'loren ipsum',
+    intro: 'Etorkizunerako eskubidea berreskuratzeko programa bat',
     principales: 'Neurri nagusiak',
     all: 'Guztiak',
     allSlug: 'guztiak',

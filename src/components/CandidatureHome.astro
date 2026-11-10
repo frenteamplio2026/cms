@@ -1,16 +1,43 @@
 ---
+interface Props {
+  lang: 'es' | 'ca' | 'gl' | 'eu';
+}
+
+const { lang } = Astro.props;
+const copy = {
+  es: {
+    subtitle: 'Candidatura',
+    title: 'Un equipo para hacerlo posible',
+    roles: ['Candidata a la presidencia', 'Cabeza de lista por Madrid', 'Candidata por Madrid', 'Candidato por Barcelona'],
+  },
+  ca: {
+    subtitle: 'Candidatura',
+    title: 'Un equip per fer-ho possible',
+    roles: ['Candidata a la presidència', 'Cap de llista per Madrid', 'Candidata per Madrid', 'Candidat per Barcelona'],
+  },
+  gl: {
+    subtitle: 'Candidatura',
+    title: 'Un equipo para facelo posible',
+    roles: ['Candidata á presidencia', 'Cabeza de lista por Madrid', 'Candidata por Madrid', 'Candidato por Barcelona'],
+  },
+  eu: {
+    subtitle: 'Hautagaitza',
+    title: 'Hori posible egiteko talde bat',
+    roles: ['Presidentetzarako hautagaia', 'Madrilgo zerrendaburua', 'Madrilgo hautagaia', 'Bartzelonako hautagaia'],
+  },
+}[lang];
 const candidates = [
-  { name: 'Ada', surname: 'Colau', role: 'Candidata a la presidencia', image: '/img/candidates/ada.png' },
-  { name: 'Emilio', surname: 'Delgado', role: 'Cabeza de lista por Madrid', image: '/img/candidates/emilio.png' },
-  { name: 'Tesh', surname: 'Sidi', role: 'Candidata por Madrid', image: '/img/candidates/tesh.png' },
-  { name: 'Ernest', surname: 'Urtasun', role: 'Candidato por Barcelona', image: '/img/candidates/ernest.png' },
+  { name: 'Ada', surname: 'Colau', role: copy.roles[0], image: '/img/candidates/ada.png' },
+  { name: 'Emilio', surname: 'Delgado', role: copy.roles[1], image: '/img/candidates/emilio.png' },
+  { name: 'Tesh', surname: 'Sidi', role: copy.roles[2], image: '/img/candidates/tesh.png' },
+  { name: 'Ernest', surname: 'Urtasun', role: copy.roles[3], image: '/img/candidates/ernest.png' },
 ];
 ---
 
 <section class="candidature-home" aria-labelledby="candidature-home-title">
   <div class="candidature-home-content">
-    <p class="candidature-home-subtitle">Candidatura</p>
-    <h2 id="candidature-home-title">Un equipo para hacerlo posible</h2>
+    <p class="candidature-home-subtitle">{copy.subtitle}</p>
+    <h2 id="candidature-home-title">{copy.title}</h2>
     <div class="candidature-grid">
       {candidates.map((c, index) => (
         <article class={`candidature-card${index === 0 ? ' is-default' : ''}`} style={`background-image: url('${c.image}')`} tabindex="0">
@@ -134,7 +161,7 @@ const candidates = [
   }
 
   .candidature-card *::selection {
-  background: var(--color-purple);
+    background: var(--color-purple);
   }
   .candidature-card *::-moz-selection {
     background: var(--color-purple);

@@ -62,6 +62,16 @@
   text-align: center;
 }
 
+.program-hero *::selection {
+  background: var(--color-purple);
+}
+.program-hero *::-moz-selection {
+  background: var(--color-purple);
+}
+.program-hero *::-webkit-selection {
+  background: var(--color-purple);
+}
+
 .program-hero h1 {
   max-width: 982px;
   margin: 0;
