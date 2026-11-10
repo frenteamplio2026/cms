@@ -1,8 +1,9 @@
 import type { APIRoute } from 'astro';
 import pages from '../sitemap-pages.xml?raw';
 import { getNoticias, modifiedOf, urlOf } from '../lib/news';
+import { getMedidas, urlOf as medidaUrlOf } from '../lib/programa';
 
-// /sitemap.xml = las páginas de src/sitemap-pages.xml (a mano) + el listado y las noticias.
+// /sitemap.xml = las páginas de src/sitemap-pages.xml (a mano) + las noticias y el programa.
 export const GET: APIRoute = async ({ site }) => {
   const noticias = await getNoticias();
   const url = (path: string) => new URL(path, site).href;
@@ -15,9 +16,14 @@ export const GET: APIRoute = async ({ site }) => {
       updated.map(({ n, lastmod }) => entry(urlOf(n), lastmod)).join('')
     : '';
 
+  // Las medidas no guardan fecha: sin <lastmod>, para no dar una falsa.
+  const medidas = await getMedidas();
+  const plain = (path: string) => `  <url>\n    <loc>${url(path)}</loc>\n  </url>\n`;
+  const programa = medidas.length ? plain('/programa/') + medidas.map((m) => plain(medidaUrlOf(m))).join('') : '';
+
   // Sin los comentarios de src/sitemap-pages.xml, que son para quien lo edita.
   const manual = pages.replace(/<!--[\s\S]*?-->\n?/g, '');
-  return new Response(manual.replace('</urlset>', `${entries}</urlset>`), {
+  return new Response(manual.replace('</urlset>', `${entries}${programa}</urlset>`), {
     headers: { 'Content-Type': 'application/xml; charset=utf-8' },
   });
 };

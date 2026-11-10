@@ -58,7 +58,8 @@
           if (who) data = data.set('created_by', who);
         }
         if (who) data = data.set('updated_by', who);
-        return publishDate(data);
+        // La fecha de publicación solo existe en las noticias.
+        return entry.get('collection') === 'noticias' ? publishDate(data) : data;
       },
     });
 
@@ -85,7 +86,8 @@
       const isNew = entry.get('newRecord');
       const name = isNew ? data.get('url') || shortUrl(data.get('title') || '') : entry.get('slug') || '';
       const slug = urlSlug(name);
-      return slug && { href: new URL(`../noticias/${slug}/`, location.href).href, isNew };
+      const section = entry.get('collection') === 'medidas' ? 'programa' : 'noticias';
+      return slug && { href: new URL(`../${section}/${slug}/`, location.href).href, isNew };
     }
 
     const URL_STYLE = {
@@ -105,13 +107,13 @@
 
     CMS.registerWidget('noticia-url', UrlControl, () => null);
 
-    const MEDIA_FOLDER = 'src/assets/noticias/';
+    const MEDIA_FOLDERS = ['src/assets/noticias/', 'src/assets/medidas/'];
     const Backend = CMS.getBackend('turbo-github')?.BackendClass;
     const deleteFiles = Backend?.prototype.deleteFiles;
     if (deleteFiles) {
       Backend.prototype.deleteFiles = function (paths, ...rest) {
-        if (paths.some((path) => path.startsWith(MEDIA_FOLDER))) {
-          return Promise.reject(new Error('no se pueden borrar imágenes desde el CMS. Cambia la imagen en la noticia y deja la antigua.'));
+        if (paths.some((path) => MEDIA_FOLDERS.some((folder) => path.startsWith(folder)))) {
+          return Promise.reject(new Error('no se pueden borrar imágenes desde el CMS. Cambia la imagen en la noticia o la medida y deja la antigua.'));
         }
         return deleteFiles.call(this, paths, ...rest);
       };
@@ -154,7 +156,7 @@
         return h('div', null,
           url && h('p', { style: URL_STYLE },
             h('strong', null, 'URL: '), url.href,
-            url.isNew && ' (si ya hay otra noticia con esta URL, se le añadirá «-1»)',
+            url.isNew && ' (si ya hay otra con esta URL, se le añadirá «-1»)',
           ),
           h('article', { className: 'news-shell', 'data-category': category },
           h('header', { className: 'news-head' },
@@ -178,6 +180,49 @@
     });
 
     CMS.registerPreviewTemplate('noticias', NoticiaPreview);
+
+    // Mismas claves y nombres que src/lib/programa.ts (CATEGORIES).
+    const PROGRAM_CATEGORIES = {
+      vivienda: 'Vivienda', 'cambio-climatico': 'Cambio climático', sanidad: 'Sanidad',
+      impuestos: 'Impuestos', trabajo: 'Trabajo', exterior: 'Exterior',
+    };
+
+    const MedidaPreview = createClass({
+      render() {
+        const { entry, widgetFor } = this.props;
+        const data = entry.get('data');
+        const faq = data.get('faq');
+        const items = faq && faq.toJS ? faq.toJS() : [];
+        const url = previewUrl(entry);
+        return h('div', null,
+          url && h('p', { style: URL_STYLE }, h('strong', null, 'URL: '), url.href),
+          h('div', { className: 'measure-band' },
+            h('div', { className: 'measure-column measure-band-nav' },
+              h('span', { className: 'measure-back' }, '← Todo el programa'),
+              data.get('category') && h('span', { className: 'program-tag' }, PROGRAM_CATEGORIES[data.get('category')]),
+            ),
+          ),
+          h('article', { className: 'measure-column measure' },
+            h('header', { className: 'measure-head' },
+              h('h1', null, data.get('title')),
+              h('p', { className: 'measure-summary' }, data.get('summary')),
+            ),
+            h('div', { className: 'measure-body' }, widgetFor('body')),
+            items.length > 0 && h('section', { className: 'faq' },
+              h('h2', null, 'Preguntas y respuestas'),
+              items.map((item, i) => h('details', { className: 'faq-item', key: i, open: true },
+                h('summary', null, h('span', null, item.question), h('span', { className: 'faq-icon' })),
+                h('div', { className: 'faq-answer' },
+                  String(item.answer || '').split(/\n\s*\n/).filter((p) => p.trim()).map((p, j) => h('p', { key: j }, p.trim())),
+                ),
+              )),
+            ),
+          ),
+        );
+      },
+    });
+
+    CMS.registerPreviewTemplate('medidas', MedidaPreview);
 
     // Las líneas en blanco cortarían el bloque HTML en markdown, así que se eliminan.
     CMS.registerEditorComponent({

@@ -63,3 +63,62 @@ collections:
         modes: [rich_text]
         buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list]
         editor_components: [html]
+
+  - name: medidas
+    label: Programa
+    label_singular: Medida
+    folder: src/content/medidas
+    extension: md
+    create: true
+    delete: true
+    slug: '{{fields.url}}'
+    media_folder: /src/assets/medidas
+    public_folder: /uploads/medidas
+    summary: "{{draft | ternary('BORRADOR · ', '')}}{{principal | ternary('★ ', '')}}{{title}} · {{category}} · editado por {{updated_by | default('—')}}"
+    sortable_fields: ['order', 'title']
+    view_groups:
+      - { label: Categoría, field: category }
+    view_filters:
+      - { label: Principales, field: principal, pattern: true }
+      - { label: Borradores, field: draft, pattern: true }
+    fields:
+      - { name: draft, label: Borrador, widget: boolean, default: false, required: false, hint: 'Mientras esté marcada, la medida no se publica.' }
+      - { name: url, label: URL, widget: noticia-url, required: false, hint: 'Se fija al crear la medida y no cambia aunque se edite el título.' }
+      - name: title
+        label: Título
+        widget: string
+        hint: 'El nombre de la medida, corto: sale en grande en la tarjeta.'
+        pattern: ['^.{1,160}$', 'Máximo 160 caracteres']
+      - { name: created_by, widget: hidden, required: false }
+      - { name: updated_by, widget: hidden, required: false }
+      - { name: summary, label: Resumen, widget: text, hint: 'Una o dos frases sobre de qué va la medida. Sale en la tarjeta, bajo el título y al compartir en redes.' }
+      - name: category
+        label: Categoría
+        widget: select
+        options:
+          - { label: Vivienda, value: vivienda }
+          - { label: Cambio climático, value: cambio-climatico }
+          - { label: Sanidad, value: sanidad }
+          - { label: Impuestos, value: impuestos }
+          - { label: Trabajo, value: trabajo }
+          - { label: Exterior, value: exterior }
+      - { name: principal, label: Principal, widget: boolean, default: false, required: false, hint: 'Sale en «Principales medidas», que es lo que se ve al entrar en el programa.' }
+      - { name: order, label: Orden, widget: number, value_type: int, required: false, hint: 'Las medidas con número más bajo salen primero. Sin número, van al final, por orden alfabético.' }
+      - { name: image, label: Imagen, widget: noticia-image, required: false, hint: 'Para la tarjeta y para compartir en redes. Mínimo 1200 px de ancho. Sin imagen, la tarjeta lleva un bloque naranja.' }
+      - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.' }
+      - name: body
+        label: Texto
+        widget: markdown
+        modes: [rich_text]
+        buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list]
+        editor_components: []
+      - name: faq
+        label: Preguntas y respuestas
+        label_singular: pregunta
+        widget: list
+        required: false
+        summary: '{{fields.question}}'
+        hint: 'Salen al final de la medida, en desplegables.'
+        fields:
+          - { name: question, label: Pregunta, widget: string }
+          - { name: answer, label: Respuesta, widget: text, hint: 'Texto sin formato. Deja una línea en blanco entre párrafos.' }

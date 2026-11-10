@@ -1,0 +1,71 @@
+---
+import { CATEGORIES, type Category } from '../lib/programa';
+
+interface Props {
+  /** Categorías con alguna medida, en el orden de CATEGORIES. */
+  categories: Category[];
+  /** Si hay medidas principales: entonces es el filtro de entrada. */
+  hasPrincipal: boolean;
+}
+const { categories, hasPrincipal } = Astro.props;
+---
+<!-- Oculta hasta que carga el script: sin JavaScript se ven todas las medidas y no hay filtros. -->
+<div class="program-filters" role="group" aria-label="Filtrar medidas" hidden>
+  {hasPrincipal && (
+    <>
+      <button type="button" class="program-tag" data-filter="principales" aria-pressed="false">Principales medidas</button>
+      <span class="program-filters-separator" aria-hidden="true"></span>
+    </>
+  )}
+  {categories.map((c) => (
+    <button type="button" class="program-tag" data-filter={c} aria-pressed="false">{CATEGORIES[c]}</button>
+  ))}
+</div>
+<p class="visually-hidden" role="status" data-filter-status></p>
+
+<script>
+  // Filtro en el navegador. Sin categoría en la URL, «Principales medidas» (o todas, si no hay
+  // principales). La categoría va en ?categoria= para compartir el enlace y para que «atrás» funcione.
+  const bar = document.querySelector<HTMLElement>('.program-filters');
+  const status = document.querySelector<HTMLElement>('[data-filter-status]');
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('.program-tag[data-filter]')];
+  const cards = [...document.querySelectorAll<HTMLElement>('.measure-card')];
+
+  if (bar && buttons.length) {
+    const valid = new Set(buttons.map((b) => b.dataset.filter));
+    const initial = valid.has('principales') ? 'principales' : null;
+
+    const current = () => {
+      const category = new URLSearchParams(location.search).get('categoria');
+      return category && valid.has(category) ? category : initial;
+    };
+
+    const apply = (filter: string | null, announce: boolean) => {
+      let visible = 0;
+      for (const card of cards) {
+        const show = !filter
+          || (filter === 'principales' ? card.hasAttribute('data-principal') : card.dataset.category === filter);
+        card.hidden = !show;
+        if (show) visible++;
+      }
+      for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === filter));
+      if (announce && status) status.textContent = visible === 1 ? '1 medida' : `${visible} medidas`;
+    };
+
+    bar.hidden = false;
+    apply(current(), false);
+
+    bar.addEventListener('click', (event) => {
+      const button = (event.target as Element).closest<HTMLButtonElement>('.program-tag');
+      if (!button) return;
+      const filter = button.dataset.filter!;
+      const url = new URL(location.href);
+      if (filter === initial) url.searchParams.delete('categoria');
+      else url.searchParams.set('categoria', filter);
+      history.pushState(null, '', url);
+      apply(filter, true);
+    });
+
+    addEventListener('popstate', () => apply(current(), true));
+  }
+</script>
