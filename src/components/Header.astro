@@ -1,5 +1,5 @@
 ---
-import { aboutPath } from '../lib/i18n';
+import { aboutPath, participatePath } from '../lib/i18n';
 
 interface Props {
   lang?: 'es' | 'ca' | 'gl' | 'eu';
@@ -23,7 +23,7 @@ const details = {
   eu: { home: '/eu/', alt: 'Fronte Zabalaaren logotipoa', donate: 'Egin dohaintza bat', menu: 'Menua', language: 'Hizkuntza', navigation: 'Nabigazio nagusia', pages: ['Nor gara', 'Programa', 'Parte hartu', 'Albisteak'] },
 }[lang];
 const programPath = { es: '/programa/', ca: '/cat/programa/', gl: '/gal/programa/', eu: '/eu/programa/' }[lang];
-const pages = [aboutPath(lang), programPath, '/participa/', '/noticias/'];
+const pages = [aboutPath(lang), programPath, participatePath(lang), '/noticias/'];
 const languageHref = (language: (typeof languages)[number]) =>
   languageLinks[language.lang as keyof typeof languageLinks] ?? (thanks ? language.thanks : language.home);
 const currentLanguage = languages.find((language) => language.lang === lang)!;

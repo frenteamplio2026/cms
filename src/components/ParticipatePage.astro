@@ -1,0 +1,97 @@
+---
+import Base from '../layouts/Base.astro';
+import { HOME_NAME, LANGS, homePath, participatePath, type Lang } from '../lib/i18n';
+import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const copy = {
+  es: {
+    title: 'Participa',
+    heading: 'Tan amplios que solo faltas tú',
+    lines: ['Ya lo han conseguido en Brasil, EEUU y Serbia.', 'Ahora, puedes conseguirlo aquí.'],
+  },
+  ca: {
+    title: 'Participa',
+    heading: 'Tan amplis que només hi faltes tu',
+    lines: ['Ja ho han aconseguit al Brasil, als EUA i a Sèrbia.', 'Ara, pots aconseguir-ho aquí.'],
+  },
+  gl: {
+    title: 'Participa',
+    heading: 'Tan amplos que só faltas ti',
+    lines: ['Xa o conseguiron no Brasil, nos EUA e en Serbia.', 'Agora, podes conseguilo aquí.'],
+  },
+  eu: {
+    title: 'Parte hartu',
+    heading: 'Hain zabalak, ezen zu bakarrik falta zara',
+    lines: ['Brasilen, AEBetan eta Serbian lortu dute dagoeneko.', 'Orain, zuk ere lor dezakezu hemen.'],
+  },
+}[lang];
+const translations = Object.fromEntries(LANGS.map((language) => [language, participatePath(language)]));
+const formSlug = {
+  es: 'apoya-al-frente-amplio-para-las-elecciones-generales-del-29n',
+  ca: 'uneix-te-al-front-ampli-cat',
+  gl: 'unete-a-fronte-ampla-para-as-eleccions-xerais-do-29n',
+  eu: 'egin-bat-frente-ampliorekin-fronte-zabalarekin-azaroaren-29ko-hauteskunde-orokorretarako',
+}[lang];
+const formSrc = `https://actionnetwork.org/widgets/v6/form/${formSlug}?format=js&source=widget`;
+const description = copy.lines.join(' ');
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPage(participatePath(lang), { name: copy.title, description }, lang),
+    breadcrumbs([[HOME_NAME[lang], homePath(lang)], [copy.title, participatePath(lang)]]),
+    WEBSITE,
+    ORGANIZATION,
+  ],
+};
+---
+<Base title={copy.title} description={description} lang={lang} translations={translations} languageLinks={translations}>
+  <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
+  <link slot="head-start" rel="stylesheet" href="/css/style-embed-v3.css" />
+  <header class="participate-hero">
+    <div class="participate-hero-content">
+      <h1>{copy.heading}</h1>
+      <p>{copy.lines.map((line, index) => <>{index > 0 && <br />}{line}</>)}</p>
+    </div>
+  </header>
+  <section class="join" id="apuntate">
+    <div class="join-inner">
+      <script is:inline src={formSrc}></script>
+      <div id={`can-form-area-${formSlug}`} style="width: 100%"><!-- this div is the target for our HTML insertion --></div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .participate-hero {
+    min-height: clamp(380px, 70vw, 700px);
+    display: grid;
+    place-items: center;
+    padding: clamp(88px, 14vw, 120px) 24px clamp(40px, 8vw, 72px);
+    background: linear-gradient(rgb(0 0 0 / 0.48), rgb(0 0 0 / 0.48)), url('/img/participa.png') center / cover;
+    color: white;
+    text-align: center;
+  }
+
+  .participate-hero-content {
+    max-width: 1100px;
+  }
+
+  .participate-hero h1 {
+    margin: 0 0 24px;
+    font-family: 'Marr Sans Condensed';
+    font-size: clamp(48px, 10vw, 140px);
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .participate-hero p {
+    margin: 0 auto;
+    font-size: clamp(20px, 3vw, 32px);
+    line-height: 1.3;
+  }
+</style>

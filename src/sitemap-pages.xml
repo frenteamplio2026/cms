@@ -42,6 +42,78 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/"/>
   </url>
   <url>
+    <loc>https://frenteamplio.info/quienes-somos/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cat/quienes-somos/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/gal/quienes-somos/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/eu/quienes-somos/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/participa/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/participa/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/participa/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/participa/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/participa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/participa/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cat/participa/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/participa/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/participa/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/participa/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/participa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/participa/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/gal/participa/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/participa/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/participa/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/participa/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/participa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/participa/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/eu/participa/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/participa/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/participa/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/participa/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/participa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/participa/"/>
+  </url>
+  <url>
     <loc>https://frenteamplio.info/taxtherich/</loc>
     <lastmod>2026-11-09</lastmod>
   </url>

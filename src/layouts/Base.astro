@@ -71,6 +71,7 @@ const ogImage = new URL(withBase(image), Astro.site).href;
   <link rel="apple-touch-icon" sizes="180x180" href={withBase('/favicon/apple-touch-icon.png')}>
   <link rel="manifest" href={withBase('/favicon/site.webmanifest')}>
   <link rel="preload" href={withBase('/fonts/MarrSans/MarrSans-Medium.otf')} as="font" type="font/otf" crossorigin>
+  <slot name="head-start" />
   <link rel="stylesheet" href={withBase('/css/style.css?v=2')}>
   <slot name="head" />
 </head>
