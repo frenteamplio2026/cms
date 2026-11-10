@@ -185,6 +185,7 @@ let cache: Promise<Medida[]> | undefined;
  * Falla si dos medidas de un idioma dan la misma URL o si una usa la de un listado.
  */
 function loadAll(): Promise<Medida[]> {
+  if (import.meta.env.DEV) cache = undefined;
   cache ??= (async () => {
     const out: Medida[] = [];
     const seen = new Map<string, string>();
