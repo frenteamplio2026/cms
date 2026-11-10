@@ -4,6 +4,7 @@ title: Pensión mínima garantizada
 summary: Ninguna pensión por debajo del salario mínimo.
 category: trabajo
 principal: true
+portada: true
 order: 3
 faq:
   - question: ¿Lorem ipsum dolor sit amet, consectetur adipiscing elit?

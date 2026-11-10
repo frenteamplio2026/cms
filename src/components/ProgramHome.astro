@@ -5,59 +5,38 @@ interface Props {
   lang: 'es' | 'ca' | 'gl' | 'eu';
 }
 
-const { lang } = Astro.props;
+const { lang } = Astro.props as Props;
 const copy = {
   es: {
     title: 'Un programa para vivir a lo grande',
-    links: [
-      { title: 'Tax the rich', subtitle: 'Un impuesto a las grandes fortunas para cambiar el país' },
-      { title: 'Casas para todos', subtitle: 'Vamos a acabar con el negocio del rentismo' },
-    ],
     button: 'Consulta todo el programa',
   },
   ca: {
     title: 'Un programa per viure a l’engròs',
-    links: [
-      { title: 'Tax the rich', subtitle: 'Un impost a les grans fortunes per canviar el país' },
-      { title: 'Cases per a tothom', subtitle: 'Acabarem amb el negoci del rendisme' },
-    ],
     button: 'Consulta tot el programa',
   },
   gl: {
     title: 'Un programa para vivir ao grande',
-    links: [
-      { title: 'Tax the rich', subtitle: 'Un imposto ás grandes fortunas para cambiar o país' },
-      { title: 'Casas para todos', subtitle: 'Imos acabar co negocio do rendismo' },
-    ],
     button: 'Consulta todo o programa',
   },
   eu: {
     title: 'Handi bizitzeko programa bat',
-    links: [
-      { title: 'Tax the rich', subtitle: 'Fortuna handiei zerga bat, herrialdea aldatzeko' },
-      { title: 'Etxebizitzak guztiontzat', subtitle: 'Errentismoaren negozioarekin amaituko dugu' },
-    ],
     button: 'Kontsultatu programa osoa',
   },
 }[lang];
-// Las medidas enlazadas, por su nombre de fichero: en el idioma de la Home o, si no están traducidas, su programa.
-const featured = ['tax-the-rich', 'casas-para-todos'];
 const medidas = await getMedidas(lang);
-const urls = featured.map((key) => {
-  const m = medidas.find((o) => o.key === key);
-  return m ? urlOf(m) : programUrl(lang);
-});
+const featured = medidas.filter((medida) => medida.data.portada);
 ---
 
 <section class="program-home" aria-labelledby="program-home-title">
   <div class="program-home-content">
-    <h2 id="program-home-title">{copy.title}</h2>
+    <h2 id="program-home-title" class:list={{ 'program-home-title-empty': featured.length === 0 }}>{copy.title}</h2>
     <div class="program-links">
-      {copy.links.map((link, index) => (
-        <a class="program-link" href={urls[index]}>
-          <span class="program-link-title-reserve" aria-hidden="true">{link.title}</span>
-          <span class="program-link-title">{link.title}</span>
-          <span class="program-link-subtitle">{link.subtitle}</span>
+      {featured.map((medida) => (
+        <a class="program-link" href={urlOf(medida)}>
+          <span class="program-link-title-reserve" aria-hidden="true">{medida.title}</span>
+          <span class="program-link-title">{medida.title}</span>
+          <span class="program-link-subtitle">{medida.summary}</span>
         </a>
       ))}
     </div>
@@ -86,6 +65,10 @@ const urls = featured.map((key) => {
     font-weight: 500;
     line-height: 1.2;
     letter-spacing: -0.02em;
+  }
+
+  .program-home h2.program-home-title-empty {
+    font-size: 80px;
   }
 
   .program-home .btn {
@@ -130,18 +113,12 @@ const urls = featured.map((key) => {
     grid-area: subtitle;
     font-size: 20px;
     line-height: 1.3;
-    opacity: 0;
-    transition: opacity 200ms ease;
+    opacity: 1;
   }
 
   .program-link:hover .program-link-title,
   .program-link:focus-visible .program-link-title {
     font-size: 100px;
-  }
-
-  .program-link:hover .program-link-subtitle,
-  .program-link:focus-visible .program-link-subtitle {
-    opacity: 1;
   }
 
   @media (max-width: 700px) {
@@ -161,15 +138,8 @@ const urls = featured.map((key) => {
     }
   }
 
-  @media (hover: none) {
-    .program-link-subtitle {
-      opacity: 1;
-    }
-  }
-
   @media (prefers-reduced-motion: reduce) {
-    .program-link-title,
-    .program-link-subtitle {
+    .program-link-title {
       transition: none;
     }
   }

@@ -8,7 +8,7 @@ interface Props {
 const { lang = 'es', thanks = false, logoHref } = Astro.props;
 const details = {
   es: { home: '/', logo: '/img/logo.svg', alt: 'Logo del Frente Amplio', legal: 'Aviso legal', privacy: 'Política de privacidad', cookies: 'Política de cookies' },
-  ca: { home: '/cat/', logo: '/img/logo-cat.svg', alt: 'Logotip del Front Ampli', legal: 'Avís legal', privacy: 'Política de privacitat', cookies: 'Política de cookies' },
+  ca: { home: '/cat/', logo: '/img/logo.svg', alt: 'Logotip del Front Ampli', legal: 'Avís legal', privacy: 'Política de privacitat', cookies: 'Política de cookies' },
   gl: { home: '/gal/', logo: '/img/logo.svg', alt: 'Logotipo da Fronte Ampla', legal: 'Aviso legal', privacy: 'Política de privacidade', cookies: 'Política de cookies' },
   eu: { home: '/eu/', logo: '/img/logo.svg', alt: thanks ? 'Fronte Zabalaaren logotipoa' : 'Fronte Zabalaren logotipoa', legal: 'Lege-oharra', privacy: 'Pribatutasun-politika', cookies: 'Cookien politika' },
 }[lang];

@@ -35,6 +35,7 @@ const medidas = defineCollection({
     summary: z.string().nullish(),
     category: z.enum(['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior']),
     principal: z.boolean().nullish().transform((v) => v ?? false),
+    portada: z.boolean().nullish().transform((v) => v ?? false),
     order: z.number().nullish(),
     image: z.string().nullish(),
     image_alt: z.string().nullish(),

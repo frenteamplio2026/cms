@@ -4,6 +4,7 @@ title: Casas para todos
 summary: Vamos a acabar con el negocio del rentismo.
 category: vivienda
 principal: true
+portada: true
 order: 2
 faq:
   - question: ¿Lorem ipsum dolor sit amet, consectetur adipiscing elit?

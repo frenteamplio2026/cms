@@ -109,7 +109,8 @@ collections:
           - { label: Impuestos, value: impuestos }
           - { label: Trabajo, value: trabajo }
           - { label: Exterior, value: exterior }
-      - { name: principal, label: Principal, widget: boolean, default: false, required: false, hint: 'Sale en «Principales medidas», que es lo que se ve al entrar en el programa.', i18n: duplicate }
+      - { name: principal, label: Medida principal, widget: boolean, default: false, required: false, hint: 'Si marcas este campo, la noticia aparecerá en las medidas principales de la página del programa', i18n: duplicate }
+      - { name: portada, label: En portada, widget: boolean, default: false, required: false, hint: 'Si marcas este campo, la noticia aparecerá en la portada (Home)', i18n: true }
       - { name: order, label: Orden, widget: number, value_type: int, required: false, hint: 'Las medidas con número más bajo salen primero. Sin número, van al final, por orden alfabético.', i18n: duplicate }
       - { name: image, label: Imagen, widget: noticia-image, required: false, hint: 'Para la tarjeta y para compartir en redes. Mínimo 1200 px de ancho. Sin imagen, la tarjeta lleva un bloque naranja.', i18n: duplicate }
       - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.', i18n: true }
