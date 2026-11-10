@@ -65,8 +65,15 @@ Cómo salen solas, gastando minutos de Actions solo mientras hay algo programado
 
 ## SEO e IA
 
+- **Datos estructurados (JSON-LD):** la coalición y el sitio (`WebSite`) están en `src/lib/organization.ts`, junto con
+  `webPage()`, `homePage()` y `breadcrumbs()`. Las portadas y las páginas legales los pintan con
+  `src/components/JsonLd.astro`; las noticias, el listado y `/taxtherich/` montan su propio `@graph`. Una página
+  indexable nueva tiene que llevarlos también. `npm run build` termina con `scripts/comprobar-jsonld.mjs`, que falla
+  si en alguna página indexable falta la coalición o el sitio, no coinciden con los de la portada o hay un `@id` al que
+  se hace referencia sin definirlo. El lema es el titular de cada portada, en su idioma. En privacidad y cookies,
+  `dateModified` es la fecha de actualización que dice el texto: si cambia el texto, hay que cambiarla.
 - **`public/llms.txt`:** escrito a mano. Si cambian los partidos, las redes o las páginas principales, hay que
-  cambiarlo también.
+  cambiarlo también, igual que `sameAs` en el JSON-LD.
 - **RSS:** `/feed.xml` (`src/pages/feed.xml.ts`), con las mismas noticias que el listado.
 - **IndexNow:** tras el build, `scripts/indexnow.mjs` compara el `/sitemap.xml` publicado con el nuevo. Tras
   publicar, el job de deploy avisa a `api.indexnow.org` de las URL nuevas, cambiadas o eliminadas. La clave es

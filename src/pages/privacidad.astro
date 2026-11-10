@@ -1,4 +1,6 @@
 ---
+import JsonLd from '../components/JsonLd.astro';
+import { breadcrumbs, webPage } from '../lib/organization';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 ---
@@ -30,6 +32,10 @@ import Footer from '../components/Footer.astro';
   <link rel="manifest" href="/favicon/site.webmanifest" />
   <link rel="preload" href="/fonts/MarrSans/MarrSans-Medium.otf" as="font" type="font/otf" crossorigin>
   <link rel="stylesheet" href="/css/style.css?v=2">
+  <JsonLd nodes={[
+    webPage('/privacidad/', { name: 'Política de privacidad', description: 'Política de privacidad y protección de datos de Frente Amplio.', dateModified: '2026-10-06' }),
+    breadcrumbs([['Inicio', '/'], ['Política de privacidad', '/privacidad/']]),
+  ]} />
 </head>
 
 <body class="body-textpage">

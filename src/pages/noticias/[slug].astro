@@ -4,8 +4,9 @@ import Base from '../../layouts/Base.astro';
 import { withBase } from '../../lib/url';
 import {
   CATEGORIES, FULL_SIZES, altOf, captionOf, descriptionOf, formatDate, formatTime, getNoticias,
-  imagesOf, modifiedOf, modifiedText, slugOf, type Noticia,
+  imagesOf, modifiedOf, modifiedText, slugOf, urlOf, type Noticia,
 } from '../../lib/news';
+import { ORGANIZATION, ORGANIZATION_ID, WEBSITE, breadcrumbs, jsonLd, webPage } from '../../lib/organization';
 
 export async function getStaticPaths() {
   const noticias = await getNoticias();
@@ -18,6 +19,39 @@ const { title, summary, category, byline, date, hide_image } = noticia.data;
 const modified = modifiedOf(noticia);
 const images = await imagesOf(noticia);
 const description = descriptionOf(noticia);
+const url = new URL(Astro.url.pathname, Astro.site).href;
+
+const article = {
+  '@type': 'NewsArticle',
+  headline: title,
+  description,
+  ...(images && { image: [new URL(images.og.src, Astro.site).href, new URL(images.full.src, Astro.site).href] }),
+  datePublished: date.toISOString(),
+  dateModified: (modified ?? date).toISOString(),
+  ...(category && { articleSection: CATEGORIES[category] }),
+  inLanguage: 'es',
+  mainEntityOfPage: { '@id': `${url}#webpage` },
+  // La firma es la coalición o un equipo suyo, como «Prensa Frente Amplio».
+  author: byline === ORGANIZATION.name
+    ? { '@id': ORGANIZATION_ID }
+    : { '@type': 'Organization', name: byline, parentOrganization: { '@id': ORGANIZATION_ID } },
+  publisher: { '@id': ORGANIZATION_ID },
+};
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPage(urlOf(noticia), {
+      name: title,
+      description,
+      datePublished: date.toISOString(),
+      dateModified: (modified ?? date).toISOString(),
+    }),
+    article,
+    breadcrumbs([['Inicio', '/'], ['Noticias', '/noticias/'], [title, urlOf(noticia)]]),
+    WEBSITE,
+    ORGANIZATION,
+  ],
+};
 ---
 <Base
   title={title}
@@ -31,6 +65,7 @@ const description = descriptionOf(noticia);
     {images && !hide_image && (
       <link rel="preload" as="image" type="image/webp" imagesrcset={images.full.webp} imagesizes={FULL_SIZES}>
     )}
+    <script type="application/ld+json" set:html={jsonLd(graph)} />
   </Fragment>
 
   <article class="news-shell" data-category={category}>
