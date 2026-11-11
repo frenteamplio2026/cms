@@ -48,22 +48,10 @@ const thumb = 'M221.66 112.993V50.133C221.66 26.311 202.349 7 178.527 7H50.133C2
       <path d={thumb} transform="translate(452.59 249.55)" class="fist-line" fill="none" stroke-width="14" />
     </svg>
   </div>
-  <Marquee class="participate-home-ribbon" speed={137} gap="61.6px" still="fill">
+  <Marquee class="participate-home-ribbon" speed={20} gap="61.6px" still="fill">
     <li><img src="/img/logo-red.svg" alt="" width="144" height="49" loading="lazy" decoding="async"></li>
   </Marquee>
 </section>
-
-<script>
-  // El puño crece de 4 a 6 dedos al llegar al bloque, una sola vez.
-  document.querySelectorAll<HTMLElement>('.participate-home').forEach((section) => {
-    const observer = new IntersectionObserver((entries) => {
-      if (!entries.some((entry) => entry.isIntersecting)) return;
-      section.classList.add('is-visible');
-      observer.disconnect();
-    }, { threshold: 0.4 });
-    observer.observe(section);
-  });
-</script>
 
 <style>
   .participate-home {
@@ -72,16 +60,20 @@ const thumb = 'M221.66 112.993V50.133C221.66 26.311 202.349 7 178.527 7H50.133C2
   }
 
   .participate-home-inner {
-    position: relative;
+    display: grid;
+    grid-template-columns: 2fr 1.5fr;
+    gap: 20px;
+    align-items: center;
     max-width: 1440px;
-    min-height: 586px;
+    min-height: 400px;
     margin: 0 auto;
-    padding: 60px 67px;
+    padding: 60px 67px 0;
   }
 
   .participate-home-text {
     position: relative;
     z-index: 1;
+    padding-bottom: 60px;
   }
 
   .participate-home-eyebrow {
@@ -125,11 +117,13 @@ const thumb = 'M221.66 112.993V50.133C221.66 26.311 202.349 7 178.527 7H50.133C2
   }
 
   .fist {
-    position: absolute;
-    top: 99px;
-    right: 75px;
-    width: min(610px, 46vw);
+    display: block;
+    width: 100%;
+    max-width: 610px;
     height: auto;
+    justify-self: end;
+    align-self: flex-end;
+    margin-bottom: -16px;
   }
 
   .fist-fill {
@@ -144,67 +138,59 @@ const thumb = 'M221.66 112.993V50.133C221.66 26.311 202.349 7 178.527 7H50.133C2
     fill: var(--color-green);
   }
 
+  /* Duración 1 s; el contorno avanza a saltos (dedo 5 al 35 %, dedo 6 al 75 %) y los dedos aparecen/desaparecen al ritmo del contorno, también al volver. */
+  .fist-cover {
+    transition: transform 1s linear(0 0%, 0 34.9%, 0.5 35%, 0.5 74.9%, 1 75%, 1 100%);
+  }
+
   .fist-extra-1,
   .fist-extra-2 {
     opacity: 0;
+    transition: opacity 0.01s linear;
   }
 
-  .is-visible .fist-cover {
-    animation: fist-grow 2s linear forwards;
+  .fist-extra-1 {
+    transition-delay: 0.35s;
   }
 
-  .is-visible .fist-extra-2 {
-    animation: fist-finger 2s linear forwards;
+  .fist-extra-2 {
+    transition-delay: 0.75s;
   }
 
-  .is-visible .fist-extra-1 {
-    animation: fist-finger-last 2s linear forwards;
+  .fist:hover .fist-cover {
+    transform: translateX(-180.62px);
   }
 
-  @keyframes fist-grow {
-    0%, 45% { transform: translateX(0); }
-    48.12%, 52.75% { transform: translateX(-90.31px); }
-    55.65%, 100% { transform: translateX(-180.62px); }
+  .fist:hover .fist-extra-2 {
+    opacity: 1;
+    transition-delay: 0.35s;
   }
 
-  @keyframes fist-finger {
-    0%, 48.12% { opacity: 0; }
-    48.13%, 100% { opacity: 1; }
-  }
-
-  @keyframes fist-finger-last {
-    0%, 55.65% { opacity: 0; }
-    55.66%, 100% { opacity: 1; }
+  .fist:hover .fist-extra-1 {
+    opacity: 1;
+    transition-delay: 0.75s;
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .is-visible .fist-cover,
-    .is-visible .fist-extra-1,
-    .is-visible .fist-extra-2 {
-      animation: none;
-    }
-  }
-
-  @media (max-width: 1100px) {
-    .fist {
-      width: 40vw;
-      right: 20px;
-      top: auto;
-      bottom: 40px;
+    .fist-cover,
+    .fist-extra-1,
+    .fist-extra-2 {
+      transition: none;
     }
   }
 
   @media (max-width: 800px) {
     .participate-home-inner {
+      grid-template-columns: 1fr;
+      gap: 24px;
       min-height: 0;
-      padding: 48px 20px 32px;
+      padding: 48px 20px 0;
     }
 
     .fist {
-      position: static;
-      display: block;
       width: min(100%, 480px);
-      margin: 24px -20px 0 auto;
+      margin-right: -20px;
+      display: none;
     }
   }
 
