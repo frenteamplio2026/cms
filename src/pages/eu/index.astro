@@ -5,6 +5,7 @@ import NewsHome from '../../components/NewsHome.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import Hero from '../../components/Hero.astro';
+import { postalVotePath } from '../../lib/i18n';
 import Banner from '../../components/Banner.astro';
 import ProgramHome from '../../components/ProgramHome.astro';
 import CandidatureHome from '../../components/CandidatureHome.astro';
@@ -53,7 +54,7 @@ import ParticipateHome from '../../components/ParticipateHome.astro';
   <Header lang="eu" />
 
   <main>
-    <Hero title="Etxe bat bezalako boto bat" imageLabel="Irudi nagusia" />
+    <Hero title="Etxe bat bezalako boto bat" imageLabel="Irudi nagusia" cta={{ label: 'Nola bozkatu posta bidez', href: postalVotePath('eu') }} />
     <Banner lang="eu" />
     <ProgramHome lang="eu" />
     <CandidatureHome lang="eu" />
