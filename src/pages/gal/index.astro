@@ -5,6 +5,7 @@ import NewsHome from '../../components/NewsHome.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import Hero from '../../components/Hero.astro';
+import { postalVotePath } from '../../lib/i18n';
 import Banner from '../../components/Banner.astro';
 import ProgramHome from '../../components/ProgramHome.astro';
 import CandidatureHome from '../../components/CandidatureHome.astro';
@@ -53,7 +54,7 @@ import ParticipateHome from '../../components/ParticipateHome.astro';
   <Header lang="gl" />
 
   <main>
-    <Hero title="Un voto coma unha casa" imageLabel="Imaxe principal" />
+    <Hero title="Un voto coma unha casa" imageLabel="Imaxe principal" cta={{ label: 'Como votar por correo', href: postalVotePath('gl') }} />
     <Banner lang="gl" />
     <ProgramHome lang="gl" />
     <CandidatureHome lang="gl" />

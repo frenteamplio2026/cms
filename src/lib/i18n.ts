@@ -16,6 +16,9 @@ export const aboutPath = (lang: Lang) => localePath(lang, '/quienes-somos/');
 
 export const participatePath = (lang: Lang) => localePath(lang, '/participa/');
 
+const POSTAL_VOTE_SLUG: Record<Lang, string> = { es: 'voto-por-correo', ca: 'vot-per-correu', gl: 'voto-por-correo', eu: 'posta-bidezko-botoa' };
+export const postalVotePath = (lang: Lang) => localePath(lang, `/${POSTAL_VOTE_SLUG[lang]}/`);
+
 /** Página de donaciones (externa, la misma en todos los idiomas). */
 export const DONATE_URL = 'https://cause.lundadonate.org/frenteamplio/donar';
 

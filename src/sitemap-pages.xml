@@ -129,4 +129,40 @@
     <loc>https://frenteamplio.info/cookies/</loc>
     <lastmod>2026-11-09</lastmod>
   </url>
+  <url>
+    <loc>https://frenteamplio.info/voto-por-correo/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/vot-per-correu/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/posta-bidezko-botoa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/voto-por-correo/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cat/vot-per-correu/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/vot-per-correu/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/posta-bidezko-botoa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/voto-por-correo/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/gal/voto-por-correo/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/vot-per-correu/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/posta-bidezko-botoa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/voto-por-correo/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/eu/posta-bidezko-botoa/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/vot-per-correu/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/posta-bidezko-botoa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/voto-por-correo/"/>
+  </url>
 </urlset>
