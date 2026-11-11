@@ -2,14 +2,17 @@
 interface Props {
   title: string;
   imageLabel: string;
+  /** Botón opcional bajo el titular. */
+  cta?: { label: string; href: string };
 }
 
-const { title, imageLabel } = Astro.props;
+const { title, imageLabel, cta } = Astro.props;
 ---
 <section class="hero">
   <div class="hero-wrap">
     <div class="hero-text">
       <h1>{title}</h1>
+      {cta && <p class="hero-cta"><a class="btn" href={cta.href}>{cta.label}</a></p>}
     </div>
     <div class="hero-image" role="img" aria-label={imageLabel}></div>
   </div>
@@ -49,6 +52,10 @@ const { title, imageLabel } = Astro.props;
   }
   .hero-text *::-webkit-selection {
     background: var(--color-hero-selection);
+  }
+
+  .hero-cta {
+    margin: 24px 0 0;
   }
 
   .hero-text h1 {
