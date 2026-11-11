@@ -1,5 +1,5 @@
 ---
-import { aboutPath, participatePath } from '../lib/i18n';
+import { DONATE_URL, aboutPath, participatePath } from '../lib/i18n';
 
 interface Props {
   lang?: 'es' | 'ca' | 'gl' | 'eu';
@@ -36,7 +36,7 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
     {pages.map((href, index) => <a class="link" href={href}>{details.pages[index]}</a>)}
   </nav>
   <div class="header-actions">
-    <a class="btn" href="https://cause.lundadonate.org/frenteamplio/donar" target="_blank" rel="noopener">{details.donate}</a>
+    <a class="btn" href={DONATE_URL}>{details.donate}</a>
     <details class="header-language">
       <summary aria-label={`${details.language}: ${currentLanguage.title}`}>{currentLanguage.label}<span class="chevron" aria-hidden="true"></span></summary>
       <nav class="language-options" aria-label={details.language}>
@@ -50,7 +50,7 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
       <nav class="mobile-nav" aria-label={details.navigation}>
         {pages.map((href, index) => <a href={href}>{details.pages[index]}</a>)}
       </nav>
-      <a class="btn mobile-donate" href="https://cause.lundadonate.org/frenteamplio/donar" target="_blank" rel="noopener">{details.donate}</a>
+      <a class="btn mobile-donate" href={DONATE_URL}>{details.donate}</a>
       <nav class="mobile-languages" aria-label={details.language}>
         <span class="mobile-language-label">{details.language}</span>
         <div>{languages.map((language) => <a href={languageHref(language)} lang={language.lang} hreflang={language.lang} data-lang={language.lang} title={language.title} aria-current={lang === language.lang ? 'true' : undefined}>{language.label}</a>)}</div>

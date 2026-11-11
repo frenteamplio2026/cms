@@ -1,0 +1,120 @@
+---
+// Cinta que se desplaza sin parar. Repite el contenido (los <li> del slot) hasta llenar el ancho.
+// - speed: píxeles por segundo; si no se pasa, cada vuelta dura `duration` segundos.
+// - label: si se pasa, la cinta es un grupo con ese nombre; si no, es decorativa (aria-hidden).
+// - still: con «reducir movimiento», "center" deja un solo juego centrado y "fill" la deja llena y quieta.
+interface Props {
+  label?: string;
+  speed?: number;
+  duration?: number;
+  gap?: string;
+  still?: 'center' | 'fill';
+  class?: string;
+}
+
+const { label, speed, duration = 28, gap = '60px', still = 'center', class: className } = Astro.props;
+---
+<div
+  class:list={['marquee', className, `still-${still}`]}
+  role={label ? 'group' : undefined}
+  aria-label={label}
+  aria-hidden={label ? undefined : 'true'}
+  data-speed={speed}
+  style={`--marquee-gap: ${gap}; --marquee-duration: ${duration}s`}
+>
+  <div class="marquee-track">
+    <ul class="marquee-set">
+      <slot />
+    </ul>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.marquee').forEach((marquee) => {
+    const track = marquee.querySelector<HTMLElement>('.marquee-track');
+    const firstSet = track?.querySelector<HTMLElement>('.marquee-set');
+    if (!track || !firstSet) return;
+    const speed = Number(marquee.dataset.speed) || 0;
+
+    const fillTrack = () => {
+      const setWidth = firstSet.getBoundingClientRect().width;
+      if (!setWidth) return;
+
+      const setCount = Math.ceil(marquee.clientWidth / setWidth) + 1;
+      const copies = () => track.querySelectorAll('.marquee-set[aria-hidden="true"]');
+      copies().forEach((copy, index) => {
+        if (index >= setCount - 1) copy.remove();
+      });
+
+      while (copies().length < setCount - 1) {
+        const copy = firstSet.cloneNode(true) as HTMLElement;
+        copy.setAttribute('aria-hidden', 'true');
+        copy.querySelectorAll('img').forEach((image) => image.setAttribute('alt', ''));
+        track.append(copy);
+      }
+
+      track.style.setProperty('--marquee-shift', `-${setWidth}px`);
+      if (speed) track.style.setProperty('--marquee-duration', `${setWidth / speed}s`);
+      track.classList.add('is-ready');
+    };
+
+    fillTrack();
+    requestAnimationFrame(fillTrack);
+    if (document.readyState !== 'complete') {
+      window.addEventListener('load', fillTrack, { once: true });
+    }
+    const observer = new ResizeObserver(fillTrack);
+    observer.observe(marquee);
+    observer.observe(firstSet);
+  });
+</script>
+
+<style>
+  .marquee {
+    overflow: hidden;
+    width: 100%;
+  }
+
+  .marquee-track {
+    display: flex;
+    width: max-content;
+  }
+
+  .marquee-track.is-ready {
+    animation: marquee-scroll var(--marquee-duration) linear infinite;
+  }
+
+  .marquee-set {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: var(--marquee-gap);
+    margin: 0;
+    padding: 0 var(--marquee-gap) 0 0;
+    list-style: none;
+  }
+
+  .marquee-set > :global(li) {
+    flex: none;
+  }
+
+  @keyframes marquee-scroll {
+    to {
+      transform: translateX(var(--marquee-shift));
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .marquee-track.is-ready {
+      animation: none;
+    }
+
+    .still-center .marquee-track.is-ready {
+      margin: 0 auto;
+    }
+
+    .still-center .marquee-set[aria-hidden="true"] {
+      display: none;
+    }
+  }
+</style>

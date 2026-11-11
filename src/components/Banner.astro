@@ -1,5 +1,6 @@
 ---
 import { aboutPath } from '../lib/i18n';
+import Marquee from './Marquee.astro';
 
 interface Props {
   lang: 'es' | 'ca' | 'gl' | 'eu';
@@ -58,54 +59,12 @@ const copy = {
     </h2>
     <a class="btn" href={aboutPath(lang)}>{copy.link}</a>
   </div>
-  <div class="logo-marquee" role="group" aria-label={copy.parties}>
-    <div class="logo-track">
-      <ul class="logo-set">
-        {parties.map(({ src, alt }) => (
-          <li><img src={src} alt={alt} height="50" loading="lazy" decoding="async"></li>
-        ))}
-      </ul>
-    </div>
-  </div>
+  <Marquee class="logo-marquee" label={copy.parties}>
+    {parties.map(({ src, alt }) => (
+      <li><img src={src} alt={alt} height="50" loading="lazy" decoding="async"></li>
+    ))}
+  </Marquee>
 </section>
-
-<script>
-  document.querySelectorAll<HTMLElement>('.logo-marquee').forEach((marquee) => {
-    const track = marquee.querySelector<HTMLElement>('.logo-track');
-    const firstSet = track?.querySelector<HTMLElement>('.logo-set');
-    if (!track || !firstSet) return;
-
-    const fillTrack = () => {
-      const setWidth = firstSet.getBoundingClientRect().width;
-      if (!setWidth) return;
-
-      const setCount = Math.ceil(marquee.clientWidth / setWidth) + 1;
-      const existingCopies = track.querySelectorAll('.logo-set[aria-hidden="true"]');
-      existingCopies.forEach((copy, index) => {
-        if (index >= setCount - 1) copy.remove();
-      });
-
-      while (track.querySelectorAll('.logo-set[aria-hidden="true"]').length < setCount - 1) {
-        const copy = firstSet.cloneNode(true) as HTMLElement;
-        copy.setAttribute('aria-hidden', 'true');
-        copy.querySelectorAll('img').forEach((image) => image.setAttribute('alt', ''));
-        track.append(copy);
-      }
-
-      track.style.setProperty('--logo-shift', `-${setWidth}px`);
-      track.classList.add('is-ready');
-    };
-
-    fillTrack();
-    requestAnimationFrame(fillTrack);
-    if (document.readyState !== 'complete') {
-      window.addEventListener('load', fillTrack, { once: true });
-    }
-    const observer = new ResizeObserver(fillTrack);
-    observer.observe(marquee);
-    observer.observe(firstSet);
-  });
-</script>
 
 <style>
   .home-banner {
@@ -140,56 +99,15 @@ const copy = {
     margin-top: 18px;
   }
 
-  .logo-marquee {
+  .home-banner :global(.logo-marquee) {
     padding: 20px 0;
-    overflow: hidden;
-    width: 100%;
   }
 
-  .logo-track {
-    display: flex;
-    width: max-content;
-  }
-
-  .logo-track.is-ready {
-    animation: logo-scroll 28s linear infinite;
-  }
-
-  .logo-set {
-    display: flex;
-    flex: none;
-    align-items: center;
-    gap: 60px;
-    padding-right: 60px;
-  }
-
-  .logo-set li {
-    flex: none;
-  }
-
-  .logo-set img {
+  .home-banner img {
     display: block;
     width: auto;
     height: 50px;
     max-width: none;
     object-fit: contain;
-  }
-
-  @keyframes logo-scroll {
-    to {
-      transform: translateX(var(--logo-shift));
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .logo-track.is-ready {
-      margin: 0 auto;
-      animation: none;
-    }
-
-    .logo-set[aria-hidden="true"] {
-      display: none;
-    }
-
   }
 </style>
