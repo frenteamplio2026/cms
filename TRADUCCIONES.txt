@@ -50,7 +50,7 @@ eu: Ada Colau, candidata del Frente Amplio
 PORTADA - BANNER
 
 es: Juntarse para crecer.
-ca: Unir-se per créixer.
+ca: Ajuntar-se per créixer.
 gl: Xuntarse para medrar.
 eu: Elkartu hazteko.
 
@@ -208,7 +208,7 @@ gl: Somos a mellor representación da diversidade, da pluralidade e da forza da 
 eu: Herrialde honetako gehiengoaren aniztasunaren, pluraltasunaren eta indarraren ordezkaritzarik onena gara.
 
 es: El Frente Amplio es una coalición electoral de quince partidos que hemos decidido asumir el compromiso que exige este momento histórico, en el que la ola reaccionaria y la extrema derecha pretenden hacer retroceder nuestros derechos y conquistas sociales. Frente a quienes quieren devolvernos a un país en blanco y negro, unimos nuestras fuerzas para defender lo conquistado por las luchas históricas de los trabajadores y trabajadoras de nuestro país.
-ca: El Front Ampli és una coalició electoral de quinze partits que hem decidit assumir el compromís que exigeix aquest moment històric, en què l’onada reaccionària i l’extrema dreta pretenen fer retrocedir els nostres drets i conquestes socials. Davant dels qui volen tornar-nos a un país en blanc i negre, unim les nostres forces per defensar allò que han conquerit les lluites històriques dels treballadors i treballadores del nostre país.
+ca: El Front Ampli és una coalició electoral de quinze partits que hem decidit assumir el compromís que exigeix aquest moment històric, en què l’onada reaccionària i l’extrema dreta pretenen fer retrocedir els nostres drets i conquestes socials. Davant dels qui volen retornar-nos a un país en blanc i negre, unim les nostres forces per defensar allò que han conquerit les lluites històriques dels treballadors i treballadores del nostre país.
 gl: A Fronte Ampla é unha coalición electoral de quince partidos que decidimos asumir o compromiso que esixe este momento histórico, no que a onda reaccionaria e a extrema dereita pretenden facer retroceder os nosos dereitos e conquistas sociais. Fronte a quen quere devolvernos a un país en branco e negro, unimos as nosas forzas para defender o conquistado polas loitas históricas dos traballadores e traballadoras do noso país.
 eu: Fronte Zabala hamabost alderdik osatutako hauteskunde-koalizioa da. Une historiko honek eskatzen duen konpromisoa hartzea erabaki dugu, olatu erreakzionarioak eta eskuin muturrak gure eskubideak eta gizarte-konkistak atzera eraman nahi dituzten honetan. Zuri-beltzeko herrialde batera itzularazi nahi gaituztenen aurrean, indarrak batu ditugu gure herrialdeko langileen borroka historikoek lortutakoa defendatzeko.
 
