@@ -8,9 +8,9 @@ interface Props {
 
 const { lang } = Astro.props;
 const copy = {
-  es: { eyebrow: 'Participar', lines: ['Ya somos amplios.', 'Contigo, seremos', 'ENORMES.'], join: 'Unirme', donate: 'Donar', act: 'Actuar' },
-  ca: { eyebrow: 'Participar', lines: ['Ja som amplis.', 'Amb tu, serem', 'ENORMES.'], join: 'Unir-me', donate: 'Donar', act: 'Actuar' },
-  gl: { eyebrow: 'Participar', lines: ['Xa somos amplos.', 'Contigo, seremos', 'ENORMES.'], join: 'Unirme', donate: 'Doar', act: 'Actuar' },
+  es: { eyebrow: 'Participa', lines: ['Ya somos amplios.', 'Contigo, seremos', 'ENORMES.'], join: 'Unirme', donate: 'Donar', act: 'Actuar' },
+  ca: { eyebrow: 'Participa', lines: ['Ja som amplis.', 'Amb tu, serem', 'ENORMES.'], join: 'Unir-me', donate: 'Donar', act: 'Actuar' },
+  gl: { eyebrow: 'Participa', lines: ['Xa somos amplos.', 'Contigo, seremos', 'ENORMES.'], join: 'Unirme', donate: 'Doar', act: 'Actuar' },
   eu: { eyebrow: 'Parte hartu', lines: ['Zabalak gara jada.', 'Zurekin,', 'ERRALDOIAK', 'izango gara.'], join: 'Batu', donate: 'Dohaintza', act: 'Jardun' },
 }[lang];
 // Cada botón abre su pestaña de /participa/.
@@ -29,7 +29,7 @@ const thumb = 'M221.66 112.993V50.133C221.66 26.311 202.349 7 178.527 7H50.133C2
       <div class="participate-home-actions">
         <a class="btn" href={tab('voluntariado')}>{copy.join}</a>
         <a class="btn" href={DONATE_URL}>{copy.donate}</a>
-        <a class="btn" href={tab('boletin')}>{copy.act}</a>
+        <!-- <a class="btn" href={tab('boletin')}>{copy.act}</a> -->
       </div>
     </div>
     <svg class="fist" viewBox="80 84 610 526" width="610" height="526" aria-hidden="true" focusable="false">
@@ -102,6 +102,16 @@ const thumb = 'M221.66 112.993V50.133C221.66 26.311 202.349 7 178.527 7H50.133C2
     line-height: 0.86;
     letter-spacing: -0.02em;
     color: var(--color-green);
+  }
+
+  .participate-home h2 *::selection {
+    background: var(--color-purple);
+  }
+  .participate-home h2 *::-moz-selection {
+    background: var(--color-purple);
+  }
+  .participate-home h2 *::-webkit-selection {
+    background: var(--color-purple);
   }
 
   .participate-home h2 span {

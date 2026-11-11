@@ -64,7 +64,8 @@ const copy = {
     donate: 'Egin dohaintza',
   },
 }[lang];
-const tabs = ['boletin', 'donar', 'voluntariado'] as const;
+// const tabs = ['boletin', 'donar', 'voluntariado'] as const;
+const tabs = ['boletin', 'donar'] as const;
 const translations = Object.fromEntries(LANGS.map((language) => [language, participatePath(language)]));
 const formSlug = {
   es: 'apoya-al-frente-amplio-para-las-elecciones-generales-del-29n',
@@ -118,7 +119,7 @@ const graph = {
   // Marca la pestaña activa para los lectores de pantalla. Lo que se ve lo decide el CSS con :target.
   const tabs = document.querySelectorAll<HTMLAnchorElement>('.participate-tab');
   const markTab = () => {
-    const current = ['#boletin', '#donar', '#voluntariado'].includes(location.hash) ? location.hash : '#voluntariado';
+    const current = ['#boletin', '#donar', '#voluntariado'].includes(location.hash) ? location.hash : '#boletin';
     tabs.forEach((tab) => {
       if (tab.hash === current) tab.setAttribute('aria-current', 'true');
       else tab.removeAttribute('aria-current');
@@ -164,6 +165,16 @@ const graph = {
     line-height: 1.2;
   }
 
+  .participate-hero *::selection {
+    background: var(--color-purple);
+  }
+  .participate-hero *::-moz-selection {
+    background: var(--color-purple);
+  }
+  .participate-hero *::-webkit-selection {
+    background: var(--color-purple);
+  }
+
   .participate-tabs {
     display: flex;
     flex-wrap: wrap;
@@ -185,7 +196,7 @@ const graph = {
   }
 
   .participate-tab:hover,
-  .participate:not(:has(.participate-panel:target)) .tab-voluntariado,
+  .participate:not(:has(.participate-panel:target)) .tab-boletin,
   .participate:has(#boletin:target) .tab-boletin,
   .participate:has(#donar:target) .tab-donar,
   .participate:has(#voluntariado:target) .tab-voluntariado {
@@ -204,7 +215,7 @@ const graph = {
   }
 
   .participate-panel:target,
-  .participate-panels:not(:has(:target)) #voluntariado {
+  .participate-panels:not(:has(:target)) #boletin {
     display: block;
   }
 
