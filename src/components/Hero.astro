@@ -14,7 +14,12 @@ const { title, imageLabel, cta } = Astro.props;
       <h1>{title}</h1>
       {cta && <p class="hero-cta"><a class="btn" href={cta.href}>{cta.label}</a></p>}
     </div>
-    <div class="hero-image" role="img" aria-label={imageLabel}></div>
+    <div class="hero-image">
+      <div class="hero-photo">
+        <img src="/img/hero1.png" alt={imageLabel} width="900" height="812" />
+        <p class="hero-caption">Ada Colau,<br />candidata del<br />Frente Amplio</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -30,7 +35,7 @@ const { title, imageLabel, cta } = Astro.props;
 
   .hero-wrap {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1.5fr;
     align-items: stretch;
     max-width: 1200px;
     margin: 0 auto;
@@ -60,24 +65,62 @@ const { title, imageLabel, cta } = Astro.props;
 
   .hero-text h1 {
     color: var(--color-hero-title) !important;
-    font-size: clamp(40px, 10vw, 120px);
+    font-size: clamp(60px, 10vw, 120px);
   }
 
   .hero-image {
     min-height: 420px;
-    background-image: url(/img/hero1.png) !important;
-    background-size: contain;
-    background-position: center bottom;
-    background-repeat: no-repeat;
+    container-type: size;
+    display: grid;
+    align-items: end;
+    justify-items: center;
   }
 
-  @media (max-width: 760px) {
-    .hero {
+  .hero-photo {
+    position: relative;
+    width: min(100%, calc(100cqh * 900 / 812));
+  }
+
+  .hero-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-caption {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-50%);
+    margin: 0;
+    font-family: "Marr Sans Condensed", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.1;
+    text-align: right;
+  }
+
+  @media (max-width: 385px) {
+    .hero-caption {
+      right: 0 !important;
+      text-align: center;
+      width: 100%;
+      top: unset;
+      bottom: 0;
+    }
+  }
+
+  @media (max-width: 680px) {
+    .hero-wrap {
       grid-template-columns: 1fr;
     }
 
     .hero-image {
-      min-height: 240px;
+      min-height: max(240px, calc(100vw * 812 / 900));
+    }
+
+    .hero-caption {
+      right: 10px;
     }
   }
 
