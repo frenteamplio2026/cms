@@ -246,7 +246,7 @@ const graph = {
             {copy.sources[0]}<a href={CORREOS_URL}>correos.es</a>{copy.sources[1]}<a href={OCE_URL}>{copy.oce}</a>{copy.sources[2]}
           </p>
         </div>
-        <img src="/img/logo-green.svg" alt={copy.logo} width="126" height="44" loading="lazy" decoding="async" />
+        <img src="/img/logo.svg" alt={copy.logo} width="126" height="44" loading="lazy" decoding="async" />
       </div>
     </footer>
   </div>
@@ -327,6 +327,16 @@ const graph = {
     line-height: 1.1;
   }
 
+  .postal-step-head *::selection {
+    background: var(--color-purple);
+  }
+  .postal-step-head *::-moz-selection {
+    background: var(--color-purple);
+  }
+  .postal-step-head *::-webkit-selection {
+    background: var(--color-purple);
+  }
+
   .postal-step-number {
     font-size: 56px;
     line-height: 1;
@@ -379,9 +389,7 @@ const graph = {
   }
 
   .postal-closing {
-    padding: 32px 0;
-    background: var(--color-red);
-    color: var(--color-text);
+    padding: 32px 0 0;
   }
 
   .postal-closing-inner {
