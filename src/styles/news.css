@@ -180,10 +180,6 @@
   color: var(--color-news-meta);
 }
 
-
-
-
-
 .news-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
@@ -235,7 +231,9 @@
 /* Sección de noticias de la Home */
 
 .news-home h2 {
-  margin: 0 0 32px;
+  margin: 0 0 0.6em;
+  text-align: center;
+  font-size: clamp(40px, 7vw, 88px);
 }
 
 .news-home-more {
