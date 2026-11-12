@@ -11,6 +11,7 @@ const { lang } = Astro.props;
 const copy = {
   es: {
     title: 'Quiénes somos',
+    brand: 'Frente Amplio',
     heading: 'Una fuerza extraordinaria',
     description: 'Somos la mejor representación de la diversidad, la pluralidad y la fuerza de la mayoría de este país.',
     paragraphs: [
@@ -20,6 +21,7 @@ const copy = {
   },
   ca: {
     title: 'Qui som',
+    brand: 'Front Ampli',
     heading: 'Una força extraordinària',
     description: 'Som la millor representació de la diversitat, la pluralitat i la força de la majoria d’aquest país.',
     paragraphs: [
@@ -29,6 +31,7 @@ const copy = {
   },
   gl: {
     title: 'Quen somos',
+    brand: 'Fronte Ampla',
     heading: 'Unha forza extraordinaria',
     description: 'Somos a mellor representación da diversidade, da pluralidade e da forza da maioría deste país.',
     paragraphs: [
@@ -38,6 +41,7 @@ const copy = {
   },
   eu: {
     title: 'Nor gara',
+    brand: 'Fronte Zabala',
     heading: 'Aparteko indarra',
     description: 'Herrialde honetako gehiengoaren aniztasunaren, pluraltasunaren eta indarraren ordezkaritzarik onena gara.',
     paragraphs: [
@@ -61,7 +65,7 @@ const graph = {
   <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
   <header class="about-hero">
     <div class="about-hero-content">
-      <h3>FRENTE AMPLIO</h3>
+      <h3>{copy.brand.toUpperCase()}</h3>
       <h1>{copy.heading}</h1>
       <p>{copy.description}</p>
     </div>
