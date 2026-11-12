@@ -10,10 +10,11 @@ if (!source) {
 }
 const output = new URL('../src/data/candidaturas.json', import.meta.url);
 
-// Las 52 circunscripciones con su comunidad. Las que no están en el documento salen vacías.
+// Circunscripciones con su comunidad. Las que no están en el documento salen vacías.
+// Sin Teruel, Ceuta ni Melilla: el Frente Amplio no se presenta allí.
 const REGIONS = {
   andalucia: ['Almería', 'Cádiz', 'Córdoba', 'Granada', 'Huelva', 'Jaén', 'Málaga', 'Sevilla'],
-  aragon: ['Huesca', 'Teruel', 'Zaragoza'],
+  aragon: ['Huesca', 'Zaragoza'],
   asturias: ['Asturias'],
   baleares: ['Illes Balears'],
   canarias: ['Las Palmas', 'Santa Cruz de Tenerife'],
@@ -21,12 +22,10 @@ const REGIONS = {
   'castilla-la-mancha': ['Albacete', 'Ciudad Real', 'Cuenca', 'Guadalajara', 'Toledo'],
   'castilla-y-leon': ['Ávila', 'Burgos', 'León', 'Palencia', 'Salamanca', 'Segovia', 'Soria', 'Valladolid', 'Zamora'],
   cataluna: ['Barcelona', 'Girona', 'Lleida', 'Tarragona'],
-  ceuta: ['Ceuta'],
   'comunitat-valenciana': ['Alicante', 'Castellón', 'Valencia'],
   extremadura: ['Badajoz', 'Cáceres'],
   galicia: ['A Coruña', 'Lugo', 'Ourense', 'Pontevedra'],
   madrid: ['Madrid'],
-  melilla: ['Melilla'],
   murcia: ['Murcia'],
   navarra: ['Navarra'],
   'pais-vasco': ['Álava', 'Bizkaia', 'Gipuzkoa'],
