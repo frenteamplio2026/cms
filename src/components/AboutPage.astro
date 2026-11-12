@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import ProvinceCandidatures from './ProvinceCandidatures.astro';
 import { HOME_NAME, LANGS, aboutPath, homePath, type Lang } from '../lib/i18n';
 import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
 
@@ -75,6 +76,7 @@ const graph = {
       {copy.paragraphs.map((paragraph: string) => <p>{paragraph}</p>)}
     </div>
   </section>
+  <ProvinceCandidatures lang={lang} />
 </Base>
 
 <style>

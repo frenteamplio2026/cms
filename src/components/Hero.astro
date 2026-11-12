@@ -102,16 +102,6 @@ const { title, imageLabel, caption, cta } = Astro.props;
     text-align: right;
   }
 
-  @media (max-width: 385px) {
-    .hero-caption {
-      right: 0 !important;
-      text-align: center;
-      width: 100%;
-      top: unset;
-      bottom: 0;
-    }
-  }
-
   @media (max-width: 680px) {
     .hero-wrap {
       grid-template-columns: 1fr;
@@ -121,8 +111,12 @@ const { title, imageLabel, caption, cta } = Astro.props;
       min-height: max(240px, calc(100vw * 812 / 900));
     }
 
+    /* En móvil la foto ocupa todo el ancho: el pie sube a la esquina de arriba, junto al pelo, para no tapar la camiseta. */
     .hero-caption {
-      right: 10px;
+      top: 6%;
+      right: 16px;
+      transform: none;
+      font-size: clamp(16px, 4.6vw, 24px);
     }
   }
 
