@@ -414,16 +414,6 @@
     "senate": []
   },
   {
-    "slug": "teruel",
-    "province": "Teruel",
-    "region": "aragon",
-    "name": "",
-    "acronym": "",
-    "congress": [],
-    "substitutes": [],
-    "senate": []
-  },
-  {
     "slug": "zaragoza",
     "province": "Zaragoza",
     "region": "aragon",
@@ -1375,16 +1365,6 @@
     "senate": []
   },
   {
-    "slug": "ceuta",
-    "province": "Ceuta",
-    "region": "ceuta",
-    "name": "",
-    "acronym": "",
-    "congress": [],
-    "substitutes": [],
-    "senate": []
-  },
-  {
     "slug": "alicante",
     "province": "Alicante",
     "region": "comunitat-valenciana",
@@ -1826,16 +1806,6 @@
         "name": "María Cristina Escribano Morales"
       }
     ],
-    "senate": []
-  },
-  {
-    "slug": "melilla",
-    "province": "Melilla",
-    "region": "melilla",
-    "name": "",
-    "acronym": "",
-    "congress": [],
-    "substitutes": [],
     "senate": []
   },
   {

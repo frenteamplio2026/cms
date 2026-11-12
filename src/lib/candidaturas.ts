@@ -38,12 +38,10 @@ const REGIONS: Record<string, Record<Lang, string>> = {
   'castilla-la-mancha': { es: 'En Castilla-La Mancha', ca: 'A Castella-la Manxa', gl: 'En Castela-A Mancha', eu: 'Gaztela-Mantxan' },
   'castilla-y-leon': { es: 'En Castilla y León', ca: 'A Castella i Lleó', gl: 'En Castela e León', eu: 'Gaztela eta Leonen' },
   cataluna: { es: 'En Cataluña', ca: 'A Catalunya', gl: 'En Cataluña', eu: 'Katalunian' },
-  ceuta: { es: 'En Ceuta', ca: 'A Ceuta', gl: 'En Ceuta', eu: 'Ceutan' },
   'comunitat-valenciana': { es: 'En la Comunitat Valenciana', ca: 'Al País Valencià', gl: 'Na Comunidade Valenciana', eu: 'Valentziako Erkidegoan' },
   extremadura: { es: 'En Extremadura', ca: 'A Extremadura', gl: 'En Estremadura', eu: 'Extremaduran' },
   galicia: { es: 'En Galicia', ca: 'A Galícia', gl: 'En Galicia', eu: 'Galizian' },
   madrid: { es: 'En Madrid', ca: 'A Madrid', gl: 'En Madrid', eu: 'Madrilen' },
-  melilla: { es: 'En Melilla', ca: 'A Melilla', gl: 'En Melilla', eu: 'Melillan' },
   murcia: { es: 'En Murcia', ca: 'A Múrcia', gl: 'En Murcia', eu: 'Murtzian' },
   navarra: { es: 'En Navarra', ca: 'A Navarra', gl: 'En Navarra', eu: 'Nafarroan' },
   'pais-vasco': { es: 'En Euskadi', ca: 'Al País Basc', gl: 'En Euskadi', eu: 'Euskadin' },
@@ -99,10 +97,12 @@ export const TEXT = {
 
 const PROVINCES = data as Province[];
 
-/** Comunidades en orden, cada una con sus provincias por orden alfabético. */
+/** Comunidades en orden, cada una con sus provincias por orden alfabético. Las que no tienen provincias no salen. */
 export const regions = (lang: Lang) =>
-  Object.entries(REGIONS).map(([key, label]) => ({
-    key,
-    label: label[lang],
-    provinces: PROVINCES.filter((p) => p.region === key).sort((a, b) => a.province.localeCompare(b.province, 'es')),
-  }));
+  Object.entries(REGIONS)
+    .map(([key, label]) => ({
+      key,
+      label: label[lang],
+      provinces: PROVINCES.filter((p) => p.region === key).sort((a, b) => a.province.localeCompare(b.province, 'es')),
+    }))
+    .filter((r) => r.provinces.length > 0);
