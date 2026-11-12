@@ -2,11 +2,13 @@
 interface Props {
   title: string;
   imageLabel: string;
+  /** Pie de la foto, una línea por elemento. */
+  caption: string[];
   /** Botón opcional bajo el titular. */
   cta?: { label: string; href: string };
 }
 
-const { title, imageLabel, cta } = Astro.props;
+const { title, imageLabel, caption, cta } = Astro.props;
 ---
 <section class="hero">
   <div class="hero-wrap">
@@ -17,7 +19,7 @@ const { title, imageLabel, cta } = Astro.props;
     <div class="hero-image">
       <div class="hero-photo">
         <img src="/img/hero1.png" alt={imageLabel} width="900" height="812" />
-        <p class="hero-caption">Ada Colau,<br />candidata del<br />Frente Amplio</p>
+        <p class="hero-caption">{caption.map((line, index) => <>{index > 0 && <br />}{line}</>)}</p>
       </div>
     </div>
   </div>

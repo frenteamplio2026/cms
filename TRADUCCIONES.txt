@@ -43,9 +43,9 @@ gl: Participa na campaña
 eu: Parte hartu kanpainan
 
 es: Ada Colau, candidata del Frente Amplio
-ca: Ada Colau, candidata del Frente Amplio
-gl: Ada Colau, candidata del Frente Amplio
-eu: Ada Colau, candidata del Frente Amplio
+ca: Ada Colau, candidata del Front Ampli
+gl: Ada Colau, candidata da Fronte Ampla
+eu: Ada Colau, Fronte Zabalaren hautagaia
 
 PORTADA - BANNER
 
@@ -64,7 +64,7 @@ ca: Guanyar per viure.
 gl: Gañar para vivir.
 eu: Irabazi bizitzeko.
 
-es: Quienes forman parte del Frente Amplio
+es: Quiénes forman parte del Frente Amplio
 ca: Qui forma part del Front Ampli
 gl: Quen forma parte da Fronte Ampla
 eu: Fronte Zabala osatzen dutenak
