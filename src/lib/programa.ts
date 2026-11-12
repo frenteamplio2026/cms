@@ -252,7 +252,7 @@ export function latestOf(medidas: Medida[]): Date | undefined {
 
 /** Descripción para buscadores y redes: el resumen, recortado a 160 caracteres. */
 export function descriptionOf(m: Medida): string {
-  const text = m.summary.replace(/\s+/g, ' ').trim();
+  const text = (m.data.description || m.summary).replace(/\s+/g, ' ').trim();
   if (text.length <= 160) return text;
   return text.slice(0, 159).replace(/\s+\S*$/, '') + '…';
 }
@@ -293,6 +293,24 @@ export function faqAnchors(items: { question: string }[]): string[] {
 /** Respuesta de una pregunta en párrafos: se separan con una línea en blanco. */
 export const paragraphsOf = (text: string) =>
   text.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
+
+const LINK = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+
+/** Trozos de un párrafo de respuesta: texto suelto y enlaces escritos como [texto](https://…). */
+export function linkParts(text: string): { text: string; href?: string }[] {
+  const parts: { text: string; href?: string }[] = [];
+  let last = 0;
+  for (const m of text.matchAll(LINK)) {
+    if (m.index > last) parts.push({ text: text.slice(last, m.index) });
+    parts.push({ text: m[1], href: m[2] });
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) parts.push({ text: text.slice(last) });
+  return parts;
+}
+
+/** El mismo texto sin la sintaxis de los enlaces, para el JSON-LD. */
+export const withoutLinks = (text: string) => text.replace(LINK, '$1');
 
 /* ---------- Listados ---------- */
 

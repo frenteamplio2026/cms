@@ -98,6 +98,7 @@ collections:
       - { name: created_by, widget: hidden, required: false, i18n: duplicate }
       - { name: updated_by, widget: hidden, required: false, i18n: duplicate }
       - { name: summary, label: Resumen, widget: text, hint: 'Una o dos frases sobre de qué va la medida. Sale en la tarjeta, bajo el título y al compartir en redes.', i18n: true }
+      - { name: description, label: Descripción para buscadores, widget: text, required: false, hint: 'Opcional. Hasta 160 caracteres. Sale en Google y al compartir en redes en lugar del resumen.', i18n: true }
       - name: category
         label: Categoría
         i18n: duplicate
