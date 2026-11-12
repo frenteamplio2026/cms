@@ -17,10 +17,10 @@ const languages = [
   { lang: 'eu', label: 'EUS', title: 'Euskara', home: '/eu/', thanks: '/eu/gracias/' },
 ];
 const details = {
-  es: { home: '/', alt: 'Logo del Frente Amplio', donate: 'Hacer una donación', menu: 'Menú', language: 'Idioma', navigation: 'Navegación principal', pages: ['Quiénes somos', 'Programa', 'Participa', 'Noticias'] },
-  ca: { home: '/cat/', alt: 'Logotip del Front Ampli', donate: 'Fes una donació', menu: 'Menú', language: 'Idioma', navigation: 'Navegació principal', pages: ['Qui som', 'Programa', 'Participa', 'Notícies'] },
-  gl: { home: '/gal/', alt: 'Logotipo da Fronte Ampla', donate: 'Fai unha doazón', menu: 'Menú', language: 'Idioma', navigation: 'Navegación principal', pages: ['Quen somos', 'Programa', 'Participa', 'Noticias'] },
-  eu: { home: '/eu/', alt: 'Fronte Zabalaaren logotipoa', donate: 'Egin dohaintza bat', menu: 'Menua', language: 'Hizkuntza', navigation: 'Nabigazio nagusia', pages: ['Nor gara', 'Programa', 'Parte hartu', 'Albisteak'] },
+  es: { home: '/', alt: 'Logo del Frente Amplio', donate: 'Hacer una donación', donateShort: 'Donar', menu: 'Menú', language: 'Idioma', navigation: 'Navegación principal', pages: ['Quiénes somos', 'Programa', 'Participa', 'Noticias'] },
+  ca: { home: '/cat/', alt: 'Logotip del Front Ampli', donate: 'Fes una donació', donateShort: 'Dona', menu: 'Menú', language: 'Idioma', navigation: 'Navegació principal', pages: ['Qui som', 'Programa', 'Participa', 'Notícies'] },
+  gl: { home: '/gal/', alt: 'Logotipo da Fronte Ampla', donate: 'Fai unha doazón', donateShort: 'Doar', menu: 'Menú', language: 'Idioma', navigation: 'Navegación principal', pages: ['Quen somos', 'Programa', 'Participa', 'Noticias'] },
+  eu: { home: '/eu/', alt: 'Fronte Zabalaaren logotipoa', donate: 'Egin dohaintza bat', donateShort: 'Dohaintza', menu: 'Menua', language: 'Hizkuntza', navigation: 'Nabigazio nagusia', pages: ['Nor gara', 'Programa', 'Parte hartu', 'Albisteak'] },
 }[lang];
 const programPath = { es: '/programa/', ca: '/cat/programa/', gl: '/gal/programa/', eu: '/eu/programa/' }[lang];
 const pages = [aboutPath(lang), programPath, participatePath(lang), '/noticias/'];
@@ -36,7 +36,7 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
     {pages.map((href, index) => <a class="link" href={href}>{details.pages[index]}</a>)}
   </nav>
   <div class="header-actions">
-    <a class="btn" href={DONATE_URL}>{details.donate}</a>
+    <a class="btn" href={DONATE_URL}><span class="donate-long">{details.donate}</span><span class="donate-short">{details.donateShort}</span></a>
     <details class="header-language">
       <summary aria-label={`${details.language}: ${currentLanguage.title}`}>{currentLanguage.label}<span class="chevron" aria-hidden="true"></span></summary>
       <nav class="language-options" aria-label={details.language}>
@@ -45,12 +45,11 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
     </details>
   </div>
   <details class="header-mobile">
-    <summary aria-label={details.menu}><span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span></summary>
+    <summary aria-label={details.menu}><span class="menu-icon" aria-hidden="true"><span></span><span></span></span></summary>
     <div class="mobile-panel">
       <nav class="mobile-nav" aria-label={details.navigation}>
         {pages.map((href, index) => <a href={href}>{details.pages[index]}</a>)}
       </nav>
-      <a class="btn mobile-donate" href={DONATE_URL}>{details.donate}</a>
       <nav class="mobile-languages" aria-label={details.language}>
         <span class="mobile-language-label">{details.language}</span>
         <div>{languages.map((language) => <a href={languageHref(language)} lang={language.lang} hreflang={language.lang} data-lang={language.lang} title={language.title} aria-current={lang === language.lang ? 'true' : undefined}>{language.label}</a>)}</div>
@@ -132,7 +131,7 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
   }
   .menu-icon {
     display: grid;
-    gap: 5px;
+    gap: 8px;
     width: 24px;
   }
   .menu-icon span {
@@ -141,13 +140,13 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
     background: currentColor;
   }
   .header-mobile[open] .menu-icon span:first-child {
-    transform: translateY(7px) rotate(45deg);
-  }
-  .header-mobile[open] .menu-icon span:nth-child(2) {
-    visibility: hidden;
+    transform: translateY(5px) rotate(45deg);
   }
   .header-mobile[open] .menu-icon span:last-child {
-    transform: translateY(-7px) rotate(-45deg);
+    transform: translateY(-5px) rotate(-45deg);
+  }
+  .donate-short {
+    display: none;
   }
   .mobile-panel {
     position: absolute;
@@ -159,9 +158,6 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
     padding: 8px clamp(16px, 4vw, 48px) 24px;
     background: var(--color-red);
     box-shadow: 0 8px 12px rgb(0 0 0 / 0.15);
-  }
-  .mobile-donate {
-    display: none;
   }
   .mobile-nav { display: grid; }
   .mobile-nav a {
@@ -194,19 +190,11 @@ const currentLanguage = languages.find((language) => language.lang === lang)!;
   }
 
   @media (max-width: 767px) {
-    .site-header {
-      grid-template-columns: minmax(0, 1fr) auto;
-      grid-template-areas: 'logo menu';
-    }
-    .logo {
-      justify-self: start;
-    }
-    .header-actions {
+    .donate-long {
       display: none;
     }
-    .mobile-donate {
-      display: inline-block;
-      margin-top: 20px;
+    .donate-short {
+      display: inline;
     }
   }
 
