@@ -7,7 +7,7 @@ import ShareButtons from './ShareButtons.astro';
 import { withBase } from '../lib/url';
 import { HOME_NAME, LANGS, homePath } from '../lib/i18n';
 import {
-  TEXT, categoryName, categoryUrl, descriptionOf, imagesOf, modifiedOf, paragraphsOf, programUrl,
+  TEXT, categoryName, categoryUrl, descriptionOf, imagesOf, modifiedOf, paragraphsOf, programUrl, withoutLinks,
   translationsOf, urlOf, faqAnchors, type Medida,
 } from '../lib/programa';
 import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
@@ -47,7 +47,7 @@ const graph = {
             '@type': 'Question',
             name: question,
             url: `${url}#${anchors[i]}`,
-            acceptedAnswer: { '@type': 'Answer', text: paragraphsOf(answer).join('\n\n') },
+            acceptedAnswer: { '@type': 'Answer', text: paragraphsOf(withoutLinks(answer)).join('\n\n') },
           })),
         }]
       : []),

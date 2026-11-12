@@ -33,6 +33,7 @@ const medidas = defineCollection({
     url: z.string().nullish(),
     title: z.string().max(160).nullish(),
     summary: z.string().nullish(),
+    description: z.string().nullish(), // para buscadores y redes; si falta, se usa el resumen
     category: z.enum(['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior']),
     principal: z.boolean().nullish().transform((v) => v ?? false),
     portada: z.boolean().nullish().transform((v) => v ?? false),
