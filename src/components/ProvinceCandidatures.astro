@@ -1,0 +1,385 @@
+---
+import { TEXT, regions } from '../lib/candidaturas';
+import ProvincePerson from './ProvincePerson.astro';
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = TEXT[lang];
+const list = regions(lang);
+---
+{/* Sin JavaScript se ven todas las provincias seguidas; el script deja solo la elegida y muestra los selectores. */}
+<section class="pc" id="en-tu-provincia" aria-labelledby="pc-title" data-pc>
+  <h2 id="pc-title" class="pc-title">{t.heading}</h2>
+
+  <div class="pc-bars">
+    <nav class="pc-regions pc-scroller" aria-label={t.regions}>
+      <button type="button" class="pc-arrow pc-arrow-prev" aria-label={t.previous} hidden>‹</button>
+      <ul>
+        {list.map((r) => (
+          <li><a href={`#${r.provinces[0].slug}`} data-region={r.key}>{r.label}</a></li>
+        ))}
+      </ul>
+      <button type="button" class="pc-arrow pc-arrow-next" aria-label={t.next} hidden>›</button>
+    </nav>
+    {list.map((r) => (
+      <nav class="pc-provinces pc-scroller" aria-label={`${t.provinces}: ${r.label}`} data-region={r.key} hidden={r.provinces.length === 1}>
+        <button type="button" class="pc-arrow pc-arrow-prev" aria-label={t.previous} hidden>‹</button>
+        <ul>
+          {r.provinces.map((p) => <li><a href={`#${p.slug}`} data-province={p.slug}>{p.province}</a></li>)}
+        </ul>
+        <button type="button" class="pc-arrow pc-arrow-next" aria-label={t.next} hidden>›</button>
+      </nav>
+    ))}
+  </div>
+
+  <div class="pc-panels">
+    {list.flatMap((r) => r.provinces.map((p) => (
+      <article class="pc-panel" id={p.slug} data-region={r.key} aria-labelledby={`${p.slug}-title`}>
+        <h3 id={`${p.slug}-title`} class="pc-province">{p.province}</h3>
+        {p.name ? (
+          <>
+            <p class="pc-candidacy">{p.name}</p>
+            <h4>{t.congress}</h4>
+            <ol class="pc-list">
+              {p.congress.map((person, index) => <ProvincePerson person={person} position={index + 1} substitutesLabel={t.substitutes} />)}
+            </ol>
+            {p.substitutes.length > 0 && (
+              <details class="pc-substitutes">
+                <summary>{t.substitutes} ({p.substitutes.length})</summary>
+                <ol class="pc-list">
+                  {p.substitutes.map((person, index) => <ProvincePerson person={person} position={index + 1} substitutesLabel={t.substitutes} />)}
+                </ol>
+              </details>
+            )}
+            {p.senate.length > 0 && (
+              <>
+                <h4>{t.senate}</h4>
+                {p.senateName && p.senateName !== p.name && <p class="pc-senate-candidacy">{p.senateName}</p>}
+                <ol class="pc-list">
+                  {p.senate.map((person, index) => <ProvincePerson person={person} position={index + 1} substitutesLabel={t.substitutes} />)}
+                </ol>
+              </>
+            )}
+          </>
+        ) : (
+          <p class="pc-empty">{t.empty}</p>
+        )}
+      </article>
+    )))}
+  </div>
+</section>
+
+<style>
+  .pc {
+    scroll-margin-top: 64px;
+  }
+
+  .pc-title {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px 24px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: clamp(36px, 6vw, 56px);
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .pc-scroller {
+    position: relative;
+  }
+
+  .pc ul {
+    display: flex;
+    gap: clamp(16px, 3vw, 32px);
+    margin: 0;
+    padding: 0 max(24px, calc(50% - 476px));
+    list-style: none;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .pc ul::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Degradado en el lado por el que la franja sigue (clases que pone el script). */
+  .pc-scroller.can-prev ul {
+    mask-image: linear-gradient(to right, transparent, #000 72px);
+  }
+
+  .pc-scroller.can-next ul {
+    mask-image: linear-gradient(to left, transparent, #000 72px);
+  }
+
+  .pc-scroller.can-prev.can-next ul {
+    mask-image: linear-gradient(to right, transparent, #000 72px, #000 calc(100% - 72px), transparent);
+  }
+
+  .pc-arrow {
+    display: none;
+    position: absolute;
+    top: 50%;
+    z-index: 1;
+    width: 40px;
+    height: 40px;
+    padding: 0 0 4px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--color-text);
+    color: var(--color-bg);
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    transform: translateY(-50%);
+  }
+
+  .pc-arrow-prev {
+    left: 12px;
+  }
+
+  .pc-arrow-next {
+    right: 12px;
+  }
+
+  .pc-provinces .pc-arrow {
+    width: 32px;
+    height: 32px;
+    font-size: 22px;
+  }
+
+  /* Flechas solo con ratón; en pantallas táctiles se desplaza con el dedo. */
+  @media (hover: hover) and (pointer: fine) {
+    .pc-arrow:not([hidden]) {
+      display: block;
+    }
+  }
+
+  .pc li {
+    font-size: inherit;
+  }
+
+  .pc-bars {
+    display: none;
+  }
+
+  .pc-bars a {
+    display: block;
+    white-space: nowrap;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-weight: 700;
+    color: var(--color-muted);
+    text-decoration: none;
+  }
+
+  .pc-bars a:hover,
+  .pc-bars a[aria-current] {
+    color: var(--color-text);
+  }
+
+  .pc-regions {
+    background: var(--color-brown);
+  }
+
+  .pc-regions a {
+    padding: 16px 0;
+    font-size: clamp(28px, 4vw, 44px);
+    line-height: 1;
+  }
+
+  .pc-provinces {
+    background: var(--color-green);
+  }
+
+  .pc-provinces a {
+    padding: 12px 0;
+    font-size: clamp(20px, 2.4vw, 28px);
+    line-height: 1;
+  }
+
+  .pc-panels {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px 72px;
+  }
+
+  .pc-panel {
+    padding-top: 40px;
+    scroll-margin-top: 64px;
+  }
+
+  .pc-province {
+    margin: 0 0 12px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+  }
+
+  .pc-candidacy {
+    display: inline-block;
+    margin: 0 0 32px;
+    padding: 16px 20px;
+    background: var(--color-brown);
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  .pc h4 {
+    margin: 32px 0 12px;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .pc-candidacy + h4 {
+    margin-top: 0;
+  }
+
+  .pc-senate-candidacy {
+    margin: 0 0 12px;
+    color: var(--color-muted);
+  }
+
+  .pc .pc-list {
+    margin: 0;
+    padding-left: 2.2em;
+    list-style: decimal;
+    column-gap: calc(32px + 2.2em);
+  }
+
+  .pc-substitutes {
+    margin-top: 24px;
+  }
+
+  .pc-substitutes summary {
+    cursor: pointer;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .pc-substitutes .pc-list {
+    margin-top: 12px;
+  }
+
+  .pc-empty {
+    color: var(--color-muted);
+  }
+
+  @media (min-width: 768px) {
+    .pc-list {
+      columns: 2;
+    }
+  }
+
+  /* Con JavaScript: selectores visibles, una sola provincia y el título de cada una oculto (lo dice la pestaña). */
+  .pc.is-ready .pc-bars {
+    display: block;
+  }
+
+  .pc.is-ready .pc-title,
+  .pc.is-ready .pc-province {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .pc.is-ready .pc-panel:not(.is-active) {
+    display: none;
+  }
+
+  .pc.is-ready .pc-provinces:not(.is-active) {
+    display: none;
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-pc]').forEach((section) => {
+    const panels = [...section.querySelectorAll<HTMLElement>('.pc-panel')];
+    const regionLinks = [...section.querySelectorAll<HTMLAnchorElement>('.pc-regions a')];
+    const provinceNavs = [...section.querySelectorAll<HTMLElement>('.pc-provinces')];
+    const provinceLinks = [...section.querySelectorAll<HTMLAnchorElement>('.pc-provinces a')];
+
+    const keepVisible = (link: HTMLElement, behavior: ScrollBehavior) => {
+      const list = link.closest('ul');
+      if (!list) return;
+      list.scrollTo({ left: link.parentElement!.offsetLeft - list.clientWidth / 2 + link.offsetWidth / 2, behavior });
+    };
+
+    const select = (slug: string, behavior: ScrollBehavior = 'smooth') => {
+      const panel = panels.find((p) => p.id === slug) ?? panels[0];
+      const region = panel.dataset.region;
+      panels.forEach((p) => p.classList.toggle('is-active', p === panel));
+      provinceNavs.forEach((nav) => nav.classList.toggle('is-active', nav.dataset.region === region));
+      regionLinks.forEach((a) => {
+        const active = a.dataset.region === region;
+        a.toggleAttribute('aria-current', active);
+        if (active) keepVisible(a, behavior);
+      });
+      provinceLinks.forEach((a) => {
+        const active = a.dataset.province === panel.id;
+        a.toggleAttribute('aria-current', active);
+        if (active) keepVisible(a, behavior);
+      });
+      return panel;
+    };
+
+    const scrollers = [...section.querySelectorAll<HTMLElement>('.pc-scroller')];
+    const updateEdges = (scroller: HTMLElement) => {
+      const list = scroller.querySelector('ul')!;
+      const canPrev = list.scrollLeft > 1;
+      const canNext = list.scrollLeft + list.clientWidth < list.scrollWidth - 1;
+      scroller.classList.toggle('can-prev', canPrev);
+      scroller.classList.toggle('can-next', canNext);
+      scroller.querySelector<HTMLButtonElement>('.pc-arrow-prev')!.hidden = !canPrev;
+      scroller.querySelector<HTMLButtonElement>('.pc-arrow-next')!.hidden = !canNext;
+    };
+    scrollers.forEach((scroller) => {
+      const list = scroller.querySelector('ul')!;
+      list.addEventListener('scroll', () => updateEdges(scroller), { passive: true });
+      scroller.querySelectorAll<HTMLButtonElement>('.pc-arrow').forEach((button) => {
+        const direction = button.classList.contains('pc-arrow-next') ? 1 : -1;
+        button.addEventListener('click', () => list.scrollBy({ left: direction * list.clientWidth * 0.7, behavior: 'smooth' }));
+      });
+    });
+    const updateAllEdges = () => scrollers.forEach(updateEdges);
+    window.addEventListener('resize', updateAllEdges);
+
+    const fromHash = () => panels.find((p) => `#${p.id}` === decodeURIComponent(location.hash));
+
+    section.classList.add('is-ready');
+    const initial = fromHash();
+    select(initial?.id ?? panels[0].id, 'instant');
+    updateAllEdges();
+    if (initial) section.scrollIntoView();
+
+    section.querySelectorAll<HTMLAnchorElement>('.pc-bars a').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        event.preventDefault();
+        const panel = select(link.hash.slice(1));
+        history.replaceState(null, '', `#${panel.id}`);
+        updateAllEdges();
+      });
+    });
+
+    window.addEventListener('hashchange', () => {
+      const panel = fromHash();
+      if (!panel) return;
+      select(panel.id);
+      updateAllEdges();
+      section.scrollIntoView();
+    });
+  });
+</script>

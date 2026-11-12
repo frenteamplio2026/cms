@@ -1,0 +1,2096 @@
+[
+  {
+    "slug": "almeria",
+    "province": "Almería",
+    "region": "andalucia",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Zacarías Lucas Lekal Villegas"
+      },
+      {
+        "name": "Paula Riado Expósito"
+      },
+      {
+        "name": "Ramón Joaquín Arnalte Fuertes"
+      },
+      {
+        "name": "Lola María Ibáñez González"
+      },
+      {
+        "name": "José Miguel Ramos Garrido"
+      },
+      {
+        "name": "María Dolores Boje Priego"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "José César Segura"
+      },
+      {
+        "name": "Violeta Tercedor López"
+      },
+      {
+        "name": "José Francisco Gallardo García"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "cadiz",
+    "province": "Cádiz",
+    "region": "andalucia",
+    "name": "Frente Amplio Andaluz",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Esther Francisca Gil de Reboleño Lastortres"
+      },
+      {
+        "name": "Pedro Pablo Santamaría Curtido"
+      },
+      {
+        "name": "Johanna Carla González Aragón"
+      },
+      {
+        "name": "José Alfaro Berenguer"
+      },
+      {
+        "name": "Ana Isabel Medina Curquejo"
+      },
+      {
+        "name": "Alfredo José Charques Calderón"
+      },
+      {
+        "name": "Ana María Muñoz Colera"
+      },
+      {
+        "name": "Raúl Berlanga Valenzuela"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Rocío González Rodríguez"
+      },
+      {
+        "name": "Ramón Vela Fernández"
+      },
+      {
+        "name": "Alba Zambrano Cabrera"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "cordoba",
+    "province": "Córdoba",
+    "region": "andalucia",
+    "name": "Frente Amplio Andaluz",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Sebastián Pérez Gallardo"
+      },
+      {
+        "name": "Lola Martínez Alcaide"
+      },
+      {
+        "name": "Rubén Bello Luque"
+      },
+      {
+        "name": "Ana María Carnero Luna"
+      },
+      {
+        "name": "Antonio Jesús Morel Alcudia"
+      },
+      {
+        "name": "Ana Isabel Ramos Rodríguez"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Salustiano Luque Lozano"
+      },
+      {
+        "name": "Carmen María Ruiz Sierra"
+      },
+      {
+        "name": "Juan Miguel Sánchez Cabezuelo"
+      },
+      {
+        "name": "María de los Ángeles Merina Casado"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "granada",
+    "province": "Granada",
+    "region": "andalucia",
+    "name": "Frente Amplio Andaluz",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Jesús Fernández Martín"
+      },
+      {
+        "name": "María De La Paz Ortega Quiles"
+      },
+      {
+        "name": "Nabil Finsi Vílchez"
+      },
+      {
+        "name": "María Jennifer García Moreno"
+      },
+      {
+        "name": "Juan Manuel Sánchez García"
+      },
+      {
+        "name": "Clara Morales Peláez"
+      },
+      {
+        "name": "Pablo Manuel Melgarejo Cordón"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Gemma María González García"
+      },
+      {
+        "name": "Francisco Eduardo Álvarez Navas-Parejo"
+      },
+      {
+        "name": "Celia Villena De Francisco"
+      },
+      {
+        "name": "Armando Moya Castilla"
+      },
+      {
+        "name": "Patricia Lara Fernández"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "huelva",
+    "province": "Huelva",
+    "region": "andalucia",
+    "name": "Frente Amplio Andaluz",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Rebeca Martín Sánchez"
+      },
+      {
+        "name": "Ismael Romero Márquez"
+      },
+      {
+        "name": "Celia Ruiz Guerrero"
+      },
+      {
+        "name": "Carmelo Feria Fernández"
+      },
+      {
+        "name": "María Esperanza Ramos González"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Manuel Jesús González Morón"
+      },
+      {
+        "name": "Melania Gonzálvez Vallé"
+      },
+      {
+        "name": "Sebastián Rivero Rodríguez"
+      },
+      {
+        "name": "Laura Chamorro Lozano"
+      },
+      {
+        "name": "Joan Josep Llompart Pou"
+      },
+      {
+        "name": "María Ángeles Dolores Álvez Velázquez"
+      },
+      {
+        "name": "José Carlos Do Carmo Raposo"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "jaen",
+    "province": "Jaén",
+    "region": "andalucia",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Antonio Ortega Ruiz"
+      },
+      {
+        "name": "Josefa Palomares Sánchez"
+      },
+      {
+        "name": "Jesús González Barranco"
+      },
+      {
+        "name": "Sara Cera Martínez"
+      },
+      {
+        "name": "Manuel Cazalla Ortega"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Francisca Paula Calero Mena"
+      },
+      {
+        "name": "Miguel Manuel García Moreno"
+      },
+      {
+        "name": "Esperanza Rico Moral"
+      },
+      {
+        "name": "Francisco David Anguita Arance"
+      },
+      {
+        "name": "Rosa María Bárcenas Gutiérrez"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "malaga",
+    "province": "Málaga",
+    "region": "andalucia",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Rafael Borrego Peña"
+      },
+      {
+        "name": "Eva García Sempere"
+      },
+      {
+        "name": "Ángel Isidoro Rodríguez Ramírez"
+      },
+      {
+        "name": "Raquel Gemma Martínez Aguilera"
+      },
+      {
+        "name": "José Manuel Fernández Bautista"
+      },
+      {
+        "name": "Antonia Gloria Pérez Flores"
+      },
+      {
+        "name": "Juan Miguel Acejo Millán"
+      },
+      {
+        "name": "María Rosa Galindo González"
+      },
+      {
+        "name": "José Manuel Fernández Fernández"
+      },
+      {
+        "name": "Aurora María Palma Palma"
+      },
+      {
+        "name": "Aurelio Carrillo Escobar"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Sheila Jiménez Nystrom"
+      },
+      {
+        "name": "Francisco Javier Caravias Chaves"
+      },
+      {
+        "name": "Aitana Sánchez Díaz"
+      },
+      {
+        "name": "José Bernardo López de Uralde Bailón"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "sevilla",
+    "province": "Sevilla",
+    "region": "andalucia",
+    "name": "Frente Amplio Andaluz",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Enrique Fernando Santiago Romero"
+      },
+      {
+        "name": "Engracia Rivera Arias"
+      },
+      {
+        "name": "Antonio Toledo Zambrana"
+      },
+      {
+        "name": "María Isabel Galavís Jiménez"
+      },
+      {
+        "name": "Álvaro García Mancheño"
+      },
+      {
+        "name": "Esperanza González Romero"
+      },
+      {
+        "name": "Francisco Javier Martínez Galán"
+      },
+      {
+        "name": "María Esther Roca Yébenes"
+      },
+      {
+        "name": "José Antonio Pino Barrera"
+      },
+      {
+        "name": "María José Gordillo González"
+      },
+      {
+        "name": "Ismael Morgado González"
+      },
+      {
+        "name": "Ana María Aranda Humanes"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Vicente Roca Agujetas"
+      },
+      {
+        "name": "Neiva Copado Barrera"
+      },
+      {
+        "name": "Juan Antonio Garrido Ruiz"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "huesca",
+    "province": "Huesca",
+    "region": "aragon",
+    "name": "Chunta Aragonesista-Frente Amplio Aragón",
+    "acronym": "CHA-IU-MS-FRENTE AMPLIO",
+    "congress": [
+      {
+        "name": "José Luis Parra Pascau",
+        "party": "CHA"
+      },
+      {
+        "name": "Pilar Garcés Padial",
+        "party": "Izquierda Unida"
+      },
+      {
+        "name": "José Luis Ricarte Fillola",
+        "party": "Partido Verde"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Carmen Sánchez Arenaz",
+        "party": "Movimiento Sumar"
+      },
+      {
+        "name": "Francisco Javier Guiu Benito",
+        "party": "Recortes Cero"
+      },
+      {
+        "name": "Merche García Domínguez",
+        "party": "CHA"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "teruel",
+    "province": "Teruel",
+    "region": "aragon",
+    "name": "",
+    "acronym": "",
+    "congress": [],
+    "substitutes": [],
+    "senate": []
+  },
+  {
+    "slug": "zaragoza",
+    "province": "Zaragoza",
+    "region": "aragon",
+    "name": "Chunta Aragonesista-Frente Amplio Aragón",
+    "acronym": "CHA-IU-MS-FRENTE AMPLIO",
+    "congress": [
+      {
+        "name": "Marina Rodríguez Hernando",
+        "party": "CHA"
+      },
+      {
+        "name": "Jesús Francisco García Usón",
+        "party": "Izquierda Unida"
+      },
+      {
+        "name": "Rosa María Burgos Pérez",
+        "party": "Partido Verde"
+      },
+      {
+        "name": "Carlos Javier Velasco Ibáñez",
+        "party": "Movimiento Sumar"
+      },
+      {
+        "name": "Lua Buera Ayllon",
+        "party": "Recortes Cero"
+      },
+      {
+        "name": "Álvaro Sanz Remón",
+        "party": "Izquierda Unida"
+      },
+      {
+        "name": "Laura Encabo Casao",
+        "party": "CHA"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Diego Rodríguez Aragonés",
+        "party": "CHA"
+      },
+      {
+        "name": "Elena García Juango",
+        "party": "Izquierda Unida"
+      },
+      {
+        "name": "Julián Pascual Buey Suñen",
+        "party": "Movimiento Sumar"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "asturias",
+    "province": "Asturias",
+    "region": "asturias",
+    "name": "Frente Ampliu por Asturies",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Juan Antonio González Ponte"
+      },
+      {
+        "name": "Helena Díaz Cuervo"
+      },
+      {
+        "name": "Enrique López Hernández"
+      },
+      {
+        "name": "Candela Guerrero Suárez"
+      },
+      {
+        "name": "Rodrigo Díaz Calvo"
+      },
+      {
+        "name": "María del Carmen Álvarez Vázquez"
+      },
+      {
+        "name": "Alejandro Rodríguez Gayo"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "María de la Paz López Rodríguez"
+      },
+      {
+        "name": "Alejandro Moreiro Hernando"
+      },
+      {
+        "name": "Delia Campomanes Isidoro"
+      },
+      {
+        "name": "David Álvarez Álvarez"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "illes-balears",
+    "province": "Illes Balears",
+    "region": "baleares",
+    "name": "ARAMÉS-Front Ampli",
+    "acronym": "ARAMÉS-EU-MS",
+    "congress": [
+      {
+        "name": "Carme Gomila Domínguez"
+      },
+      {
+        "name": "Sergio Cerezo Gómez"
+      },
+      {
+        "name": "Lucía Muñoz Dalda",
+        "party": "Independent"
+      },
+      {
+        "name": "Mateu Berenguer Munté"
+      },
+      {
+        "name": "Vicenta Mengual Lull"
+      },
+      {
+        "name": "Òscar Evaristo Rodríguez Aller"
+      },
+      {
+        "name": "Núria Garcia Caballeria"
+      },
+      {
+        "name": "Isidor Marí Mayans"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Ana Ordóñez Franco"
+      },
+      {
+        "name": "Antoni Maria Rosselló Company"
+      },
+      {
+        "name": "Pilar Serra Rotger"
+      },
+      {
+        "name": "Manuel Carnerero Hortigosa"
+      },
+      {
+        "name": "Gemma Ferrer Carreras"
+      },
+      {
+        "name": "Guillermo Amengual Cantallops",
+        "party": "Progreso en Verde"
+      },
+      {
+        "name": "Joana Gomila Lluch"
+      },
+      {
+        "name": "Juan Carlos Domínguez Martín",
+        "party": "Recortes Cero"
+      },
+      {
+        "name": "Emma Cecilia Holm Viñao"
+      },
+      {
+        "name": "Jorge Roselló Bouso"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "las-palmas",
+    "province": "Las Palmas",
+    "region": "canarias",
+    "name": "",
+    "acronym": "",
+    "congress": [],
+    "substitutes": [],
+    "senate": []
+  },
+  {
+    "slug": "santa-cruz-de-tenerife",
+    "province": "Santa Cruz de Tenerife",
+    "region": "canarias",
+    "name": "",
+    "acronym": "",
+    "congress": [],
+    "substitutes": [],
+    "senate": []
+  },
+  {
+    "slug": "cantabria",
+    "province": "Cantabria",
+    "region": "cantabria",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "María Carmen Martín García"
+      },
+      {
+        "name": "José Luis de la Mata Mancebo"
+      },
+      {
+        "name": "Carmen Fuentes Sáinz"
+      },
+      {
+        "name": "José María Campuzano García Bárcena"
+      },
+      {
+        "name": "Verónica Canel Montero"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Santiago Pablo Terol Caballero"
+      },
+      {
+        "name": "María del Carmen Jiménez Franganillo"
+      },
+      {
+        "name": "Gonzalo Revuelta Díaz"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "albacete",
+    "province": "Albacete",
+    "region": "castilla-la-mancha",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Juan Blanco Castellanos"
+      },
+      {
+        "name": "Ester Navarro Rodenas"
+      },
+      {
+        "name": "Jose Vicente Galera García"
+      },
+      {
+        "name": "Laura Fernández Giner"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Cristian Ibañez Delegido"
+      },
+      {
+        "name": "Ana Isabel García García"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "ciudad-real",
+    "province": "Ciudad Real",
+    "region": "castilla-la-mancha",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Juana Caro Marín"
+      },
+      {
+        "name": "Óscar del Fresno Novillo"
+      },
+      {
+        "name": "María Elisa Díaz Argüelles"
+      },
+      {
+        "name": "Álex Ferrón Hernández"
+      },
+      {
+        "name": "María Marchante Armero"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Tomás Guijarro Herrera"
+      },
+      {
+        "name": "Elena Trujillo Jiménez"
+      },
+      {
+        "name": "Diego Rodríguez Cabrera"
+      },
+      {
+        "name": "Dolores Moreno Quintanilla"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "cuenca",
+    "province": "Cuenca",
+    "region": "castilla-la-mancha",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Francisco Javier Martínez Huerta"
+      },
+      {
+        "name": "Verónica Rubio Algaba"
+      },
+      {
+        "name": "David Ramírez Jiménez"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Nuria Gallego García"
+      },
+      {
+        "name": "Pedro José Ortega Navarro"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "guadalajara",
+    "province": "Guadalajara",
+    "region": "castilla-la-mancha",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Ernesto Martín Doménech"
+      },
+      {
+        "name": "Elena Loaisa Oteiza"
+      },
+      {
+        "name": "Manuel Luis Gallego Delgado"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Alicia Palacios Cabellos"
+      },
+      {
+        "name": "José Ángel Morales de la Llana"
+      },
+      {
+        "name": "María Victoria Martínez González"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "toledo",
+    "province": "Toledo",
+    "region": "castilla-la-mancha",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "José Alejandro Ávila Sánchez"
+      },
+      {
+        "name": "María Gema Martín Llop"
+      },
+      {
+        "name": "Raúl Díaz López"
+      },
+      {
+        "name": "Verónica Mora Laguna"
+      },
+      {
+        "name": "Miguel Rosa Loeches"
+      },
+      {
+        "name": "Mariam Medina Blanco"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Sergio Félix Frías Castaño"
+      },
+      {
+        "name": "Elisa Fernández Núñez"
+      },
+      {
+        "name": "Sergio Granados Tante"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "avila",
+    "province": "Ávila",
+    "region": "castilla-y-leon",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Pablo Garcinuño García"
+      },
+      {
+        "name": "Malva Sanz Recio"
+      },
+      {
+        "name": "Cristóbal Medina Montero"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Eva Elisa Fernández Costumero"
+      },
+      {
+        "name": "Saturnino Benito Carrión"
+      },
+      {
+        "name": "Micaela Calle Custodio"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "burgos",
+    "province": "Burgos",
+    "region": "castilla-y-leon",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Fernando José Saiz Martínez"
+      },
+      {
+        "name": "María Isabel Alameda Abejón"
+      },
+      {
+        "name": "Ramón José Mas Figueroa"
+      },
+      {
+        "name": "Concepción Rollizo Sanz"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "David García Arenillas"
+      },
+      {
+        "name": "María Teresa Cristóbal Sanz"
+      },
+      {
+        "name": "Pedro Ramón Vivanco Mata"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "leon",
+    "province": "León",
+    "region": "castilla-y-leon",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Rubén Estévez Miguel"
+      },
+      {
+        "name": "Marina Sastre Sánchez"
+      },
+      {
+        "name": "Hugo Merayo Santalla"
+      },
+      {
+        "name": "Belén de la Viuda Fernández"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Luis Miguel Nistal Tomé"
+      },
+      {
+        "name": "Elena Borrego Pérez"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "palencia",
+    "province": "Palencia",
+    "region": "castilla-y-leon",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Ana Belén Collantes Martín"
+      },
+      {
+        "name": "José Manuel Muñoz García"
+      },
+      {
+        "name": "María Piedad Arroyo Serna"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "David López Carazo"
+      },
+      {
+        "name": "Carolina Eugenia Gutiérrez Sánchez"
+      },
+      {
+        "name": "Eduardo Hermida Mestanza"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "salamanca",
+    "province": "Salamanca",
+    "region": "castilla-y-leon",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Miriam Ruiz Arias"
+      },
+      {
+        "name": "Andrés Valentín Vicente Barrado"
+      },
+      {
+        "name": "Sara Gutiérrez Hernández"
+      },
+      {
+        "name": "Carlos del Real Gómez"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Joaquina Hernández Martín"
+      },
+      {
+        "name": "José Antonio Juan Fernández"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "segovia",
+    "province": "Segovia",
+    "region": "castilla-y-leon",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Víctor Javier Borreguero García"
+      },
+      {
+        "name": "Estela Gilbaja Cabrero"
+      },
+      {
+        "name": "Jacobo Alfonso Peña Conversa"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Ana Peñalosa Llorente"
+      },
+      {
+        "name": "Tomás Menéndez Blas"
+      },
+      {
+        "name": "María Elena Jorge Hernández"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "soria",
+    "province": "Soria",
+    "region": "castilla-y-leon",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Ángel Alberto Flores Gaitán"
+      },
+      {
+        "name": "Lidia Molina Carazo"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "José Antonio Marín Carazo"
+      },
+      {
+        "name": "María Milagros Solano Rodrigo"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "valladolid",
+    "province": "Valladolid",
+    "region": "castilla-y-leon",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Abdul Gadiri Diallo Bah"
+      },
+      {
+        "name": "Rosana De Castro Blanco"
+      },
+      {
+        "name": "Diego Fernández Pérez"
+      },
+      {
+        "name": "Patricia Vaquero Del Campo"
+      },
+      {
+        "name": "Jorge López López"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Alba Hernandez Hierro"
+      },
+      {
+        "name": "Nunilo Gato Perez"
+      },
+      {
+        "name": "María Guia Rodriguez Martín"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "zamora",
+    "province": "Zamora",
+    "region": "castilla-y-leon",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Diego Bernardo Rosas"
+      },
+      {
+        "name": "Ana Belén González Rogado"
+      },
+      {
+        "name": "José Antonio Alonso Muriel"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Dionisia Baz Temprano"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "barcelona",
+    "province": "Barcelona",
+    "region": "cataluna",
+    "name": "Comuns-Front Ampli",
+    "acronym": "COMUNS-FRONT AMPLI",
+    "congress": [
+      {
+        "name": "Ada Colau Ballano"
+      },
+      {
+        "name": "Ernest Urtasun Domènech"
+      },
+      {
+        "name": "Júlia Miralles de Imperial Pujol"
+      },
+      {
+        "name": "Andrés García Berrio"
+      },
+      {
+        "name": "Lucía Martín González"
+      },
+      {
+        "name": "Juan Miguel Mena Arca"
+      },
+      {
+        "name": "Viviane Ogou Corbi"
+      },
+      {
+        "name": "Miquel Farrés Fernández"
+      },
+      {
+        "name": "Marina Rodríguez Parpal"
+      },
+      {
+        "name": "Ramon Gutiérrez Illana"
+      },
+      {
+        "name": "Marina Escribano Maspons"
+      },
+      {
+        "name": "Harouna Zerbo Pare"
+      },
+      {
+        "name": "Yolanda Sánchez Alcaraz"
+      },
+      {
+        "name": "Eduard Navarro García"
+      },
+      {
+        "name": "Noemí Ayguasenosa Soro"
+      },
+      {
+        "name": "Albert Guasch Luján"
+      },
+      {
+        "name": "Mercè Claramunt Bielsa"
+      },
+      {
+        "name": "José Antonio Montero Domínguez"
+      },
+      {
+        "name": "Silvia López Valentín"
+      },
+      {
+        "name": "Oriol Muñoz Gual"
+      },
+      {
+        "name": "Nuria Suárez Hernández"
+      },
+      {
+        "name": "David Espinola Puig"
+      },
+      {
+        "name": "María Rosa Perea Núñez"
+      },
+      {
+        "name": "Pol Rovira Ponce"
+      },
+      {
+        "name": "Yolanda Ojeda Losada"
+      },
+      {
+        "name": "Daniel Jiménez Hernández"
+      },
+      {
+        "name": "Laura Rafart Virgili"
+      },
+      {
+        "name": "Gerardo Pisarello Prados"
+      },
+      {
+        "name": "Antonina Rodrigo García"
+      },
+      {
+        "name": "Joan Subirats Humet"
+      },
+      {
+        "name": "Laura Campos Ferrer"
+      },
+      {
+        "name": "José Carlos Vallejo Calderón"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "María Del Carmen Gasulla Blanco"
+      },
+      {
+        "name": "Alejandro Pérez Matías"
+      },
+      {
+        "name": "Tamara Vergel Borrego"
+      },
+      {
+        "name": "Alberto Javier Fernández López"
+      },
+      {
+        "name": "Berta Martí Jiménez"
+      },
+      {
+        "name": "Antonio Perea Núñez"
+      },
+      {
+        "name": "Rosa María Santasusana Bayona"
+      },
+      {
+        "name": "Arnau Morales Soley"
+      },
+      {
+        "name": "Martha Cecilia Cedeño Pérez"
+      },
+      {
+        "name": "Víctor Prat Serra"
+      }
+    ],
+    "senate": [
+      {
+        "name": "Laura Alzamora Merino",
+        "substitutes": [
+          "Jordi Gil Dorado",
+          "Irene Aldabert Gonzalez"
+        ]
+      },
+      {
+        "name": "Miquel Àngel Essomba Gelabert",
+        "substitutes": [
+          "Margarita Gual Izquierdo",
+          "Manuel Domínguez López"
+        ]
+      },
+      {
+        "name": "Aïda Llauradó Álvarez",
+        "substitutes": [
+          "Ivan Molinos Meire",
+          "Mar López Barreiro"
+        ]
+      }
+    ],
+    "senateName": "Comuns-Front Ampli per la democràcia",
+    "senateAcronym": "C-DEM"
+  },
+  {
+    "slug": "girona",
+    "province": "Girona",
+    "region": "cataluna",
+    "name": "Comuns-Front Ampli",
+    "acronym": "COMUNS-FRONT AMPLI",
+    "congress": [
+      {
+        "name": "Júlia Boada Danés"
+      },
+      {
+        "name": "Jordi Lloveras Avelli"
+      },
+      {
+        "name": "Claudia Mallart Toupy"
+      },
+      {
+        "name": "Jordi Urgell Martínez"
+      },
+      {
+        "name": "Salma Laghzaoui Al Bachiri"
+      },
+      {
+        "name": "Guillem Nieto Padrosa"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Núria Pascal Pujadas"
+      },
+      {
+        "name": "Martí Almor Dantí"
+      },
+      {
+        "name": "Carme Bosch Amblas"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "lleida",
+    "province": "Lleida",
+    "region": "cataluna",
+    "name": "Comuns-Front Ampli",
+    "acronym": "COMUNS-FRONT AMPLI",
+    "congress": [
+      {
+        "name": "Montserrat Cortasa Gras"
+      },
+      {
+        "name": "Mario Mata Madrid"
+      },
+      {
+        "name": "Sara Vilà Galán"
+      },
+      {
+        "name": "Oriol López Sanfeliu"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Judit Felip Cornudella"
+      },
+      {
+        "name": "Josep Carles Martín Vergara"
+      },
+      {
+        "name": "Meritxell Teruel Cubí"
+      },
+      {
+        "name": "Jordi Cipriano Líndez"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "tarragona",
+    "province": "Tarragona",
+    "region": "cataluna",
+    "name": "Comuns-Front Ampli",
+    "acronym": "COMUNS-FRONT AMPLI",
+    "congress": [
+      {
+        "name": "Ester Roca Domodel"
+      },
+      {
+        "name": "Óscar Sendra Anglès"
+      },
+      {
+        "name": "Eva Amposta Serres"
+      },
+      {
+        "name": "Antonio Martínez Pascual"
+      },
+      {
+        "name": "Noélia Rodriguez Gómez"
+      },
+      {
+        "name": "Jordi Collado Álvarez"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Teresa Fortuny Solà"
+      },
+      {
+        "name": "Josep Sementé Moyà"
+      },
+      {
+        "name": "María del Mar Torné Colom"
+      },
+      {
+        "name": "Albert Ventura Agramunt"
+      },
+      {
+        "name": "Laura Alonso Da Costa"
+      },
+      {
+        "name": "Luis Miralles García"
+      },
+      {
+        "name": "Marisa Mendez-Vigo Campos"
+      },
+      {
+        "name": "Alfons Rius i Ribalta"
+      },
+      {
+        "name": "Maria Teresa Vallverdú March"
+      },
+      {
+        "name": "Jordi Barberà Argilaga"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "ceuta",
+    "province": "Ceuta",
+    "region": "ceuta",
+    "name": "",
+    "acronym": "",
+    "congress": [],
+    "substitutes": [],
+    "senate": []
+  },
+  {
+    "slug": "alicante",
+    "province": "Alicante",
+    "region": "comunitat-valenciana",
+    "name": "",
+    "acronym": "",
+    "congress": [],
+    "substitutes": [],
+    "senate": []
+  },
+  {
+    "slug": "castellon",
+    "province": "Castellón",
+    "region": "comunitat-valenciana",
+    "name": "",
+    "acronym": "",
+    "congress": [],
+    "substitutes": [],
+    "senate": []
+  },
+  {
+    "slug": "valencia",
+    "province": "Valencia",
+    "region": "comunitat-valenciana",
+    "name": "",
+    "acronym": "",
+    "congress": [],
+    "substitutes": [],
+    "senate": []
+  },
+  {
+    "slug": "badajoz",
+    "province": "Badajoz",
+    "region": "extremadura",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "María del Pilar Ramos Duro"
+      },
+      {
+        "name": "Arturo José Justicia Bermejo"
+      },
+      {
+        "name": "Mercedes Gallego Cano"
+      },
+      {
+        "name": "Adrián Rodríguez Santos"
+      },
+      {
+        "name": "María Dolores Jiménez Hernández"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Juan Eugenio Mena Cabezas"
+      },
+      {
+        "name": "Andrea Macías Moreno"
+      },
+      {
+        "name": "Jesús Merino González"
+      },
+      {
+        "name": "María Arenas Lopera"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "caceres",
+    "province": "Cáceres",
+    "region": "extremadura",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Antonio Moreno Pérez"
+      },
+      {
+        "name": "Alba Martín Navarro"
+      },
+      {
+        "name": "José Calvo Bru"
+      },
+      {
+        "name": "María Luisa Rebolledo Acedo"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Pedro Salgado Sereno"
+      },
+      {
+        "name": "María Ángeles Ramos Rodríguez"
+      },
+      {
+        "name": "Juan Leopoldo García Babiano"
+      },
+      {
+        "name": "Encarnación Jarones Nogales"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "a-coruna",
+    "province": "A Coruña",
+    "region": "galicia",
+    "name": "Frente Amplio-Fronte Ampla",
+    "acronym": "FRENTE AMPLIO-FRONTE AMPLA",
+    "congress": [
+      {
+        "name": "José Luis Piñeiro García (Xosé Lois)"
+      },
+      {
+        "name": "María de La Trinidad Palacios Raposo"
+      },
+      {
+        "name": "Carlos Alberto Muiño Naveira"
+      },
+      {
+        "name": "Elisabet del Alba Cabeza Romero"
+      },
+      {
+        "name": "Daniel Velasco García"
+      },
+      {
+        "name": "Carmen Armada Martínez"
+      },
+      {
+        "name": "José María Jiménez Bernal"
+      },
+      {
+        "name": "Sara Puga Rey"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Juan José Gallego López"
+      },
+      {
+        "name": "María de La Merced Taibo Rey"
+      },
+      {
+        "name": "Juan Fuster Peiró"
+      },
+      {
+        "name": "Vanessa Vilas Riotorto"
+      },
+      {
+        "name": "Alfredo Manuel González López"
+      },
+      {
+        "name": "Julia Cea Cabanelas"
+      },
+      {
+        "name": "José Luciano Álvarez Martínez"
+      },
+      {
+        "name": "María Marta Ferreiro Lombao"
+      },
+      {
+        "name": "José Manuel Lago Peñas"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "lugo",
+    "province": "Lugo",
+    "region": "galicia",
+    "name": "Frente Amplio-Fronte Ampla",
+    "acronym": "FRENTE AMPLIO-FRONTE AMPLA",
+    "congress": [
+      {
+        "name": "Reyes Rodríguez García"
+      },
+      {
+        "name": "Miguel Martínez Cabaleiro"
+      },
+      {
+        "name": "Rosa Estefanía Pérez Fernández"
+      },
+      {
+        "name": "José Carlos Vázquez González"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Noa Estévez Casqueiro"
+      },
+      {
+        "name": "José Antonio Rodríguez Añón"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "ourense",
+    "province": "Ourense",
+    "region": "galicia",
+    "name": "Frente Amplio-Fronte Ampla",
+    "acronym": "FRENTE AMPLIO-FRONTE AMPLA",
+    "congress": [
+      {
+        "name": "Cristian González Vázquez"
+      },
+      {
+        "name": "María Dolores López Meléndez"
+      },
+      {
+        "name": "David Teixeira Martin"
+      },
+      {
+        "name": "Mercedes González Pazos"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Emilio José Padrón González"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "pontevedra",
+    "province": "Pontevedra",
+    "region": "galicia",
+    "name": "Frente Amplio-Fronte Ampla",
+    "acronym": "FRENTE AMPLIO-FRONTE AMPLA",
+    "congress": [
+      {
+        "name": "Gloria Alonso Domínguez"
+      },
+      {
+        "name": "Luis Baena Blanco"
+      },
+      {
+        "name": "Alba Torreiro Vilela"
+      },
+      {
+        "name": "Jesús María Álvarez Fernández"
+      },
+      {
+        "name": "María Elena Lomba Portela"
+      },
+      {
+        "name": "Julio Fernández Collazo"
+      },
+      {
+        "name": "María Luisa Martínez Martí"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Ángel Montero Campos"
+      },
+      {
+        "name": "María Sabela Landín Estévez"
+      },
+      {
+        "name": "Andreu Romaní González"
+      },
+      {
+        "name": "Lucía Avelina Fuentes Rey"
+      },
+      {
+        "name": "Xoán Lois Vila Pinel"
+      },
+      {
+        "name": "Alba Alejandra Fernández Rivera"
+      },
+      {
+        "name": "Diego José Diarte García"
+      },
+      {
+        "name": "Ana Isabel Dapena Sieiro"
+      },
+      {
+        "name": "Juan José Valverde Conde"
+      },
+      {
+        "name": "María Teresa Marchante Hernández"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "madrid",
+    "province": "Madrid",
+    "region": "madrid",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Emilio Delgado Orgaz"
+      },
+      {
+        "name": "Teslem Andala Ubbi"
+      },
+      {
+        "name": "Juan Antonio Valero Morales"
+      },
+      {
+        "name": "Verónica Martínez Barbero"
+      },
+      {
+        "name": "Eduardo Fernández Rubiño"
+      },
+      {
+        "name": "María Pastor Valdés"
+      },
+      {
+        "name": "Francisco de Asís Miranda Ruiz"
+      },
+      {
+        "name": "Gema Florentina Molina Cortés"
+      },
+      {
+        "name": "José Emilio Pérez Martínez"
+      },
+      {
+        "name": "Beatriz del Pozo Mateo"
+      },
+      {
+        "name": "César Bueno Pinilla"
+      },
+      {
+        "name": "María Victoria García Gómez"
+      },
+      {
+        "name": "Daniel Jiménez Vaquerizo"
+      },
+      {
+        "name": "Isabel Rosa Torralvo"
+      },
+      {
+        "name": "Joan Enric Cunyat Tamarit"
+      },
+      {
+        "name": "María Paz Garretas Laguna"
+      },
+      {
+        "name": "Igor Mendoza Medina"
+      },
+      {
+        "name": "Yolanda Rodríguez Martínez"
+      },
+      {
+        "name": "Francisco Vigo García"
+      },
+      {
+        "name": "Amelia Alas Marín"
+      },
+      {
+        "name": "Francisco Javier Viñals de Arcos"
+      },
+      {
+        "name": "María de los Ángeles Graña Costas"
+      },
+      {
+        "name": "Pablo Orueta Elvira"
+      },
+      {
+        "name": "María del Mar Rodríguez Alemán"
+      },
+      {
+        "name": "Jesús Santidrián del Álamo"
+      },
+      {
+        "name": "María del Pilar Madrigal Rasero"
+      },
+      {
+        "name": "Sergio Nieto Arrarás"
+      },
+      {
+        "name": "Yolanda Hidalgo García"
+      },
+      {
+        "name": "Víctor Terrón Palacios"
+      },
+      {
+        "name": "María Isabel Ramírez Gutiérrez"
+      },
+      {
+        "name": "Aldar Ferrera Lagoa"
+      },
+      {
+        "name": "Icíar García Gómez"
+      },
+      {
+        "name": "Jorge Castaño Díaz"
+      },
+      {
+        "name": "Sara Montero Sánchez"
+      },
+      {
+        "name": "Jaime Menéndez de las Heras"
+      },
+      {
+        "name": "Eva Paloma López Núñez"
+      },
+      {
+        "name": "Antonio López García"
+      },
+      {
+        "name": "Inés Sabanés Nadal"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Damián Bianquetti del Pozo"
+      },
+      {
+        "name": "María Paloma Corral Rivero"
+      },
+      {
+        "name": "Jesús Pérez Gómez"
+      },
+      {
+        "name": "Paula Iglesias Bueno"
+      },
+      {
+        "name": "Manuel Antonio Barriga del Río"
+      },
+      {
+        "name": "Francisca Redondo Gálvez"
+      },
+      {
+        "name": "Francisco Javier Cózar Segovia"
+      },
+      {
+        "name": "Almudena Gómez Gabardino"
+      },
+      {
+        "name": "Juan Manuel Menéndez Frías"
+      },
+      {
+        "name": "María Cristina Escribano Morales"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "melilla",
+    "province": "Melilla",
+    "region": "melilla",
+    "name": "",
+    "acronym": "",
+    "congress": [],
+    "substitutes": [],
+    "senate": []
+  },
+  {
+    "slug": "murcia",
+    "province": "Murcia",
+    "region": "murcia",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Penélope Luna Palazón"
+      },
+      {
+        "name": "Juan Carlos Pastor Gómez"
+      },
+      {
+        "name": "María (Lara) Hernández Abellán"
+      },
+      {
+        "name": "Alfonso Lucas Muñoz"
+      },
+      {
+        "name": "Teodora (Dori) Muñoz Fernández"
+      },
+      {
+        "name": "Jorge Elías Ollero Perán"
+      },
+      {
+        "name": "Carmen Romera Aznar"
+      },
+      {
+        "name": "Pedro Sosa Martínez"
+      },
+      {
+        "name": "María Josefa Cánovas Caja"
+      },
+      {
+        "name": "José Padilla Ruiz"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Laura Carrillo Mayor"
+      },
+      {
+        "name": "José Luis Alvárez-Castellanos Rubio"
+      },
+      {
+        "name": "Teresa Gómez Vidal"
+      },
+      {
+        "name": "Mariano Vicente Albaladejo"
+      },
+      {
+        "name": "Ana López Martínez"
+      },
+      {
+        "name": "Pedro José Sánchez Pérez"
+      },
+      {
+        "name": "Adolfina Hervás Carreño"
+      },
+      {
+        "name": "Antonio Andrés Palao"
+      },
+      {
+        "name": "Julia Novau Mañogil"
+      },
+      {
+        "name": "José García Espigares"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "navarra",
+    "province": "Navarra",
+    "region": "navarra",
+    "name": "Frente Amplio-Fronte Zabala",
+    "acronym": "FRENTE AMPLIO-FRONTE ZABALA",
+    "congress": [
+      {
+        "name": "Javier Ibáñez Orayen"
+      },
+      {
+        "name": "Miren Edurne Eguino Sisain"
+      },
+      {
+        "name": "David Fuentes Pérez"
+      },
+      {
+        "name": "Maria Sofía Pérez Ibiricu"
+      },
+      {
+        "name": "Daniel Prieto Notario"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Ana Belén Ibarrola Piérola"
+      },
+      {
+        "name": "Gustavo Adolfo Errea Lizaur"
+      },
+      {
+        "name": "Amaya Algarra Grande"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "alava",
+    "province": "Álava",
+    "region": "pais-vasco",
+    "name": "Frente Amplio-Fronte Zabala",
+    "acronym": "FRENTE AMPLIO-FRONTE ZABALA",
+    "congress": [
+      {
+        "name": "José Damián García-Moreno López"
+      },
+      {
+        "name": "Edurne García Larrimbe"
+      },
+      {
+        "name": "Miguel María Rodríguez Barbero"
+      },
+      {
+        "name": "Antonia Galiot Chups"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Imanol Martín Prieto"
+      },
+      {
+        "name": "María Gema Zubiaurre Urquiri"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "bizkaia",
+    "province": "Bizkaia",
+    "region": "pais-vasco",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Lander Martínez Hierro"
+      },
+      {
+        "name": "Edurne Visaira Vicandi"
+      },
+      {
+        "name": "Jose Aurelio González Somavilla"
+      },
+      {
+        "name": "Ana Rosa Sánchez Pérez"
+      },
+      {
+        "name": "Julen Domínguez Sánchez"
+      },
+      {
+        "name": "Izaskun Alderete Rivas"
+      },
+      {
+        "name": "Jordi Martínez Rigol"
+      },
+      {
+        "name": "Rosa Martínez Rodríguez"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Manuel Higuera de Frutos"
+      },
+      {
+        "name": "Montse Palacios Martin"
+      },
+      {
+        "name": "Kepa Joseba González Antona"
+      },
+      {
+        "name": "Eneida de La Iglesia Vélez"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "gipuzkoa",
+    "province": "Gipuzkoa",
+    "region": "pais-vasco",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Rosa Rubio Sánchez"
+      },
+      {
+        "name": "Ivens Pérez García"
+      },
+      {
+        "name": "Lidia Muñoz Ucher"
+      },
+      {
+        "name": "Santiago Jiménez Ussía"
+      },
+      {
+        "name": "Juncal Arcelus Chapartegui"
+      },
+      {
+        "name": "Francisco Javier Pombo González"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Blanca Merchán Ropero"
+      },
+      {
+        "name": "Eduardo Sánchez Pérez"
+      }
+    ],
+    "senate": []
+  },
+  {
+    "slug": "la-rioja",
+    "province": "La Rioja",
+    "region": "la-rioja",
+    "name": "Frente Amplio",
+    "acronym": "FA",
+    "congress": [
+      {
+        "name": "Alba Díez Arrea"
+      },
+      {
+        "name": "Julio Martínez Flórez"
+      },
+      {
+        "name": "Tatiana Cámara Narro"
+      },
+      {
+        "name": "Carmelo Ochoa Royo"
+      }
+    ],
+    "substitutes": [
+      {
+        "name": "Ruth Sáenz Martínez"
+      },
+      {
+        "name": "Jose Fernández Crespo"
+      },
+      {
+        "name": "Beatriz Pérez Camporredondo"
+      }
+    ],
+    "senate": []
+  }
+]

@@ -217,6 +217,38 @@ ca: El que proposem és molt senzill: que treballar permeti viure bé, que tenir
 gl: O que propoñemos é moi sinxelo: que traballar permita vivir ben, que ter unha casa non sexa un luxo e que os servizos públicos garantan o noso benestar. Iso é o que vai defender a Fronte Ampla nesta campaña e iso é o que imos facer a partir do 29N.
 eu: Proposatzen duguna oso erraza da: lan egiteak ongi bizitzeko aukera ematea, etxebizitza bat izatea luxua ez izatea eta zerbitzu publikoek gure ongizatea bermatzea. Hori defendatuko du Fronte Zabalak kanpaina honetan, eta hori egingo dugu azaroaren 29tik aurrera.
 
+QUIENES SOMOS - EN TU PROVINCIA
+
+es: En tu provincia
+ca: A la teva província
+gl: Na túa provincia
+eu: Zure probintzian
+
+es: Congreso
+ca: Congrés
+gl: Congreso
+eu: Kongresua
+
+es: Senado
+ca: Senat
+gl: Senado
+eu: Senatua
+
+es: Suplentes
+ca: Suplents
+gl: Suplentes
+eu: Ordezkoak
+
+es: Próximamente publicaremos la candidatura de esta provincia.
+ca: Aviat publicarem la candidatura d’aquesta província.
+gl: Proximamente publicaremos a candidatura desta provincia.
+eu: Laster argitaratuko dugu probintzia honetako hautagaitza.
+
+es: En Andalucía · En Aragón · En Asturias · En Illes Balears · En Canarias · En Cantabria · En Castilla-La Mancha · En Castilla y León · En Cataluña · En Ceuta · En la Comunitat Valenciana · En Extremadura · En Galicia · En Madrid · En Melilla · En Murcia · En Navarra · En Euskadi · En La Rioja
+ca: A Andalusia · A l’Aragó · A Astúries · A les Illes Balears · A les Canàries · A Cantàbria · A Castella-la Manxa · A Castella i Lleó · A Catalunya · A Ceuta · Al País Valencià · A Extremadura · A Galícia · A Madrid · A Melilla · A Múrcia · A Navarra · Al País Basc · A La Rioja
+gl: En Andalucía · En Aragón · En Asturias · Nas Illas Baleares · En Canarias · En Cantabria · En Castela-A Mancha · En Castela e León · En Cataluña · En Ceuta · Na Comunidade Valenciana · En Estremadura · En Galicia · En Madrid · En Melilla · En Murcia · En Navarra · En Euskadi · Na Rioxa
+eu: Andaluzian · Aragoin · Asturiasen · Balear Uharteetan · Kanarietan · Kantabrian · Gaztela-Mantxan · Gaztela eta Leonen · Katalunian · Ceutan · Valentziako Erkidegoan · Extremaduran · Galizian · Madrilen · Melillan · Murtzian · Nafarroan · Euskadin · Errioxan
+
 VOTO POR CORREO
 
 es: Elecciones generales · 29 de noviembre de 2026
