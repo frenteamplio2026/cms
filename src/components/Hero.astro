@@ -69,7 +69,7 @@ const { title, imageLabel, cta } = Astro.props;
   }
 
   .hero-image {
-    min-height: 420px;
+    min-height: clamp(420px, 50vw, 660px);
     container-type: size;
     display: grid;
     align-items: end;

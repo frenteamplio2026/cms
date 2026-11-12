@@ -76,7 +76,7 @@ export const categoryUrl = (c: Category, lang: Lang) => programUrl(lang, CATEGOR
 export const TEXT = {
   es: {
     program: 'Programa',
-    title: 'Un programa de andar por casa',
+    title: 'La vida por delante',
     intro: 'Un programa para recuperar el derecho al futuro',
     principales: 'Principales medidas',
     all: 'Todas',
@@ -96,7 +96,7 @@ export const TEXT = {
   },
   ca: {
     program: 'Programa',
-    title: 'Un programa d’estar per casa',
+    title: 'La vida per davant',
     intro: 'Un programa per recuperar el dret al futur',
     principales: 'Mesures principals',
     all: 'Totes',
@@ -116,7 +116,7 @@ export const TEXT = {
   },
   gl: {
     program: 'Programa',
-    title: 'Un programa de andar pola casa',
+    title: 'A vida por diante',
     intro: 'Un programa para recuperar o dereito ao futuro',
     principales: 'Medidas principais',
     all: 'Todas',
@@ -136,7 +136,7 @@ export const TEXT = {
   },
   eu: {
     program: 'Programa',
-    title: 'Etxean ibiltzeko programa bat',
+    title: 'Bizitza aurrean',
     intro: 'Etorkizunerako eskubidea berreskuratzeko programa bat',
     principales: 'Neurri nagusiak',
     all: 'Guztiak',
