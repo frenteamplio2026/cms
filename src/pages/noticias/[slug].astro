@@ -15,7 +15,7 @@ export async function getStaticPaths() {
 
 const { noticia } = Astro.props as { noticia: Noticia };
 const { Content } = await render(noticia);
-const { title, summary, category, byline, date, hide_image } = noticia.data;
+const { title, seo_title, summary, category, byline, date, hide_image } = noticia.data;
 const modified = modifiedOf(noticia);
 const images = await imagesOf(noticia);
 const description = descriptionOf(noticia);
@@ -55,6 +55,7 @@ const graph = {
 ---
 <Base
   title={title}
+  searchTitle={seo_title}
   description={description}
   image={images?.og.src}
   type="article"

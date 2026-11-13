@@ -2,6 +2,8 @@
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { breadcrumbs, jsonLd, ORGANIZATION, WEBSITE, webPage } from '../lib/organization';
+import { DEFAULT_OG_IMAGE } from '../lib/news';
+import { withBase } from '../lib/url';
 
 const source = await readFile(resolve(process.cwd(), 'src/assets/taxtherich.html'), 'utf8');
 const graph = {
@@ -17,7 +19,32 @@ const graph = {
     breadcrumbs([['Inicio', '/'], ['Tax the Rich', '/taxtherich/']]),
   ],
 };
-const html = source.replace('</head>', `<script type="application/ld+json">${jsonLd(graph)}</script></head>`);
+// La calculadora es un HTML aparte (src/assets/taxtherich.html): aquí se le añade lo que Base.astro pone en las demás páginas.
+const title = 'Tax the Rich · Frente Amplio';
+const description = (source.match(/<meta name="description" content="([^"]*)"/) ?? [])[1] ?? '';
+const url = new URL(withBase('/taxtherich/'), Astro.site).href;
+const image = new URL(withBase(DEFAULT_OG_IMAGE), Astro.site).href;
+const head = [
+  `<link rel="canonical" href="${url}">`,
+  `<meta property="og:title" content="${title}">`,
+  `<meta property="og:description" content="${description}">`,
+  `<meta property="og:image" content="${image}">`,
+  '<meta property="og:image:width" content="1200">',
+  '<meta property="og:image:height" content="630">',
+  `<meta property="og:url" content="${url}">`,
+  '<meta property="og:type" content="website">',
+  '<meta property="og:site_name" content="Frente Amplio">',
+  '<meta property="og:locale" content="es_ES">',
+  '<meta name="twitter:card" content="summary_large_image">',
+  '<meta name="twitter:site" content="@Frente_Amplio_">',
+  `<meta name="twitter:title" content="${title}">`,
+  `<meta name="twitter:description" content="${description}">`,
+  `<meta name="twitter:image" content="${image}">`,
+  `<link rel="icon" type="image/svg+xml" href="${withBase('/favicon/favicon.svg')}">`,
+  `<link rel="icon" type="image/png" href="${withBase('/favicon/favicon-96x96.png')}" sizes="96x96">`,
+  `<script type="application/ld+json">${jsonLd(graph)}</script>`,
+].join('\n');
+const html = source.replace('</head>', `${head}\n</head>`);
 ---
 
 <Fragment set:html={html} />
