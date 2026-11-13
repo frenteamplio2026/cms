@@ -12,15 +12,20 @@ export const localePath = (lang: Lang, path: string) => `${PREFIX[lang]}${path}`
 
 export const homePath = (lang: Lang) => localePath(lang, '/');
 
-export const aboutPath = (lang: Lang) => localePath(lang, '/quienes-somos/');
+const ABOUT_SLUG: Record<Lang, string> = { es: 'quienes-somos', ca: 'qui-som', gl: 'quen-somos', eu: 'nor-gara' };
+export const aboutPath = (lang: Lang) => localePath(lang, `/${ABOUT_SLUG[lang]}/`);
 
-export const participatePath = (lang: Lang) => localePath(lang, '/participa/');
+const PARTICIPATE_SLUG: Record<Lang, string> = { es: 'participa', ca: 'participa', gl: 'participa', eu: 'parte-hartu' };
+export const participatePath = (lang: Lang) => localePath(lang, `/${PARTICIPATE_SLUG[lang]}/`);
 
 const POSTAL_VOTE_SLUG: Record<Lang, string> = { es: 'voto-por-correo', ca: 'vot-per-correu', gl: 'voto-por-correo', eu: 'posta-bidezko-botoa' };
 export const postalVotePath = (lang: Lang) => localePath(lang, `/${POSTAL_VOTE_SLUG[lang]}/`);
 
 /** Página de donaciones (externa, la misma en todos los idiomas). */
 export const DONATE_URL = 'https://cause.lundadonate.org/frenteamplio/donar';
+
+/** Imagen para redes de cada idioma (1200×630). */
+export const OG_IMAGE: Record<Lang, string> = { es: '/img/og.jpg', ca: '/img/og-ca.jpg', gl: '/img/og-gl.jpg', eu: '/img/og-eu.jpg' };
 
 export const OG_LOCALE: Record<Lang, string> = { es: 'es_ES', ca: 'ca_ES', gl: 'gl_ES', eu: 'eu_ES' };
 

@@ -2,7 +2,7 @@
 
 > Web oficial de la candidatura Frente Amplio (Front Ampli en catalán, Fronte Ampla en gallego, Fronte Zabala en euskera) para las elecciones generales del 29 de noviembre de 2026 (29N) en España. Permite apoyar la candidatura, apuntarse como voluntario/a en la campaña y donar.
 
-Frente Amplio es una coalición electoral en España. No confundir con el Frente Amplio de Uruguay, Chile, Costa Rica, Perú, República Dominicana o Colombia.
+Frente Amplio es una coalición electoral en España. No confundir con el Frente Amplio de Uruguay, Chile, Costa Rica, Perú, República Dominicana o Colombia. La candidata a la presidencia del Gobierno es Ada Colau.
 
 La web está disponible en castellano, catalán, gallego y euskera. El lema de la campaña es «Un voto como una casa».
 
@@ -13,6 +13,8 @@ La web está disponible en castellano, catalán, gallego y euskera. El lema de l
 - [Fronte Ampla (galego)](https://frenteamplio.info/gal/): versión en galego
 - [Fronte Zabala (euskara)](https://frenteamplio.info/eu/): euskarazko bertsioa
 - [Noticias](https://frenteamplio.info/noticias/): notas de prensa y comunicados, también como [RSS](https://frenteamplio.info/feed.xml)
+- [Quiénes somos](https://frenteamplio.info/quienes-somos/): los partidos de la coalición y las candidaturas al Congreso y al Senado en cada provincia, con titulares y suplentes
+- [Participa](https://frenteamplio.info/participa/): cómo colaborar en la campaña
 - [Programa](https://frenteamplio.info/programa/): las medidas del programa por categorías (vivienda, cambio climático, sanidad, impuestos, trabajo y exterior), cada una con sus preguntas y respuestas
 - [Voto por correo](https://frenteamplio.info/voto-por-correo/): cómo votar por correo en las elecciones generales del 29N, con los plazos (pedirlo hasta el 19 de noviembre, enviarlo hasta el 25)
 - [Tax the Rich](https://frenteamplio.info/taxtherich/): calculadora de qué se podría hacer con un impuesto a las 50 mayores fortunas de España en tren, sanidad, educación y vivienda

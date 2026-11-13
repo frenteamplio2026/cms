@@ -2,14 +2,15 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { withBase } from '../lib/url';
-import { DEFAULT_OG_IMAGE } from '../lib/news';
-import { DEFAULT_LANG, LANGS, OG_LOCALE, type Lang } from '../lib/i18n';
+import { DEFAULT_LANG, LANGS, OG_IMAGE, OG_LOCALE, type Lang } from '../lib/i18n';
 import '../styles/news.css';
 
 interface Props {
   title: string;
+  /** Título más corto para la pestaña y los buscadores; en redes sale siempre title. */
+  searchTitle?: string;
   description?: string;
-  /** Imagen para redes (ruta o URL), de 1200×630. */
+  /** Imagen para redes (ruta o URL), de 1200×630. Por defecto, la del idioma. */
   image?: string;
   type?: 'website' | 'article';
   published?: Date;
@@ -23,14 +24,14 @@ interface Props {
   noindex?: boolean;
 }
 const {
-  title, description = 'Frente Amplio', image = DEFAULT_OG_IMAGE, type = 'website', published, modified,
+  title, searchTitle, description = 'Frente Amplio', image, type = 'website', published, modified,
   lang = DEFAULT_LANG, translations = {}, languageLinks, noindex = false,
 } = Astro.props;
 const alternates = LANGS.filter((l) => translations[l]).map((l) => [l, new URL(withBase(translations[l]!), Astro.site).href]);
 const xDefault = translations[DEFAULT_LANG] && new URL(withBase(translations[DEFAULT_LANG]!), Astro.site).href;
-const fullTitle = `${title} – Frente Amplio`;
+const fullTitle = `${searchTitle ?? title} – Frente Amplio`;
 const url = new URL(Astro.url.pathname, Astro.site).href;
-const ogImage = new URL(withBase(image), Astro.site).href;
+const ogImage = new URL(withBase(image ?? OG_IMAGE[lang]), Astro.site).href;
 ---
 <!doctype html>
 <html lang={lang}>

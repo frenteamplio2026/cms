@@ -8,6 +8,8 @@ const noticias = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/noticias' }),
   schema: z.object({
     title: z.string().max(160),
+    // Para la pestaña y Google; si falta o está vacío, se usa title.
+    seo_title: z.string().max(70).optional().transform((v) => v?.trim() || undefined),
     summary: z.string(),
     category: z.enum(['press-release', 'statement']).optional(),
     byline: z.string().default('Prensa Frente Amplio'),

@@ -44,6 +44,12 @@ collections:
         widget: string
         hint: 'Máximo 160 caracteres. Lo más importante, en los primeros 60: es lo que se ve en Google.'
         pattern: ['^.{1,160}$', 'Máximo 160 caracteres']
+      - name: seo_title
+        label: Título para buscadores
+        widget: string
+        required: false
+        hint: 'Opcional. Unos 45 caracteres: Google muestra unos 60 y se le añade « – Frente Amplio». Si se deja vacío, se usa el título. En redes y en la página sale siempre el título.'
+        pattern: ['^.{0,70}$', 'Máximo 70 caracteres']
       - { name: created_by, widget: hidden, required: false }
       - { name: updated_by, widget: hidden, required: false }
       - { name: was_draft, widget: hidden, required: false }
