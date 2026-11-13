@@ -22,13 +22,13 @@ const REGIONS = {
   'castilla-la-mancha': ['Albacete', 'Ciudad Real', 'Cuenca', 'Guadalajara', 'Toledo'],
   'castilla-y-leon': ['Ávila', 'Burgos', 'León', 'Palencia', 'Salamanca', 'Segovia', 'Soria', 'Valladolid', 'Zamora'],
   cataluna: ['Barcelona', 'Girona', 'Lleida', 'Tarragona'],
-  'comunitat-valenciana': ['Alicante', 'Castellón', 'Valencia'],
+  'comunitat-valenciana': ['Alacant', 'Castelló', 'València'],
   extremadura: ['Badajoz', 'Cáceres'],
   galicia: ['A Coruña', 'Lugo', 'Ourense', 'Pontevedra'],
   madrid: ['Madrid'],
   murcia: ['Murcia'],
   navarra: ['Navarra'],
-  'pais-vasco': ['Álava', 'Bizkaia', 'Gipuzkoa'],
+  'pais-vasco': ['Araba', 'Bizkaia', 'Gipuzkoa'],
   'la-rioja': ['La Rioja'],
 };
 const regionOf = new Map(Object.entries(REGIONS).flatMap(([region, provinces]) => provinces.map((p) => [p, region])));

@@ -1366,7 +1366,7 @@
   },
   {
     "slug": "alicante",
-    "province": "Alicante",
+    "province": "Alacant",
     "region": "comunitat-valenciana",
     "name": "",
     "acronym": "",
@@ -1376,7 +1376,7 @@
   },
   {
     "slug": "castellon",
-    "province": "Castellón",
+    "province": "Castelló",
     "region": "comunitat-valenciana",
     "name": "",
     "acronym": "",
@@ -1386,7 +1386,7 @@
   },
   {
     "slug": "valencia",
-    "province": "Valencia",
+    "province": "València",
     "region": "comunitat-valenciana",
     "name": "",
     "acronym": "",
@@ -1918,7 +1918,7 @@
   },
   {
     "slug": "alava",
-    "province": "Álava",
+    "province": "Araba",
     "region": "pais-vasco",
     "name": "Frente Amplio-Fronte Zabala",
     "acronym": "FRENTE AMPLIO-FRONTE ZABALA",
