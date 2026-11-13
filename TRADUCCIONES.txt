@@ -244,10 +244,10 @@ ca: Aviat publicarem la candidatura d’aquesta província.
 gl: Proximamente publicaremos a candidatura desta provincia.
 eu: Laster argitaratuko dugu probintzia honetako hautagaitza.
 
-es: En Andalucía · En Aragón · En Asturias · En Illes Balears · En Canarias · En Cantabria · En Castilla-La Mancha · En Castilla y León · En Cataluña · En la Comunitat Valenciana · En Extremadura · En Galicia · En Madrid · En Murcia · En Navarra · En Euskadi · En La Rioja
+es: En Andalucía · En Aragón · En Asturias · En Illes Balears · En Canarias · En Cantabria · En Castilla-La Mancha · En Castilla y León · En Catalunya · En el País Valencià · En Extremadura · En Galicia · En Madrid · En Murcia · En Navarra · En Euskadi · En La Rioja
 ca: A Andalusia · A l’Aragó · A Astúries · A les Illes Balears · A les Canàries · A Cantàbria · A Castella-la Manxa · A Castella i Lleó · A Catalunya · Al País Valencià · A Extremadura · A Galícia · A Madrid · A Múrcia · A Navarra · Al País Basc · A La Rioja
-gl: En Andalucía · En Aragón · En Asturias · Nas Illas Baleares · En Canarias · En Cantabria · En Castela-A Mancha · En Castela e León · En Cataluña · Na Comunidade Valenciana · En Estremadura · En Galicia · En Madrid · En Murcia · En Navarra · En Euskadi · Na Rioxa
-eu: Andaluzian · Aragoin · Asturiasen · Balear Uharteetan · Kanarietan · Kantabrian · Gaztela-Mantxan · Gaztela eta Leonen · Katalunian · Valentziako Erkidegoan · Extremaduran · Galizian · Madrilen · Murtzian · Nafarroan · Euskadin · Errioxan
+gl: En Andalucía · En Aragón · En Asturias · Nas Illes Balears · En Canarias · En Cantabria · En Castela-A Mancha · En Castela e León · En Catalunya · No País Valencià · En Estremadura · En Galicia · En Madrid · En Murcia · En Navarra · En Euskadi · Na Rioxa
+eu: Andaluzian · Aragoin · Asturiasen · Balear Uharteetan · Kanarietan · Kantabrian · Gaztela-Mantxan · Gaztela eta Leonen · Katalunian · País Valencià-n · Extremaduran · Galizian · Madrilen · Murtzian · Nafarroan · Euskadin · Errioxan
 
 VOTO POR CORREO
 
