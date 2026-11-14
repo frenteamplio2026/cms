@@ -34,7 +34,7 @@ La formación plantea tres medidas centrales para incorporar progresivamente la 
 
 **1. Ampliar la cobertura pública de salud bucodental hasta alcanzar al 50% de la población.**
 
-El Frente Amplio propone extender progresivamente la atención odontológica pública hasta alcanzar, como mínimo, a la mitad de la población residente al finalizar la legislatura. La ampliación comenzaría por los menores de 14 años, las personas en situación de vulnerabilidad y las personas con discapacidad, con el objetivo de garantizar el acceso a estos cuidados y reforzar la prevención de problemas de salud bucodental. Te parece: Desde el Ministerio de Sanidad ya se han transferido a las CC.AA. 65 millones de euros esta legislatura.
+El Frente Amplio propone extender progresivamente la atención odontológica pública hasta alcanzar, como mínimo, a la mitad de la población residente al finalizar la legislatura. La ampliación comenzaría por los menores de 14 años, las personas en situación de vulnerabilidad y las personas con discapacidad, con el objetivo de garantizar el acceso a estos cuidados y reforzar la prevención de problemas de salud bucodental. Desde el Ministerio de Sanidad ya se han transferido a las CC.AA. 65 millones de euros esta legislatura.
 
 **2. Universalizar las gafas y lentillas a través del Plan VEO.**
 
