@@ -84,10 +84,10 @@
       return ['ca', 'gl', 'eu'].find((locale) => entry.getIn(['i18n', locale, 'data']) === data) || 'es';
     }
     const PROGRAM_RESERVED = {
-      es: ['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior', 'todas'],
-      ca: ['habitatge', 'canvi-climatic', 'sanitat', 'impostos', 'treball', 'exterior', 'totes'],
-      gl: ['vivenda', 'cambio-climatico', 'sanidade', 'impostos', 'traballo', 'exterior', 'todas'],
-      eu: ['etxebizitza', 'klima-aldaketa', 'osasuna', 'zergak', 'lana', 'kanpo-politika', 'guztiak'],
+      es: ['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior', 'todas', 'principales'],
+      ca: ['habitatge', 'canvi-climatic', 'sanitat', 'impostos', 'treball', 'exterior', 'totes', 'principals'],
+      gl: ['vivenda', 'cambio-climatico', 'sanidade', 'impostos', 'traballo', 'exterior', 'todas', 'principais'],
+      eu: ['etxebizitza', 'klima-aldaketa', 'osasuna', 'zergak', 'lana', 'kanpo-politika', 'guztiak', 'nagusiak'],
     };
 
     function newUrl(collection, title, locale = 'es') {

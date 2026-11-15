@@ -118,6 +118,7 @@
   aspect-ratio: 405 / 229;
   object-fit: cover;
   background: var(--color-red);
+  display: none; /* uncomment if there are images */
 }
 
 .measure-card-text {

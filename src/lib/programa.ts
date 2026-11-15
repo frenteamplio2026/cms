@@ -83,6 +83,7 @@ export const TEXT = {
     title: 'La vida por delante',
     intro: 'Un programa para recuperar el derecho al futuro',
     principales: 'Principales medidas',
+    principalesSlug: 'principales',
     all: 'Todas',
     allSlug: 'todas',
     allName: 'Todas las medidas',
@@ -103,6 +104,7 @@ export const TEXT = {
     title: 'La vida per davant',
     intro: 'Un programa per recuperar el dret al futur',
     principales: 'Mesures principals',
+    principalesSlug: 'principals',
     all: 'Totes',
     allSlug: 'totes',
     allName: 'Totes les mesures',
@@ -123,6 +125,7 @@ export const TEXT = {
     title: 'A vida por diante',
     intro: 'Un programa para recuperar o dereito ao futuro',
     principales: 'Medidas principais',
+    principalesSlug: 'principais',
     all: 'Todas',
     allSlug: 'todas',
     allName: 'Todas as medidas',
@@ -143,6 +146,7 @@ export const TEXT = {
     title: 'Bizitza aurrean',
     intro: 'Etorkizunerako eskubidea berreskuratzeko programa bat',
     principales: 'Neurri nagusiak',
+    principalesSlug: 'nagusiak',
     all: 'Guztiak',
     allSlug: 'guztiak',
     allName: 'Neurri guztiak',
@@ -168,7 +172,7 @@ export const programUrl = (lang: Lang, slug?: string) => localePath(lang, slug ?
  * /admin añade «-1» a la URL de una medida nueva que coincida (public/admin/index.html).
  */
 export const reservedSlugs = (lang: Lang) =>
-  new Set<string>([...CATEGORY_KEYS.map((c) => CATEGORIES[c][lang].slug), TEXT[lang].allSlug]);
+  new Set<string>([...CATEGORY_KEYS.map((c) => CATEGORIES[c][lang].slug), TEXT[lang].allSlug, TEXT[lang].principalesSlug]);
 
 /* ---------- Medidas ---------- */
 
@@ -336,9 +340,8 @@ export interface Listing {
 const listingsCache = new Map<Lang, Promise<Listing[]>>();
 
 /**
- * Los listados de un idioma, en el orden de la barra. /programa/ muestra las principales y «Todas»
- * va a /programa/todas/; si no hay principales, /programa/ muestra todas. Una categoría sin medidas
- * en ese idioma no tiene página.
+ * Los listados de un idioma, en el orden de la barra. /programa/ lleva a «Todas».
+ * Una categoría sin medidas en ese idioma no tiene página.
  */
 export function getListings(lang: Lang): Promise<Listing[]> {
   if (!listingsCache.has(lang)) listingsCache.set(lang, buildListings(lang));
@@ -359,22 +362,18 @@ async function buildListings(lang: Lang): Promise<Listing[]> {
     description: t.allDescription,
     medidas,
   } as const;
-  const listings: Listing[] = principales.length
-    ? [
-        {
-          lang,
-          key: 'principales',
-          label: t.principales,
-          path: programUrl(lang),
-          name: t.program,
-          heading: t.title,
-          intro: t.intro,
-          description: t.principalesDescription,
-          medidas: principales,
-        },
-        { ...all, path: programUrl(lang, t.allSlug) },
-      ]
-    : [{ ...all, path: programUrl(lang), name: t.program, heading: t.title, intro: t.intro }];
+  const listings: Listing[] = [{ ...all, path: programUrl(lang, t.allSlug), heading: t.title, intro: t.intro }];
+  if (principales.length) listings.push({
+    lang,
+    key: 'principales',
+    label: t.principales,
+    path: programUrl(lang, t.principalesSlug),
+    name: t.principales,
+    heading: t.principales,
+    intro: t.title,
+    description: t.principalesDescription,
+    medidas: principales,
+  });
   for (const c of CATEGORY_KEYS) {
     const inCategory = medidas.filter((m) => m.data.category === c);
     if (!inCategory.length) continue;
