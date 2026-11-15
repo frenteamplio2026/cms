@@ -10,7 +10,8 @@ description: el Frente Amplio propone un mínimo del 20% en el Impuesto de
   pymes.
 category: impuestos
 principal: true
-portada: false
+portada: true
+order: 0
 faq:
   - question: ¿Por qué propone el Frente Amplio reformar el Impuesto de Sociedades?
     answer: >-

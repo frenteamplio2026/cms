@@ -5,6 +5,6 @@ updated_by: admin <admin@frenteamplio.info>
 category: impuestos
 principal: true
 portada: false
-order: null
+order: 0
 image: null
 ---

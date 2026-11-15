@@ -11,7 +11,7 @@ description: El Front Amplio proposa un mínim del 20% en l’Impost sobre
 category: impuestos
 principal: true
 portada: true
-order: null
+order: 0
 image: null
 faq:
   - question: Per què proposa el Front Amplio reformar l’Impost sobre Societats?

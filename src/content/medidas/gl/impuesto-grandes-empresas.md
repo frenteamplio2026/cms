@@ -10,7 +10,7 @@ description: A Fronte Ampla propón un mínimo do 20% no Imposto sobre Sociedade
 category: impuestos
 principal: true
 portada: true
-order: null
+order: 0
 image: null
 faq:
   - question: Por que propón a Fronte Amplia reformar o Imposto sobre Sociedades?
