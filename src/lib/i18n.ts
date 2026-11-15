@@ -24,6 +24,14 @@ export const postalVotePath = (lang: Lang) => localePath(lang, `/${POSTAL_VOTE_S
 /** Página de donaciones (externa, la misma en todos los idiomas). */
 export const DONATE_URL = 'https://cause.lundadonate.org/frenteamplio/donar';
 
+/** Formulario de voluntariado y apoderados (Action Network). */
+export const VOLUNTEER_URL: Record<Lang, string> = {
+  es: 'https://actionnetwork.org/forms/hazte-voluntarioa-del-frente-amplio/',
+  ca: 'https://actionnetwork.org/forms/fes-te-voluntariaria-del-front-ampli/',
+  gl: 'https://actionnetwork.org/forms/hazte-voluntarioa-del-frente-amplio/',
+  eu: 'https://actionnetwork.org/forms/hazte-voluntarioa-del-frente-amplio/',
+};
+
 /** Imagen para redes de cada idioma (1200×630). */
 export const OG_IMAGE: Record<Lang, string> = { es: '/img/og.jpg', ca: '/img/og-ca.jpg', gl: '/img/og-gl.jpg', eu: '/img/og-eu.jpg' };
 

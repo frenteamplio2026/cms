@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { DONATE_URL, HOME_NAME, LANGS, homePath, participatePath, type Lang } from '../lib/i18n';
+import { DONATE_URL, HOME_NAME, VOLUNTEER_URL, LANGS, homePath, participatePath, type Lang } from '../lib/i18n';
 import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
 
 interface Props {
@@ -8,7 +8,7 @@ interface Props {
 }
 
 // Las pestañas son anclas: #boletin, #donar y #voluntariado (la de por defecto). La Home enlaza a ellas.
-// Boletín y voluntariado comparten de momento el mismo formulario de Action Network; «Donar» lleva a Lunda.
+// Boletín lleva el formulario de Action Network incrustado; «Donar» lleva a Lunda y «Voluntariado», al formulario de voluntariado.
 const { lang } = Astro.props;
 const copy = {
   es: {
@@ -20,9 +20,10 @@ const copy = {
     texts: {
       boletin: ['Sin ruido y sin drama: te contamos lo que pasa en la campaña, dónde hay movilizaciones y cómo puedes sumarte. Déjanos tu correo y recibirás novedades, convocatorias y tareas concretas para pasar a la acción.'],
       donar: ['No tenemos grandes fortunas detrás, solo gente como tú.', 'Cada aportación, grande o pequeña, paga carteles, actos y herramientas para plantar cara con fuerza. Con tu donación, esta campaña sigue siendo de la gente.'],
-      voluntariado: ['Reparte, llama, convence, organiza. Hay una tarea para ti, tengas una hora a la semana o toda la jornada. Apúntate y empezamos.'],
+      voluntariado: ['Reparte, llama, convence, organiza. Hay una tarea para ti, tengas una hora a la semana o toda la jornada.', 'El 29N necesitamos apoderados y apoderadas en los colegios electorales para que cada voto cuente. Apúntate y empezamos.'],
     },
     donate: 'Donar',
+    volunteer: 'Hazte voluntario/a y apoderado/a',
   },
   ca: {
     title: 'Participa',
@@ -33,9 +34,10 @@ const copy = {
     texts: {
       boletin: ['Sense soroll i sense drama: t’expliquem què passa a la campanya, on hi ha mobilitzacions i com t’hi pots sumar. Deixa’ns el teu correu i rebràs novetats, convocatòries i tasques concretes per passar a l’acció.'],
       donar: ['No tenim grans fortunes al darrere, només gent com tu.', 'Cada aportació, gran o petita, paga cartells, actes i eines per plantar cara amb força. Amb la teva donació, aquesta campanya continua sent de la gent.'],
-      voluntariado: ['Reparteix, truca, convenç, organitza. Hi ha una tasca per a tu, tant si tens una hora a la setmana com tota la jornada. Apunta-t’hi i comencem.'],
+      voluntariado: ['Reparteix, truca, convenç, organitza. Hi ha una tasca per a tu, tant si tens una hora a la setmana com tota la jornada.', 'El 29N necessitem apoderats i apoderades als col·legis electorals perquè cada vot compti. Apunta-t’hi i comencem.'],
     },
     donate: 'Donar',
+    volunteer: 'Fes-te voluntari/a i apoderat/da',
   },
   gl: {
     title: 'Participa',
@@ -46,9 +48,10 @@ const copy = {
     texts: {
       boletin: ['Sen ruído e sen drama: contámosche o que pasa na campaña, onde hai mobilizacións e como podes sumarte. Déixanos o teu correo e recibirás novidades, convocatorias e tarefas concretas para pasar á acción.'],
       donar: ['Non temos grandes fortunas detrás, só xente coma ti.', 'Cada achega, grande ou pequena, paga carteis, actos e ferramentas para plantar cara con forza. Coa túa doazón, esta campaña segue sendo da xente.'],
-      voluntariado: ['Reparte, chama, convence, organiza. Hai unha tarefa para ti, teñas unha hora á semana ou toda a xornada. Apúntate e comezamos.'],
+      voluntariado: ['Reparte, chama, convence, organiza. Hai unha tarefa para ti, teñas unha hora á semana ou toda a xornada.', 'O 29N necesitamos apoderados e apoderadas nos colexios electorais para que conte cada voto. Apúntate e comezamos.'],
     },
     donate: 'Doar',
+    volunteer: 'Faite voluntario/a e apoderado/a',
   },
   eu: {
     title: 'Parte hartu',
@@ -59,13 +62,13 @@ const copy = {
     texts: {
       boletin: ['Zaratarik eta dramarik gabe: kanpainan zer gertatzen den, non dauden mobilizazioak eta nola batu zaitezkeen kontatuko dizugu. Utzi zure helbide elektronikoa eta berriak, deialdiak eta ekintzara pasatzeko zeregin zehatzak jasoko dituzu.'],
       donar: ['Ez dugu fortuna handirik atzean, zu bezalako jendea baizik.', 'Ekarpen bakoitzak, handia edo txikia, kartelak, ekitaldiak eta indarrez aurre egiteko tresnak ordaintzen ditu. Zure dohaintzarekin, kanpaina hau jendearena izaten jarraitzen du.'],
-      voluntariado: ['Banatu, deitu, konbentzitu, antolatu. Bada zeregin bat zuretzat, astean ordubete edo egun osoa izan. Eman izena eta hasiko gara.'],
+      voluntariado: ['Banatu, deitu, konbentzitu, antolatu. Bada zeregin bat zuretzat, astean ordubete edo egun osoa izan.', 'Azaroaren 29an ahalordedunak behar ditugu hauteslekuetan, boto bakoitzak balio dezan. Eman izena eta hasiko gara.'],
     },
     donate: 'Egin dohaintza',
+    volunteer: 'Egin zaitez boluntario eta ahalordedun',
   },
 }[lang];
-// const tabs = ['boletin', 'donar', 'voluntariado'] as const;
-const tabs = ['boletin', 'donar'] as const;
+const tabs = ['boletin', 'donar', 'voluntariado'] as const;
 const translations = Object.fromEntries(LANGS.map((language) => [language, participatePath(language)]));
 const formSlug = {
   es: 'apoya-al-frente-amplio-para-las-elecciones-generales-del-29n',
@@ -103,6 +106,7 @@ const graph = {
         <section class="participate-panel" id={tab} aria-label={copy.tabs[tab]}>
           {copy.texts[tab].map((paragraph) => <p>{paragraph}</p>)}
           {tab === 'donar' && <a class="participate-button" href={DONATE_URL}>{copy.donate}</a>}
+          {tab === 'voluntariado' && <a class="participate-button" href={VOLUNTEER_URL[lang]}>{copy.volunteer}</a>}
         </section>
       ))}
     </div>
@@ -250,7 +254,8 @@ const graph = {
     margin: 32px 0 80px;
   }
 
-  .participate:has(#donar:target) .join {
+  .participate:has(#donar:target) .join,
+  .participate:has(#voluntariado:target) .join {
     display: none;
   }
 

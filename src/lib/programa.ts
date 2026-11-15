@@ -73,6 +73,10 @@ export const categoryName = (c: Category, lang: Lang) => CATEGORIES[c][lang].nam
 export const categoryUrl = (c: Category, lang: Lang) => programUrl(lang, CATEGORIES[c][lang].slug);
 
 // Textos de la interfaz. Los de catalán, gallego y euskera son un borrador: revisar con traducción.
+// PDF del programa en cada idioma, como ruta de public/ (p. ej. '/programa/programa-frente-amplio.pdf').
+// Un idioma sin PDF usa el de castellano; sin ninguno, el módulo de descarga sale como «Próximamente».
+export const PROGRAM_PDF: Partial<Record<Lang, string>> = {};
+
 export const TEXT = {
   es: {
     program: 'Programa',

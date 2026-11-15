@@ -5,25 +5,25 @@ Alcance: textos visibles de páginas y componentes. Se excluyen noticias, págin
 
 NAVEGACION
 
-es: Quiénes somos
-ca: Qui som
-gl: Quen somos
-eu: Nor gara
+es: Somos
+ca: Som
+gl: Somos
+eu: Gara
 
-es: Programa
-ca: Programa
-gl: Programa
-eu: Programa
+es: Queremos
+ca: Volem
+gl: Queremos
+eu: Nahi dugu
 
 es: Participa
 ca: Participa
 gl: Participa
 eu: Parte hartu
 
-es: Noticias
-ca: Notícies
-gl: Noticias
-eu: Albisteak
+es: Hacemos
+ca: Fem
+gl: Facemos
+eu: Egiten dugu
 
 es: Hacer una donación
 ca: Fes una donació
@@ -71,10 +71,10 @@ eu: Fronte Zabala osatzen dutenak
 
 PORTADA - PROGRAMA
 
-es: Un programa para que vivir no cueste tanto
-ca: Un programa perquè viure no costi tant
-gl: Un programa para que vivir non custe tanto
-eu: Bizitzea hainbeste kosta ez dadin programa bat
+es: Un programa como una casa
+ca: Un programa com una casa
+gl: Un programa coma unha casa
+eu: Etxe bat bezalako programa bat
 
 es: Consulta todo el programa
 ca: Consulta tot el programa
@@ -517,3 +517,25 @@ es: Página no encontrada
 es: La página que buscas no existe o ha cambiado de dirección.
 
 es: Ir al inicio
+
+PROGRAMA - DESCARGA EN PDF
+
+es: Llévate el programa
+ca: Emporta’t el programa
+gl: Leva o programa
+eu: Eraman programa
+
+es: Todas las medidas en un PDF, para leerlo con calma o compartirlo.
+ca: Totes les mesures en un PDF, per llegir-lo amb calma o compartir-lo.
+gl: Todas as medidas nun PDF, para lelo con calma ou compartilo.
+eu: Neurri guztiak PDF batean, lasai irakurtzeko edo partekatzeko.
+
+es: Descargar el programa (PDF)
+ca: Descarregar el programa (PDF)
+gl: Descargar o programa (PDF)
+eu: Deskargatu programa (PDF)
+
+es: PDF disponible próximamente
+ca: PDF disponible pròximament
+gl: PDF dispoñible proximamente
+eu: PDFa laster eskuragarri

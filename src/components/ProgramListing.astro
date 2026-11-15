@@ -4,6 +4,7 @@
 import Base from '../layouts/Base.astro';
 import MeasureCard from './MeasureCard.astro';
 import ProgramFilters from './ProgramFilters.astro';
+import ProgramDownload from './ProgramDownload.astro';
 import { withBase } from '../lib/url';
 import { HOME_NAME, LANGS, homePath } from '../lib/i18n';
 import {
@@ -84,4 +85,5 @@ const graph = {
       ))}
     </div>
   </section>
+  <ProgramDownload lang={lang} />
 </Base>
