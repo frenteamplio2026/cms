@@ -1,0 +1,295 @@
+---
+import Base from '../layouts/Base.astro';
+import { DONATE_URL, HOME_NAME, VOLUNTEER_URL, LANGS, homePath, participatePath, type Lang } from '../lib/i18n';
+import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
+
+interface Props {
+  lang: Lang;
+}
+
+// Las pestañas son anclas: #boletin, #donar y #voluntariado (la de por defecto). La Home enlaza a ellas.
+// Boletín lleva el formulario de Action Network incrustado; «Donar» lleva a Lunda y «Voluntariado», al formulario de voluntariado.
+const { lang } = Astro.props;
+const copy = {
+  es: {
+    title: 'Participa',
+    heading: 'Tan amplios que solo faltas tú',
+    lines: ['Ya lo han conseguido en Brasil, EEUU y Serbia.', 'Ahora, puedes conseguirlo aquí.'],
+    tabsLabel: 'Formas de participar',
+    tabs: { boletin: 'Mantenerme informado', donar: 'Donar', voluntariado: 'Hacerme voluntario/a' },
+    texts: {
+      boletin: ['Sin ruido y sin drama: te contamos lo que pasa en la campaña, dónde hay movilizaciones y cómo puedes sumarte. Déjanos tu correo y recibirás novedades, convocatorias y tareas concretas para pasar a la acción.'],
+      donar: ['No tenemos grandes fortunas detrás, solo gente como tú.', 'Cada aportación, grande o pequeña, paga carteles, actos y herramientas para plantar cara con fuerza. Con tu donación, esta campaña sigue siendo de la gente.'],
+      voluntariado: ['Reparte, llama, convence, organiza. Hay una tarea para ti, tengas una hora a la semana o toda la jornada.', 'El 29N necesitamos apoderados y apoderadas en los colegios electorales para que cada voto cuente. Apúntate y empezamos.'],
+    },
+    donate: 'Donar',
+    volunteer: 'Hazte voluntario/a y apoderado/a',
+  },
+  ca: {
+    title: 'Participa',
+    heading: 'Tan amplis que només hi faltes tu',
+    lines: ['Ja ho han aconseguit al Brasil, als EUA i a Sèrbia.', 'Ara, pots aconseguir-ho aquí.'],
+    tabsLabel: 'Maneres de participar',
+    tabs: { boletin: 'Mantenir-me informat', donar: 'Donar', voluntariado: 'Fer-me voluntari/ària' },
+    texts: {
+      boletin: ['Sense soroll i sense drama: t’expliquem què passa a la campanya, on hi ha mobilitzacions i com t’hi pots sumar. Deixa’ns el teu correu i rebràs novetats, convocatòries i tasques concretes per passar a l’acció.'],
+      donar: ['No tenim grans fortunes al darrere, només gent com tu.', 'Cada aportació, gran o petita, paga cartells, actes i eines per plantar cara amb força. Amb la teva donació, aquesta campanya continua sent de la gent.'],
+      voluntariado: ['Reparteix, truca, convenç, organitza. Hi ha una tasca per a tu, tant si tens una hora a la setmana com tota la jornada.', 'El 29N necessitem apoderats i apoderades als col·legis electorals perquè cada vot compti. Apunta-t’hi i comencem.'],
+    },
+    donate: 'Donar',
+    volunteer: 'Fes-te voluntari/a i apoderat/da',
+  },
+  gl: {
+    title: 'Participa',
+    heading: 'Tan amplos que só faltas ti',
+    lines: ['Xa o conseguiron no Brasil, nos EUA e en Serbia.', 'Agora, podes conseguilo aquí.'],
+    tabsLabel: 'Formas de participar',
+    tabs: { boletin: 'Manterme informado', donar: 'Doar', voluntariado: 'Facerme voluntario/a' },
+    texts: {
+      boletin: ['Sen ruído e sen drama: contámosche o que pasa na campaña, onde hai mobilizacións e como podes sumarte. Déixanos o teu correo e recibirás novidades, convocatorias e tarefas concretas para pasar á acción.'],
+      donar: ['Non temos grandes fortunas detrás, só xente coma ti.', 'Cada achega, grande ou pequena, paga carteis, actos e ferramentas para plantar cara con forza. Coa túa doazón, esta campaña segue sendo da xente.'],
+      voluntariado: ['Reparte, chama, convence, organiza. Hai unha tarefa para ti, teñas unha hora á semana ou toda a xornada.', 'O 29N necesitamos apoderados e apoderadas nos colexios electorais para que conte cada voto. Apúntate e comezamos.'],
+    },
+    donate: 'Doar',
+    volunteer: 'Faite voluntario/a e apoderado/a',
+  },
+  eu: {
+    title: 'Parte hartu',
+    heading: 'Hain zabalak, ezen zu bakarrik falta zara',
+    lines: ['Brasilen, AEBetan eta Serbian lortu dute dagoeneko.', 'Orain, zuk ere lor dezakezu hemen.'],
+    tabsLabel: 'Parte hartzeko moduak',
+    tabs: { boletin: 'Informatuta egon', donar: 'Dohaintza', voluntariado: 'Boluntario egin' },
+    texts: {
+      boletin: ['Zaratarik eta dramarik gabe: kanpainan zer gertatzen den, non dauden mobilizazioak eta nola batu zaitezkeen kontatuko dizugu. Utzi zure helbide elektronikoa eta berriak, deialdiak eta ekintzara pasatzeko zeregin zehatzak jasoko dituzu.'],
+      donar: ['Ez dugu fortuna handirik atzean, zu bezalako jendea baizik.', 'Ekarpen bakoitzak, handia edo txikia, kartelak, ekitaldiak eta indarrez aurre egiteko tresnak ordaintzen ditu. Zure dohaintzarekin, kanpaina hau jendearena izaten jarraitzen du.'],
+      voluntariado: ['Banatu, deitu, konbentzitu, antolatu. Bada zeregin bat zuretzat, astean ordubete edo egun osoa izan.', 'Azaroaren 29an ahalordedunak behar ditugu hauteslekuetan, boto bakoitzak balio dezan. Eman izena eta hasiko gara.'],
+    },
+    donate: 'Egin dohaintza',
+    volunteer: 'Egin zaitez boluntario eta ahalordedun',
+  },
+}[lang];
+const tabs = ['boletin', 'donar', 'voluntariado'] as const;
+const translations = Object.fromEntries(LANGS.map((language) => [language, participatePath(language)]));
+const formSlug = {
+  es: 'apoya-al-frente-amplio-para-las-elecciones-generales-del-29n',
+  ca: 'uneix-te-al-front-ampli-cat',
+  gl: 'unete-a-fronte-ampla-para-as-eleccions-xerais-do-29n',
+  eu: 'egin-bat-frente-ampliorekin-fronte-zabalarekin-azaroaren-29ko-hauteskunde-orokorretarako',
+}[lang];
+const formSrc = `https://actionnetwork.org/widgets/v6/form/${formSlug}?format=js&source=widget`;
+const description = copy.lines.join(' ');
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPage(participatePath(lang), { name: copy.title, description }, lang),
+    breadcrumbs([[HOME_NAME[lang], homePath(lang)], [copy.title, participatePath(lang)]]),
+    WEBSITE,
+    ORGANIZATION,
+  ],
+};
+---
+<Base title={copy.title} description={description} lang={lang} translations={translations} languageLinks={translations}>
+  <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
+  <link slot="head-start" rel="stylesheet" href="/css/style-embed-v3.css" />
+  <div class="participate">
+    <header class="participate-hero">
+      <div class="participate-hero-content">
+        <h1>{copy.heading}</h1>
+        <p>{copy.lines.map((line, index) => <>{index > 0 && <br />}{line}</>)}</p>
+      </div>
+    </header>
+    <nav class="participate-tabs" aria-label={copy.tabsLabel}>
+      {tabs.map((tab) => <a class={`participate-tab tab-${tab}`} href={`#${tab}`}>{copy.tabs[tab]}</a>)}
+    </nav>
+    <div class="participate-panels">
+      {tabs.map((tab) => (
+        <section class="participate-panel" id={tab} aria-label={copy.tabs[tab]}>
+          {copy.texts[tab].map((paragraph) => <p>{paragraph}</p>)}
+          {tab === 'donar' && <a class="participate-button" href={DONATE_URL}>{copy.donate}</a>}
+          {tab === 'voluntariado' && <a class="participate-button" href={VOLUNTEER_URL[lang]}>{copy.volunteer}</a>}
+        </section>
+      ))}
+    </div>
+    <section class="join" id="apuntate">
+      <div class="join-inner">
+        <script is:inline src={formSrc}></script>
+        <div id={`can-form-area-${formSlug}`} style="width: 100%"><!-- this div is the target for our HTML insertion --></div>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  // Marca la pestaña activa para los lectores de pantalla. Lo que se ve lo decide el CSS con :target.
+  const tabs = document.querySelectorAll<HTMLAnchorElement>('.participate-tab');
+  const markTab = () => {
+    const current = ['#boletin', '#donar', '#voluntariado'].includes(location.hash) ? location.hash : '#boletin';
+    tabs.forEach((tab) => {
+      if (tab.hash === current) tab.setAttribute('aria-current', 'true');
+      else tab.removeAttribute('aria-current');
+    });
+  };
+  markTab();
+  window.addEventListener('hashchange', markTab);
+</script>
+
+<style>
+  .participate {
+    --participate-column: 406px;
+  }
+
+  .participate-hero {
+    min-height: clamp(320px, 40vw, 455px);
+    display: grid;
+    place-items: center;
+    padding: clamp(40px, 6vw, 46px) 24px clamp(32px, 4vw, 44px);
+    background: linear-gradient(rgb(0 0 0 / 0.48), rgb(0 0 0 / 0.48)), url('/img/participa.png') center / cover;
+    color: var(--color-green);
+    text-align: center;
+  }
+
+  .participate-hero-content {
+    max-width: 982px;
+  }
+
+  .participate-hero h1 {
+    margin: 0 0 30px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: clamp(56px, 10vw, 144px);
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+  }
+
+  .participate-hero p {
+    margin: 0 auto;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .participate-hero *::selection {
+    background: var(--color-purple);
+  }
+  .participate-hero *::-moz-selection {
+    background: var(--color-purple);
+  }
+  .participate-hero *::-webkit-selection {
+    background: var(--color-purple);
+  }
+
+  .participate-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 17px;
+    margin: 30px auto 0;
+    padding: 0 16px;
+  }
+
+  .participate-tab {
+    padding: 10px 24px;
+    border: 1px solid var(--color-red);
+    color: var(--color-red);
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: clamp(20px, 5vw, 24px);
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+  }
+
+  .participate-tab:hover,
+  .participate:not(:has(.participate-panel:target)) .tab-boletin,
+  .participate:has(#boletin:target) .tab-boletin,
+  .participate:has(#donar:target) .tab-donar,
+  .participate:has(#voluntariado:target) .tab-voluntariado {
+    background: var(--color-red);
+    color: white;
+  }
+
+  .participate-panel {
+    display: none;
+    max-width: var(--participate-column);
+    margin: 36px auto 0;
+    padding: 0 16px;
+    box-sizing: content-box;
+    scroll-margin-top: calc(var(--header-height) + 110px);
+    text-align: center;
+  }
+
+  .participate-panel:target,
+  .participate-panels:not(:has(:target)) #boletin {
+    display: block;
+  }
+
+  .participate-panel p {
+    margin: 0;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: clamp(20px, 5vw, 24px);
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+  }
+
+  .participate-button,
+  .participate :global(#can_embed_form input[type=submit]) {
+    display: block !important;
+    width: 100% !important;
+    padding: 10px 24px !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: var(--color-red) !important;
+    color: white !important;
+    font-family: 'Marr Sans Condensed', sans-serif !important;
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    line-height: 1.2 !important;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase !important;
+  }
+
+  .participate-button {
+    margin: 32px 0 80px;
+  }
+
+  .participate:has(#donar:target) .join,
+  .participate:has(#voluntariado:target) .join {
+    display: none;
+  }
+
+  .participate .join {
+    padding: 38px 16px 80px;
+  }
+
+  .participate .join-inner {
+    max-width: var(--participate-column);
+    margin: 0 auto;
+  }
+
+  .participate :global(#can_embed_form h2) {
+    display: none !important;
+  }
+
+  .participate :global(#can_embed_form.can_float #form_col1),
+  .participate :global(#can_embed_form.can_float #form_col2) {
+    max-width: none !important;
+  }
+
+  .participate :global(#can_embed_form input[type=text]),
+  .participate :global(#can_embed_form input[type=tel]),
+  .participate :global(#can_embed_form input[type=email]) {
+    height: 53px !important;
+    padding: 10px 18px !important;
+    border: 1px solid var(--color-text) !important;
+    border-radius: 0 !important;
+    font-family: 'Marr Sans', sans-serif !important;
+    font-size: 18px !important;
+    letter-spacing: -0.02em;
+  }
+
+  .participate :global(#can_embed_form input::placeholder) {
+    color: rgb(0 0 0 / 0.5) !important;
+  }
+</style>

@@ -1,0 +1,13 @@
+---
+// JSON-LD de una página: sus nodos (WebPage, migas…) más el sitio y la coalición, que son
+// los mismos en todas (src/lib/organization.ts).
+import { ORGANIZATION, WEBSITE, jsonLd } from '../lib/organization';
+
+interface Props {
+  nodes: Record<string, unknown>[];
+}
+
+const { nodes } = Astro.props;
+const graph = { '@context': 'https://schema.org', '@graph': [...nodes, WEBSITE, ORGANIZATION] };
+---
+<script type="application/ld+json" set:html={jsonLd(graph)} />

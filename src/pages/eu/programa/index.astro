@@ -1,0 +1,7 @@
+---
+import ProgramListing from '../../../components/ProgramListing.astro';
+import { getListings } from '../../../lib/programa';
+
+const listings = await getListings('eu');
+---
+<ProgramListing listing={listings[0]} listings={listings} />

@@ -1,0 +1,132 @@
+---
+interface Props {
+  title: string;
+  imageLabel: string;
+  /** Pie de la foto, una línea por elemento. */
+  caption: string[];
+  /** Botón opcional bajo el titular. */
+  cta?: { label: string; href: string };
+}
+
+const { title, imageLabel, caption, cta } = Astro.props;
+---
+<section class="hero">
+  <div class="hero-wrap">
+    <div class="hero-text">
+      <h1>{title}</h1>
+      {cta && <p class="hero-cta"><a class="btn" href={cta.href}>{cta.label}</a></p>}
+    </div>
+    <div class="hero-image">
+      <div class="hero-photo">
+        <img src="/img/hero1.png" alt={imageLabel} width="900" height="812" />
+        <p class="hero-caption">{caption.map((line, index) => <>{index > 0 && <br />}{line}</>)}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    --color-hero-title: var(--color-green);
+    --color-hero-text: var(--color-text);
+    --color-hero-selection: var(--color-purple);
+    --color-hero-selection-text: var(--color-green);
+    background: var(--color-red);
+    color: var(--color-hero-text);
+  }
+
+  .hero-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: stretch;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: space-between;
+    justify-content: center;
+    padding: clamp(24px, 6vw, 80px) clamp(16px, 4.2vw, 56px);
+  }
+
+  .hero-text *::selection {
+    background: var(--color-hero-selection);
+  }
+  .hero-text *::-moz-selection {
+    background: var(--color-hero-selection);
+  }
+  .hero-text *::-webkit-selection {
+    background: var(--color-hero-selection);
+  }
+
+  .hero-cta {
+    margin: 24px 0 0;
+  }
+
+  .hero-text h1 {
+    color: var(--color-hero-title) !important;
+    font-size: clamp(60px, 10vw, 120px);
+  }
+
+  .hero-image {
+    min-height: clamp(420px, 50vw, 660px);
+    container-type: size;
+    display: grid;
+    align-items: end;
+    justify-items: center;
+  }
+
+  .hero-photo {
+    position: relative;
+    width: min(100%, calc(100cqh * 900 / 812));
+  }
+
+  .hero-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-caption {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-50%);
+    margin: 0;
+    font-family: "Marr Sans Condensed", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.1;
+    text-align: right;
+  }
+
+  @media (max-width: 680px) {
+    .hero-wrap {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+      min-height: max(240px, calc(100vw * 812 / 900));
+    }
+
+    /* En móvil la foto ocupa todo el ancho: el pie sube a la esquina de arriba, junto al pelo, para no tapar la camiseta. */
+    .hero-caption {
+      top: 6%;
+      right: 16px;
+      transform: none;
+      font-size: clamp(16px, 4.6vw, 24px);
+    }
+  }
+
+  @media (min-width: 1300px) {
+    .hero-text {
+      padding-left: 0;
+    }
+
+    .hero-text h1 {
+      font-size: 112px;
+    }
+  }
+</style>

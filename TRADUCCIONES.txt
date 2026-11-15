@@ -1,0 +1,541 @@
+TEXTOS VISIBLES DE LA WEB
+
+Formato: una unidad de texto por bloque, con las traducciones disponibles.
+Alcance: textos visibles de páginas y componentes. Se excluyen noticias, páginas legales, Tax the Rich, contenidos de src/content y textos no visibles (metadatos, alt y etiquetas solo accesibles).
+
+NAVEGACION
+
+es: Somos
+ca: Som
+gl: Somos
+eu: Gara
+
+es: Queremos
+ca: Volem
+gl: Queremos
+eu: Nahi dugu
+
+es: Participa
+ca: Participa
+gl: Participa
+eu: Parte hartu
+
+es: Hacemos
+ca: Fem
+gl: Facemos
+eu: Egiten dugu
+
+es: Hacer una donación
+ca: Fes una donació
+gl: Fai unha doazón
+eu: Egin dohaintza bat
+
+PORTADA - HERO
+
+es: Un voto como una casa
+ca: Un vot com una casa
+gl: Un voto coma unha casa
+eu: Etxe bat bezalako boto bat
+
+es: Participa en la campaña
+ca: Participa en la campanya
+gl: Participa na campaña
+eu: Parte hartu kanpainan
+
+es: Ada Colau, candidata del Frente Amplio
+ca: Ada Colau, candidata del Front Ampli
+gl: Ada Colau, candidata da Fronte Ampla
+eu: Ada Colau, Fronte Zabalaren hautagaia
+
+PORTADA - BANNER
+
+es: Juntarse para crecer.
+ca: Ajuntar-se per créixer.
+gl: Xuntarse para medrar.
+eu: Elkartu hazteko.
+
+es: Crecer para ganar.
+ca: Créixer per guanyar.
+gl: Medrar para gañar.
+eu: Hazi irabazteko.
+
+es: Ganar para vivir.
+ca: Guanyar per viure.
+gl: Gañar para vivir.
+eu: Irabazi bizitzeko.
+
+es: Quiénes forman parte del Frente Amplio
+ca: Qui forma part del Front Ampli
+gl: Quen forma parte da Fronte Ampla
+eu: Fronte Zabala osatzen dutenak
+
+PORTADA - PROGRAMA
+
+es: Un programa como una casa
+ca: Un programa com una casa
+gl: Un programa coma unha casa
+eu: Etxe bat bezalako programa bat
+
+es: Consulta todo el programa
+ca: Consulta tot el programa
+gl: Consulta todo o programa
+eu: Kontsultatu programa osoa
+
+PORTADA - CANDIDATURA
+
+es: Candidatura
+ca: Candidatura
+gl: Candidatura
+eu: Hautagaitza
+
+es: Un equipo para hacerlo posible
+ca: Un equip per fer-ho possible
+gl: Un equipo para facelo posible
+eu: Hori posible egiteko talde bat
+
+es: Ada Colau
+
+es: Candidata a la presidencia
+ca: Candidata a la presidència
+gl: Candidata á presidencia
+eu: Presidentetzarako hautagaia
+
+es: Emilio Delgado
+
+es: Cabeza de lista por Madrid
+ca: Cap de llista per Madrid
+gl: Cabeza de lista por Madrid
+eu: Madrilgo zerrendaburua
+
+es: Tesh Sidi
+
+es: Candidata por Madrid
+ca: Candidata per Madrid
+gl: Candidata por Madrid
+eu: Madrilgo hautagaia
+
+es: Ernest Urtasun
+
+es: Candidato por Barcelona
+ca: Candidat per Barcelona
+gl: Candidato por Barcelona
+eu: Bartzelonako hautagaia
+
+PORTADA - PARTICIPACION
+
+es: Participa
+ca: Participa
+gl: Participa
+eu: Parte hartu
+
+es: Ya somos amplios.
+ca: Ja som amplis.
+gl: Xa somos amplos.
+eu: Zabalak gara jada.
+
+es: Contigo, seremos
+ca: Amb tu, serem
+gl: Contigo, seremos
+eu: Zurekin,
+
+es: ENORMES.
+ca: ENORMES.
+gl: ENORMES.
+eu: ERRALDOIAK izango gara.
+
+es: Unirme
+ca: Unir-me
+gl: Unirme
+eu: Batu
+
+es: Donar
+ca: Donar
+gl: Doar
+eu: Dohaintza
+
+PARTICIPACION - PAGINA
+
+es: Tan amplios que solo faltas tú
+ca: Tan amplis que només hi faltes tu
+gl: Tan amplos que só faltas ti
+eu: Hain zabalak, ezen zu bakarrik falta zara
+
+es: Ya lo han conseguido en Brasil, EEUU y Serbia.
+ca: Ja ho han aconseguit al Brasil, als EUA i a Sèrbia.
+gl: Xa o conseguiron no Brasil, nos EUA e en Serbia.
+eu: Brasilen, AEBetan eta Serbian lortu dute dagoeneko.
+
+es: Ahora, puedes conseguirlo aquí.
+ca: Ara, pots aconseguir-ho aquí.
+gl: Agora, podes conseguilo aquí.
+eu: Orain, zuk ere lor dezakezu hemen.
+
+es: Mantenerme informado
+ca: Mantenir-me informat
+gl: Manterme informado
+eu: Informatuta egon
+
+es: Sin ruido y sin drama: te contamos lo que pasa en la campaña, dónde hay movilizaciones y cómo puedes sumarte. Déjanos tu correo y recibirás novedades, convocatorias y tareas concretas para pasar a la acción.
+ca: Sense soroll i sense drama: t’expliquem què passa a la campanya, on hi ha mobilitzacions i com t’hi pots sumar. Deixa’ns el teu correu i rebràs novetats, convocatòries i tasques concretes per passar a l’acció.
+gl: Sen ruído e sen drama: contámosche o que pasa na campaña, onde hai mobilizacións e como podes sumarte. Déixanos o teu correo e recibirás novidades, convocatorias e tarefas concretas para pasar á acción.
+eu: Zaratarik eta dramarik gabe: kanpainan zer gertatzen den, non dauden mobilizazioak eta nola batu zaitezkeen kontatuko dizugu. Utzi zure helbide elektronikoa eta berriak, deialdiak eta ekintzara pasatzeko zeregin zehatzak jasoko dituzu.
+
+es: No tenemos grandes fortunas detrás, solo gente como tú.
+ca: No tenim grans fortunes al darrere, només gent com tu.
+gl: Non temos grandes fortunas detrás, só xente coma ti.
+eu: Ez dugu fortuna handirik atzean, zu bezalako jendea baizik.
+
+es: Cada aportación, grande o pequeña, paga carteles, actos y herramientas para plantar cara con fuerza. Con tu donación, esta campaña sigue siendo de la gente.
+ca: Cada aportació, gran o petita, paga cartells, actes i eines per plantar cara amb força. Amb la teva donació, aquesta campanya continua sent de la gent.
+gl: Cada achega, grande ou pequena, paga carteis, actos e ferramentas para plantar cara con forza. Coa túa doazón, esta campaña segue sendo da xente.
+eu: Ekarpen bakoitzak, handia edo txikia, kartelak, ekitaldiak eta indarrez aurre egiteko tresnak ordaintzen ditu. Zure dohaintzarekin, kanpaina hau jendearena izaten jarraitzen du.
+
+es: Donar
+ca: Donar
+gl: Doar
+eu: Egin dohaintza
+
+QUIENES SOMOS
+
+es: Una fuerza extraordinaria
+ca: Una força extraordinària
+gl: Unha forza extraordinaria
+eu: Aparteko indarra
+
+es: Somos la mejor representación de la diversidad, la pluralidad y la fuerza de la mayoría de este país.
+ca: Som la millor representació de la diversitat, la pluralitat i la força de la majoria d’aquest país.
+gl: Somos a mellor representación da diversidade, da pluralidade e da forza da maioría deste país.
+eu: Herrialde honetako gehiengoaren aniztasunaren, pluraltasunaren eta indarraren ordezkaritzarik onena gara.
+
+es: El Frente Amplio es una coalición electoral de quince partidos que hemos decidido asumir el compromiso que exige este momento histórico, en el que la ola reaccionaria y la extrema derecha pretenden hacer retroceder nuestros derechos y conquistas sociales. Frente a quienes quieren devolvernos a un país en blanco y negro, unimos nuestras fuerzas para defender lo conquistado por las luchas históricas de los trabajadores y trabajadoras de nuestro país.
+ca: El Front Ampli és una coalició electoral de quinze partits que hem decidit assumir el compromís que exigeix aquest moment històric, en què l’onada reaccionària i l’extrema dreta pretenen fer retrocedir els nostres drets i conquestes socials. Davant dels qui volen retornar-nos a un país en blanc i negre, unim les nostres forces per defensar allò que han conquerit les lluites històriques dels treballadors i treballadores del nostre país.
+gl: A Fronte Ampla é unha coalición electoral de quince partidos que decidimos asumir o compromiso que esixe este momento histórico, no que a onda reaccionaria e a extrema dereita pretenden facer retroceder os nosos dereitos e conquistas sociais. Fronte a quen quere devolvernos a un país en branco e negro, unimos as nosas forzas para defender o conquistado polas loitas históricas dos traballadores e traballadoras do noso país.
+eu: Fronte Zabala hamabost alderdik osatutako hauteskunde-koalizioa da. Une historiko honek eskatzen duen konpromisoa hartzea erabaki dugu, olatu erreakzionarioak eta eskuin muturrak gure eskubideak eta gizarte-konkistak atzera eraman nahi dituzten honetan. Zuri-beltzeko herrialde batera itzularazi nahi gaituztenen aurrean, indarrak batu ditugu gure herrialdeko langileen borroka historikoek lortutakoa defendatzeko.
+
+es: Lo que proponemos es muy sencillo: que trabajar permita vivir bien, que tener una casa no sea un lujo y que los servicios públicos garanticen nuestro bienestar. Eso es lo que va a defender el Frente Amplio esta campaña y eso es lo que vamos a hacer a partir del 29N.
+ca: El que proposem és molt senzill: que treballar permeti viure bé, que tenir una casa no sigui un luxe i que els serveis públics garanteixin el nostre benestar. Això és el que defensarà el Front Ampli aquesta campanya i això és el que farem a partir del 29N.
+gl: O que propoñemos é moi sinxelo: que traballar permita vivir ben, que ter unha casa non sexa un luxo e que os servizos públicos garantan o noso benestar. Iso é o que vai defender a Fronte Ampla nesta campaña e iso é o que imos facer a partir do 29N.
+eu: Proposatzen duguna oso erraza da: lan egiteak ongi bizitzeko aukera ematea, etxebizitza bat izatea luxua ez izatea eta zerbitzu publikoek gure ongizatea bermatzea. Hori defendatuko du Fronte Zabalak kanpaina honetan, eta hori egingo dugu azaroaren 29tik aurrera.
+
+QUIENES SOMOS - EN TU PROVINCIA
+
+es: En tu provincia
+ca: A la teva província
+gl: Na túa provincia
+eu: Zure probintzian
+
+es: Congreso
+ca: Congrés
+gl: Congreso
+eu: Kongresua
+
+es: Senado
+ca: Senat
+gl: Senado
+eu: Senatua
+
+es: Suplentes
+ca: Suplents
+gl: Suplentes
+eu: Ordezkoak
+
+es: Próximamente publicaremos la candidatura de esta provincia.
+ca: Aviat publicarem la candidatura d’aquesta província.
+gl: Proximamente publicaremos a candidatura desta provincia.
+eu: Laster argitaratuko dugu probintzia honetako hautagaitza.
+
+es: En Andalucía · En Aragón · En Asturias · En Illes Balears · En Canarias · En Cantabria · En Castilla-La Mancha · En Castilla y León · En Catalunya · En el País Valencià · En Extremadura · En Galicia · En Madrid · En Murcia · En Navarra · En Euskadi · En La Rioja
+ca: A Andalusia · A l’Aragó · A Astúries · A les Illes Balears · A les Canàries · A Cantàbria · A Castella-la Manxa · A Castella i Lleó · A Catalunya · Al País Valencià · A Extremadura · A Galícia · A Madrid · A Múrcia · A Navarra · Al País Basc · A La Rioja
+gl: En Andalucía · En Aragón · En Asturias · Nas Illes Balears · En Canarias · En Cantabria · En Castela-A Mancha · En Castela e León · En Catalunya · No País Valencià · En Estremadura · En Galicia · En Madrid · En Murcia · En Navarra · En Euskadi · Na Rioxa
+eu: Andaluzian · Aragoin · Asturiasen · Balear Uharteetan · Kanarietan · Kantabrian · Gaztela-Mantxan · Gaztela eta Leonen · Katalunian · País Valencià-n · Extremaduran · Galizian · Madrilen · Murtzian · Nafarroan · Euskadin · Errioxan
+
+VOTO POR CORREO
+
+es: Elecciones generales · 29 de noviembre de 2026
+ca: Eleccions generals · 29 de novembre de 2026
+gl: Eleccións xerais · 29 de novembro de 2026
+eu: Hauteskunde orokorrak · 2026ko azaroaren 29a
+
+es: Si no estás en casa,
+ca: Si no ets a casa,
+gl: Se non estás na casa,
+eu: Etxean ez bazaude,
+
+es: vota por correo.
+ca: vota per correu.
+gl: vota por correo.
+eu: bozkatu posta bidez.
+
+es: Tres pasos y tres fechas para que tu voto a Frente Amplio llegue el 29N.
+ca: Tres passos i tres dates perquè el teu vot al Front Ampli arribi el 29N.
+gl: Tres pasos e tres datas para que o teu voto á Fronte Ampla chegue o 29N.
+eu: Hiru urrats eta hiru data, Fronte Zabalari emandako botoa azaroaren 29an iritsi dadin.
+
+es: Pídelo
+ca: Demana’l
+gl: Pídeo
+eu: Eskatu
+
+es: Hasta el jueves 19 de noviembre
+ca: Fins al dijous 19 de novembre
+gl: Ata o xoves 19 de novembro
+eu: Azaroaren 19ra arte, osteguna
+
+es: En cualquier oficina de Correos, en persona y con tu DNI original.
+ca: A qualsevol oficina de Correus, en persona i amb el teu DNI original.
+gl: En calquera oficina de Correos, en persoa e co teu DNI orixinal.
+eu: Correosen edozein bulegotan, aurrez aurre eta zure NAN originalarekin.
+
+es: O en correos.es, con DNI electrónico o certificado digital.
+ca: O a correos.es, amb DNI electrònic o certificat digital.
+gl: Ou en correos.es, con DNI electrónico ou certificado dixital.
+eu: Edo correos.es webgunean, NAN elektronikoarekin edo ziurtagiri digitalarekin.
+
+es: Indica la dirección donde quieres recibir la documentación.
+ca: Indica l’adreça on vols rebre la documentació.
+gl: Indica o enderezo onde queres recibir a documentación.
+eu: Adierazi zein helbidetan jaso nahi duzun dokumentazioa.
+
+es: ¿Una enfermedad o discapacidad te impide ir? Otra persona puede pedirlo por ti con certificado médico y poder notarial o consular.
+ca: Una malaltia o discapacitat t’impedeix anar-hi? Una altra persona el pot demanar per tu amb certificat mèdic i poder notarial o consular.
+gl: Unha enfermidade ou discapacidade impídeche ir? Outra persoa pode pedilo por ti con certificado médico e poder notarial ou consular.
+eu: Gaixotasun edo desgaitasun batek joatea eragozten dizu? Beste pertsona batek eska dezake zure izenean, ziurtagiri medikoarekin eta notario- edo kontsul-ahalordearekin.
+
+es: Recíbelo
+ca: Rep-lo
+gl: Recíbeo
+eu: Jaso
+
+es: A partir del lunes 9 de noviembre
+ca: A partir del dilluns 9 de novembre
+gl: A partir do luns 9 de novembro
+eu: Azaroaren 9tik aurrera, astelehena
+
+es: La Oficina del Censo Electoral te envía por correo certificado las papeletas y sobres del Congreso y del Senado, tu certificado de inscripción en el censo y el sobre dirigido a tu mesa.
+ca: L’Oficina del Cens Electoral t’envia per correu certificat les paperetes i els sobres del Congrés i del Senat, el teu certificat d’inscripció en el cens i el sobre adreçat a la teva mesa.
+gl: A Oficina do Censo Electoral envíache por correo certificado as papeletas e os sobres do Congreso e do Senado, o teu certificado de inscrición no censo e o sobre dirixido á túa mesa.
+eu: Hautesle Erroldaren Bulegoak posta ziurtatuz bidaltzen dizkizu Kongresuko eta Senatuko txartelak eta gutunazalak, erroldan inskribatuta zaudela egiaztatzen duen ziurtagiria eta zure mahaira zuzendutako gutunazala.
+
+es: Se entrega en mano: tendrás que identificarte.
+ca: Es lliura en mà: t’hauràs d’identificar.
+gl: Entrégase en man: terás que identificarte.
+eu: Eskuz ematen da: zure burua identifikatu beharko duzu.
+
+es: Si no estás en casa, te dejarán un aviso para recogerlo en tu oficina de Correos.
+ca: Si no ets a casa, et deixaran un avís per recollir-lo a la teva oficina de Correus.
+gl: Se non estás na casa, deixaranche un aviso para recollelo na túa oficina de Correos.
+eu: Etxean ez bazaude, abisu bat utziko dizute zure Correos bulegoan jasotzeko.
+
+es: Vota y envíalo
+ca: Vota i envia’l
+gl: Vota e envíao
+eu: Bozkatu eta bidali
+
+es: Hasta el miércoles 25 de noviembre
+ca: Fins al dimecres 25 de novembre
+gl: Ata o mércores 25 de novembro
+eu: Azaroaren 25era arte, asteazkena
+
+es: Congreso: mete la papeleta de Frente Amplio en su sobre de votación.
+ca: Congrés: posa la papereta del Front Ampli al seu sobre de votació.
+gl: Congreso: mete a papeleta da Fronte Ampla no seu sobre de votación.
+eu: Kongresua: sartu Fronte Zabalaren boto-txartela bere bozketa-gutunazalean.
+
+es: Senado: marca con una cruz a las candidatas y candidatos de Frente Amplio y mete la papeleta en su sobre.
+ca: Senat: marca amb una creu les candidates i candidats del Front Ampli i posa la papereta al seu sobre.
+gl: Senado: marca cunha cruz as candidatas e candidatos da Fronte Ampla e mete a papeleta no seu sobre.
+eu: Senatua: markatu gurutze batez Fronte Zabalaren hautagaiak eta sartu txartela bere gutunazalean.
+
+es: Mete los dos sobres de votación y el certificado en el sobre dirigido a la mesa, y ciérralo.
+ca: Posa els dos sobres de votació i el certificat al sobre adreçat a la mesa, i tanca’l.
+gl: Mete os dous sobres de votación e o certificado no sobre dirixido á mesa, e péchao.
+eu: Sartu bi bozketa-gutunazalak eta ziurtagiria mahaira zuzendutako gutunazalean, eta itxi.
+
+es: Llévalo a Correos y envíalo por certificado. Es gratis.
+ca: Porta’l a Correus i envia’l per correu certificat. És gratuït.
+gl: Lévao a Correos e envíao por correo certificado. É gratis.
+eu: Eraman Correosera eta bidali posta ziurtatuz. Doakoa da.
+
+es: Antes de pedirlo y de enviarlo, ten en cuenta
+ca: Abans de demanar-lo i d’enviar-lo, tingues en compte
+gl: Antes de pedilo e de envialo, ten en conta
+eu: Eskatu eta bidali aurretik, kontuan izan
+
+es: Si lo pides, ya no podrás votar en tu mesa el 29 de noviembre, aunque luego cambies de planes.
+ca: Si el demanes, ja no podràs votar a la teva mesa el 29 de novembre, encara que després canviïs de plans.
+gl: Se o pides, xa non poderás votar na túa mesa o 29 de novembro, aínda que despois cambies de plans.
+eu: Eskatzen baduzu, ezin izango duzu zure mahaian bozkatu azaroaren 29an, gero planak aldatu arren.
+
+es: No metas el DNI ni ningún otro documento en el sobre de votación: el voto sería nulo.
+ca: No hi posis el DNI ni cap altre document al sobre de votació: el vot seria nul.
+gl: Non metas o DNI nin ningún outro documento no sobre de votación: o voto sería nulo.
+eu: Ez sartu NANa ezta beste agiririk ere bozketa-gutunazalean: botoa baliogabea izango litzateke.
+
+es: ¿No puedes ir tú a Correos a enviarlo? Autoriza a otra persona con el modelo de Correos. Llevará la autorización, una fotocopia de tu DNI y su propio documento.
+ca: No pots anar tu a Correus a enviar-lo? Autoritza una altra persona amb el model de Correus. Portarà l’autorització, una fotocòpia del teu DNI i el seu propi document.
+gl: Non podes ir ti a Correos envialo? Autoriza outra persoa co modelo de Correos. Levará a autorización, unha fotocopia do teu DNI e o seu propio documento.
+eu: Ezin zara zu joan Correosera bidaltzera? Baimendu beste pertsona bat Correosen ereduarekin. Baimena, zure NANaren fotokopia eta bere agiria eramango ditu.
+
+es: El 29N, vota Frente Amplio.
+ca: El 29N, vota Front Ampli.
+gl: O 29N, vota Fronte Ampla.
+eu: Azaroaren 29an, bozkatu Fronte Zabala.
+
+es: Plazos oficiales. Más información en correos.es y en la Oficina del Censo Electoral.
+ca: Terminis oficials. Més informació a correos.es i a l’Oficina del Cens Electoral.
+gl: Prazos oficiais. Máis información en correos.es e na Oficina do Censo Electoral.
+eu: Epe ofizialak. Informazio gehiago: correos.es eta Hautesle Erroldaren Bulegoa.
+
+PROGRAMA - INTERFAZ
+
+es: Un programa de andar por casa
+ca: Un programa d’estar per casa
+gl: Un programa de andar pola casa
+eu: Etxean ibiltzeko programa bat
+
+es: Un programa para recuperar el derecho al futuro
+ca: Un programa per recuperar el dret al futur
+gl: Un programa para recuperar o dereito ao futuro
+eu: Etorkizunerako eskubidea berreskuratzeko programa bat
+
+es: Principales medidas
+ca: Mesures principals
+gl: Medidas principais
+eu: Neurri nagusiak
+
+es: Todas las medidas
+ca: Totes les mesures
+gl: Todas as medidas
+eu: Neurri guztiak
+
+es: Todas
+ca: Totes
+gl: Todas
+eu: Guztiak
+
+es: Medidas
+ca: Mesures
+gl: Medidas
+eu: Neurriak
+
+es: Medidas por tema
+ca: Mesures per tema
+gl: Medidas por tema
+eu: Neurriak gaika
+
+es: ← Todo el programa
+ca: ← Tot el programa
+gl: ← Todo o programa
+eu: ← Programa osoa
+
+es: Preguntas y respuestas
+ca: Preguntes i respostes
+gl: Preguntas e respostas
+eu: Galderak eta erantzunak
+
+es: Vivienda
+ca: Habitatge
+gl: Vivenda
+eu: Etxebizitza
+
+es: Cambio climático
+ca: Canvi climàtic
+gl: Cambio climático
+eu: Klima-aldaketa
+
+es: Sanidad
+ca: Sanitat
+gl: Sanidade
+eu: Osasuna
+
+es: Impuestos
+ca: Impostos
+gl: Impostos
+eu: Zergak
+
+es: Trabajo
+ca: Treball
+gl: Traballo
+eu: Lana
+
+es: Exterior
+ca: Exterior
+gl: Exterior
+eu: Kanpo-politika
+
+es: Todavía no hay medidas publicadas.
+ca: Encara no hi ha mesures publicades.
+gl: Aínda non hai medidas publicadas.
+eu: Oraindik ez dago neurririk argitaratuta.
+
+PAGINAS DE GRACIAS
+
+es: ¡Gracias!
+ca: Gràcies!
+gl: Grazas!
+eu: Eskerrik asko!
+
+es: El resultado del Frente Amplio es clave y si nos movemos la victoria es posible. Comienza colaborando con 3 sencillas acciones:
+ca: El resultat del Front Ampli és clau i, si ens mobilitzem, la victòria és possible. Comença a col·laborar amb 3 accions ben senzilles:
+gl: O resultado da Fronte Ampla é clave e, se nos mobilizamos, a vitoria é posible. Comeza a colaborar con 3 accións moi sinxelas:
+eu: Frente Amplio – Fronte Zabalaren emaitza erabakigarria izango da, eta mugitzen bagara, garaipena posible da! Hasi kanpainan parte hartzen hiru urrats erraz hauekin:
+
+es: Únete al canal Frenteamplistas en WhatsApp y 🔔 activa las notificaciones:
+ca: Uneix-te al canal Frenteamplistas de WhatsApp i 🔔 activa les notificacions:
+gl: Únete á canle Frenteamplistas de WhatsApp e 🔔 activa as notificacións:
+eu: Egin bat WhatsAppeko Frenteamplistas kanalarekin eta 🔔 aktibatu jakinarazpenak:
+
+es: Únete al canal Frenteamplistas
+ca: Uneix-te al canal Frenteamplistas
+gl: Únete á canle Frenteamplistas
+eu: Egin bat Frenteamplistas kanalarekin
+
+es: Haz una donación y contribuye con la campaña:
+ca: Fes una donació i contribueix a la campanya:
+gl: Fai unha doazón e contribúe á campaña:
+eu: Egin dohaintza bat eta lagundu kanpaina aurrera eramaten:
+
+es: Contribuir con una donación
+ca: Col·labora amb una donació
+gl: Colabora cunha doazón
+eu: Egin dohaintza bat
+
+es: Sigue las redes sociales:
+ca: Segueix-nos a les xarxes socials:
+gl: Síguenos nas redes sociais:
+eu: Jarraitu gure sare sozialetako kontuak:
+
+es: Volver al inicio
+ca: Tornar a l'inici
+gl: Volver ao inicio
+eu: Itzuli hasierara
+
+PAGINA DE ERROR (SOLO DISPONIBLE EN ESPANOL)
+
+es: Página no encontrada
+
+es: La página que buscas no existe o ha cambiado de dirección.
+
+es: Ir al inicio
+
+PROGRAMA - DESCARGA EN PDF
+
+es: Llévate el programa
+ca: Emporta’t el programa
+gl: Leva o programa
+eu: Eraman programa
+
+es: Todas las medidas en un PDF, para leerlo con calma o compartirlo.
+ca: Totes les mesures en un PDF, per llegir-lo amb calma o compartir-lo.
+gl: Todas as medidas nun PDF, para lelo con calma ou compartilo.
+eu: Neurri guztiak PDF batean, lasai irakurtzeko edo partekatzeko.
+
+es: Descargar el programa (PDF)
+ca: Descarregar el programa (PDF)
+gl: Descargar o programa (PDF)
+eu: Deskargatu programa (PDF)
+
+es: PDF disponible próximamente
+ca: PDF disponible pròximament
+gl: PDF dispoñible proximamente
+eu: PDFa laster eskuragarri

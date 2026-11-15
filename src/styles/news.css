@@ -3,10 +3,10 @@
 :root {
   --color-nav-border: #e4e4e7;
   --color-news-meta: var(--color-muted);
-  --color-news-link: var(--color-primary);
-  --color-news-quote: var(--color-primary);
-  --color-category-press-release: var(--color-secondary);
-  --color-category-statement: var(--color-terciary);
+  --color-news-link: var(--color-red);
+  --color-news-quote: var(--color-red);
+  --color-category-press-release: var(--color-green);
+  --color-category-statement: var(--color-purple);
 }
 
 /** News **/
@@ -14,7 +14,7 @@
 .news-shell {
   width: min(100% - 32px, 960px);
   margin: 0 auto;
-  padding: clamp(32px, 6vw, 64px) 0 clamp(48px, 8vw, 96px);
+  padding: clamp(32px, 6vw, 64px) 0 0;
 }
 
 .news-shell-wide {
@@ -97,7 +97,7 @@
 
 .news-body p,
 .news-body li {
-  font-size: clamp(17px, 2vw, 20px);
+  font-size: clamp(19px, 2vw, 20px);
   line-height: 1.65;
 }
 
@@ -163,13 +163,6 @@
 
 .news-back {
   color: var(--color-news-link);
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.news-back:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 /* Listado y parrilla */
@@ -182,14 +175,16 @@
   margin-bottom: 12px;
 }
 
+@media (min-width: 768px) {
+  .news-list-head {
+    text-align: center;
+  }
+}
+
 .news-list-head p {
   margin: 0;
   color: var(--color-news-meta);
 }
-
-
-
-
 
 .news-grid {
   display: grid;
@@ -224,24 +219,12 @@
   line-height: 1.2;
 }
 
-.news-card h2 a,
-.news-card h3 a {
-  text-decoration: none;
-}
-
 /* Toda la tarjeta es clicable */
 .news-card h2 a::after,
 .news-card h3 a::after {
   content: "";
   position: absolute;
   inset: 0;
-}
-
-.news-card:hover h2 a,
-.news-card:hover h3 a,
-.news-card a:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .news-card-date {
@@ -254,7 +237,9 @@
 /* Sección de noticias de la Home */
 
 .news-home h2 {
-  margin: 0 0 32px;
+  margin: 0 0 0.6em;
+  text-align: center;
+  font-size: clamp(40px, 7vw, 88px);
 }
 
 .news-home-more {

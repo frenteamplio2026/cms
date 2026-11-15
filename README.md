@@ -2,9 +2,11 @@
 
 Astro (Vue) + Decap CMS + GitHub Actions/Pages.
 
-- `public/`: web estática original (copiada de `frenteamplio-web`) servida tal cual.
+- `src/pages/` y `src/components/`: portadas en los cuatro idiomas, páginas legales y de agradecimiento.
+- `public/`: ficheros estáticos servidos tal cual (CSS, fuentes, imágenes, `llms.txt`, `robots.txt`, `/admin/`).
 - `src/content/noticias/*.md`: noticias (título, resumen, fecha, imagen opcional, contenido).
-- `/noticias/`: listado y detalle. `/admin/`: Decap CMS (login con GitHub).
+- `src/content/medidas/<idioma>/*.md`: medidas del programa, una carpeta por idioma (`es`, `ca`, `gl`, `eu`) con el mismo nombre de fichero. Ver `docs/plan-programa.md` y `docs/plan-programa-idiomas.md`.
+- `/noticias/`: listado y detalle. `/programa/` (y `/cat/`, `/gal/`, `/eu/programa/`): medidas por categoría. `/admin/`: Decap CMS (login con GitHub).
 - Cada guardado en Decap hace un commit a `main` y `.github/workflows/deploy.yml` construye y despliega.
 
 ## Puesta en marcha
@@ -63,16 +65,29 @@ Cómo salen solas, gastando minutos de Actions solo mientras hay algo programado
 - Todo con el `GITHUB_TOKEN` (`actions: write`), sin tokens ni servicios externos. En Actions se ve si están
   activos (un workflow desactivado aparece como *disabled*).
 
+## Traducir medidas en /admin
+
+Una medida se publica en un idioma cuando tiene título, resumen y texto en ese idioma. La categoría,
+«Principal», el orden y la imagen se ponen una vez, en castellano, y valen para todos.
+
+Decap enseña dos paneles. El de la derecha es o el otro idioma o la vista previa:
+
+- **Traducir** (botón de la página, «Toggle i18n»): castellano a la izquierda e idioma de destino a la derecha.
+  «Fill in from another locale» copia el texto de otro idioma para traducir encima.
+- **Revisar** (botón del ojo, «Toggle preview»): en la columna izquierda, elegir el idioma en «Writing in …».
+  La vista previa muestra ese idioma, con su URL, y se actualiza mientras se escribe.
+
+Para traducir a varios idiomas: elegir uno, traducir, revisar, guardar y pasar al siguiente.
+
 ## SEO e IA
 
 - **Datos estructurados (JSON-LD):** la coalición y el sitio (`WebSite`) están en `src/lib/organization.ts`, junto con
-  `webPage()` y `breadcrumbs()`, que usan la portada en castellano, el listado y las noticias. Las páginas estáticas
-  (portadas de `public/cat/`, `public/gal/` y `public/eu/`, `legal.html`, `privacidad.html` y `cookies.html`) llevan
-  una copia: si cambia uno, hay que cambiarlos todos. `npm run build` termina con `scripts/comprobar-jsonld.mjs`,
-  que falla si en alguna página indexable falta la coalición o el sitio, no coinciden con los de la portada o hay
-  un `@id` al que se hace referencia sin definirlo. El lema y la descripción van en los cuatro idiomas, cada uno con
-  su `@language`, para que la coalición sea la misma en todas las páginas. En privacidad y cookies, `dateModified`
-  es la fecha de actualización que dice el texto: si cambia el texto, hay que cambiarla.
+  `webPage()`, `homePage()` y `breadcrumbs()`. Las portadas y las páginas legales los pintan con
+  `src/components/JsonLd.astro`; las noticias, el listado y `/taxtherich/` montan su propio `@graph`. Una página
+  indexable nueva tiene que llevarlos también. `npm run build` termina con `scripts/comprobar-jsonld.mjs`, que falla
+  si en alguna página indexable falta la coalición o el sitio, no coinciden con los de la portada o hay un `@id` al que
+  se hace referencia sin definirlo. El lema es el titular de cada portada, en su idioma. En privacidad y cookies,
+  `dateModified` es la fecha de actualización que dice el texto: si cambia el texto, hay que cambiarla.
 - **`public/llms.txt`:** escrito a mano. Si cambian los partidos, las redes o las páginas principales, hay que
   cambiarlo también, igual que `sameAs` en el JSON-LD.
 - **RSS:** `/feed.xml` (`src/pages/feed.xml.ts`), con las mismas noticias que el listado.
@@ -85,7 +100,21 @@ Cómo salen solas, gastando minutos de Actions solo mientras hay algo programado
 
 ## Desarrollo
 
+Con Node 24 (`nvm use`):
+
 ```
 npm install
 npm run dev
 ```
+
+### Probar /admin en local
+
+El login de Turbo no funciona en `localhost` y, aunque funcionara, guardaría en `main`. Para probar contra los
+ficheros de tu copia del repo, sin login ni commits:
+
+1. En `public/admin/config.yml`, **sin commitearlo**: cambiar `name: turbo-github` por `name: proxy`,
+   añadir debajo `proxy_url: http://localhost:8081/api/v1` y quitar la línea `turbo_site_id`.
+   `local_backend: true` no sirve: el backend de Turbo no lo tiene en cuenta.
+2. En dos terminales: `npx decap-server` y `npm run dev`.
+3. Abrir `http://localhost:4321/admin/index.html` (en desarrollo, `/admin/` sin `index.html` da 404) y pulsar «Iniciar sesión».
+4. Al terminar, `git checkout public/admin/config.yml` si no hay más cambios en él, o deshacer esas líneas a mano.

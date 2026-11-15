@@ -1,6 +1,6 @@
 // Tras el build, en cada página indexable de dist/ (las que no llevan noindex):
 // - la coalición y el sitio (WebSite) están en su JSON-LD e idénticos a los de la portada
-//   (src/lib/organization.ts y sus copias en el HTML estático de public/). Ver README.
+//   (salen de src/lib/organization.ts, con src/components/JsonLd.astro). Ver README.
 // - todo @id al que se hace referencia está definido en la propia página.
 //
 //   node scripts/comprobar-jsonld.mjs [dist]

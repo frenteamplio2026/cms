@@ -1,6 +1,6 @@
-// Datos de la coalición y del sitio para el JSON-LD. Las páginas estáticas de public/ (portadas de
-// cat/, gal/ y eu/, aviso legal, privacidad y cookies) llevan una copia: si cambia aquí, hay que
-// cambiarla allí (scripts/comprobar-jsonld.mjs lo comprueba).
+// Datos de la coalición y del sitio para el JSON-LD de todas las páginas indexables, que los pintan
+// con src/components/JsonLd.astro. Tras el build, scripts/comprobar-jsonld.mjs comprueba que no
+// falten en ninguna.
 export const SITE = 'https://frenteamplio.info/';
 export const ORGANIZATION_ID = `${SITE}#organization`;
 export const WEBSITE_ID = `${SITE}#website`;
@@ -28,10 +28,10 @@ export const ORGANIZATION = {
   }),
   // El lema, como en el h1 de cada portada.
   slogan: inLanguages({
-    es: 'Es la hora del Frente Amplio',
-    ca: "És l'hora del Front Ampli",
-    gl: 'É a hora da Fronte Ampla',
-    eu: 'Fronte Zabalaren garaia da',
+    es: 'Un voto como una casa',
+    ca: 'Un vot com una casa',
+    gl: 'Un voto coma unha casa',
+    eu: 'Etxe bat bezalako boto bat',
   }),
   url: SITE,
   logo: `${SITE}favicon/web-app-manifest-512x512.png`,
@@ -70,18 +70,34 @@ export const WEBSITE = {
   inLanguage: ['es', 'ca', 'gl', 'eu'],
 };
 
-/** Página en castellano dentro del sitio, sobre la coalición, con sus migas (ver breadcrumbs). */
-export function webPage(path: string, fields: Record<string, unknown>) {
+/** Página dentro del sitio (en castellano si no se dice otro idioma), sobre la coalición, con sus migas (ver breadcrumbs). */
+export function webPage(path: string, fields: Record<string, unknown>, lang = 'es') {
   const url = new URL(path, SITE).href;
   return {
     '@type': 'WebPage',
     '@id': `${url}#webpage`,
     url,
-    inLanguage: 'es',
+    inLanguage: lang,
     isPartOf: { '@id': WEBSITE_ID },
     about: { '@id': ORGANIZATION_ID },
     breadcrumb: { '@id': `${url}#breadcrumb` },
     ...fields,
+  };
+}
+
+/** Portada de un idioma: sin migas, con la imagen para redes como imagen principal. */
+export function homePage(path: string, lang: string, name: string, description: string) {
+  const url = new URL(path, SITE).href;
+  return {
+    '@type': 'WebPage',
+    '@id': `${url}#webpage`,
+    url,
+    name,
+    description,
+    inLanguage: lang,
+    isPartOf: { '@id': WEBSITE_ID },
+    about: { '@id': ORGANIZATION_ID },
+    primaryImageOfPage: `${SITE}img/og.jpg`,
   };
 }
 
