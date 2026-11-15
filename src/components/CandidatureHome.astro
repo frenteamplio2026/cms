@@ -8,28 +8,28 @@ const copy = {
   es: {
     subtitle: 'Candidatura',
     title: 'Un equipo para hacerlo posible',
-    roles: ['Candidata a la presidencia', 'Cabeza de lista por Madrid', 'Candidata por Madrid', 'Candidato por Barcelona'],
+    roles: ['Candidata a la presidencia', 'Candidata por Movimiento Sumar', 'Candidato por Izquierda Unida', 'Candidato por Barcelona'],
   },
   ca: {
     subtitle: 'Candidatura',
     title: 'Un equip per fer-ho possible',
-    roles: ['Candidata a la presidència', 'Cap de llista per Madrid', 'Candidata per Madrid', 'Candidat per Barcelona'],
+    roles: ['Candidata a la presidència', 'Candidata per Movimiento Sumar', 'Candidat per Izquierda Unida', 'Candidat per Barcelona'],
   },
   gl: {
     subtitle: 'Candidatura',
     title: 'Un equipo para facelo posible',
-    roles: ['Candidata á presidencia', 'Cabeza de lista por Madrid', 'Candidata por Madrid', 'Candidato por Barcelona'],
+    roles: ['Candidata á presidencia', 'Candidata por Movimiento Sumar', 'Candidato por Izquierda Unida', 'Candidato por Barcelona'],
   },
   eu: {
     subtitle: 'Hautagaitza',
     title: 'Hori posible egiteko talde bat',
-    roles: ['Presidentetzarako hautagaia', 'Madrilgo zerrendaburua', 'Madrilgo hautagaia', 'Bartzelonako hautagaia'],
+    roles: ['Presidentetzarako hautagaia', 'Movimiento Sumarren hautagaia', 'Izquierda Unidaren hautagaia', 'Bartzelonako hautagaia'],
   },
 }[lang];
 const candidates = [
   { name: 'Ada', surname: 'Colau', role: copy.roles[0], image: '/img/candidates/ada.png' },
-  { name: 'Emilio', surname: 'Delgado', role: copy.roles[1], image: '/img/candidates/emilio.png' },
-  { name: 'Tesh', surname: 'Sidi', role: copy.roles[2], image: '/img/candidates/tesh.png' },
+  { name: 'Verónica', surname: 'Martínez Barbero', role: copy.roles[1], image: '/img/candidates/veronica.png' },
+  { name: 'Toni', surname: 'Valero', role: copy.roles[2], image: '/img/candidates/toni.png' },
   { name: 'Ernest', surname: 'Urtasun', role: copy.roles[3], image: '/img/candidates/ernest.png' },
 ];
 ---
@@ -44,7 +44,7 @@ const candidates = [
           <div class="candidature-card-texts">
             <h3>
               <span>{c.name}</span>
-              <span>{c.surname}</span>
+              {c.surname.split(' ').map((part) => <span>{part}</span>)}
             </h3>
             <h4>{c.role}</h4>
           </div>
@@ -129,7 +129,17 @@ const candidates = [
     outline: none;
   }
 
+  /* Las fotos tienen ropa clara: un degradado oscuro abajo para que se lea el nombre. La de Ada ya tiene fondo rojo. */
+  .candidature-card:not(:first-child)::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgb(0 0 0 / 0.6), rgb(0 0 0 / 0) 55%);
+    pointer-events: none;
+  }
+
   .candidature-card-texts {
+    position: relative;
     display: flex;
     justify-content: space-between;
     width: 100%;
