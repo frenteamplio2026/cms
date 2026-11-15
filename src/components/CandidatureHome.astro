@@ -8,29 +8,29 @@ const copy = {
   es: {
     subtitle: 'Candidatura',
     title: 'Un equipo para hacerlo posible',
-    roles: ['Candidata a la presidencia', 'Candidata por Movimiento Sumar', 'Candidato por Izquierda Unida', 'Candidato por Barcelona'],
+    roles: ['Candidata a la presidencia', 'Cabeza de lista por Madrid', 'Candidato tercero por Madrid', 'Candidata cuarta por Madrid'],
   },
   ca: {
     subtitle: 'Candidatura',
     title: 'Un equip per fer-ho possible',
-    roles: ['Candidata a la presidència', 'Candidata per Movimiento Sumar', 'Candidat per Izquierda Unida', 'Candidat per Barcelona'],
+    roles: ['Candidata a la presidència', 'Cap de llista per Madrid', 'Candidat tercer per Madrid', 'Candidata quarta per Madrid'],
   },
   gl: {
     subtitle: 'Candidatura',
     title: 'Un equipo para facelo posible',
-    roles: ['Candidata á presidencia', 'Candidata por Movimiento Sumar', 'Candidato por Izquierda Unida', 'Candidato por Barcelona'],
+    roles: ['Candidata á presidencia', 'Cabeza de lista por Madrid', 'Candidato terceiro por Madrid', 'Candidata cuarta por Madrid'],
   },
   eu: {
     subtitle: 'Hautagaitza',
     title: 'Hori posible egiteko talde bat',
-    roles: ['Presidentetzarako hautagaia', 'Movimiento Sumarren hautagaia', 'Izquierda Unidaren hautagaia', 'Bartzelonako hautagaia'],
+    roles: ['Presidentetzarako hautagaia', 'Madrilgo zerrendaburua', 'Madrilgo hirugarren hautagaia', 'Madrilgo laugarren hautagaia'],
   },
 }[lang];
 const candidates = [
   { name: 'Ada', surname: 'Colau', role: copy.roles[0], image: '/img/candidates/ada.png' },
-  { name: 'Verónica', surname: 'Martínez', role: copy.roles[1], image: '/img/candidates/veronica.png' },
+  { name: 'Emilio', surname: 'Delgado', role: copy.roles[1], image: '/img/candidates/emilio.png' },
   { name: 'Toni', surname: 'Valero', role: copy.roles[2], image: '/img/candidates/toni.png' },
-  { name: 'Ernest', surname: 'Urtasun', role: copy.roles[3], image: '/img/candidates/ernest.png' },
+  { name: 'Verónica', surname: 'Martínez', role: copy.roles[3], image: '/img/candidates/veronica.png' },
 ];
 ---
 
@@ -85,7 +85,7 @@ const candidates = [
 
   .candidature-grid {
     display: grid;
-    grid-template-columns: 2.5fr 1fr 1fr 1fr;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
     gap: 16px;
     transition: grid-template-columns 300ms ease;
   }
@@ -97,17 +97,17 @@ const candidates = [
 
   .candidature-grid:has(.candidature-card:nth-child(2):hover),
   .candidature-grid:has(.candidature-card:nth-child(2):focus) {
-    grid-template-columns: 1fr 2.5fr 1fr 1fr;
+    grid-template-columns: 1fr 2fr 1fr 1fr;
   }
 
   .candidature-grid:has(.candidature-card:nth-child(3):hover),
   .candidature-grid:has(.candidature-card:nth-child(3):focus) {
-    grid-template-columns: 1fr 1fr 2.5fr 1fr;
+    grid-template-columns: 1fr 1fr 2fr 1fr;
   }
 
   .candidature-grid:has(.candidature-card:nth-child(4):hover),
   .candidature-grid:has(.candidature-card:nth-child(4):focus) {
-    grid-template-columns: 1fr 1fr 1fr 2.5fr;
+    grid-template-columns: 1fr 1fr 1fr 2fr;
   }
 
   .candidature-card {
