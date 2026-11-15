@@ -10,6 +10,7 @@ interface Props {
   /** Título más corto para la pestaña y los buscadores; en redes sale siempre title. */
   searchTitle?: string;
   description?: string;
+  canonical?: string;
   /** Imagen para redes (ruta o URL), de 1200×630. Por defecto, la del idioma. */
   image?: string;
   type?: 'website' | 'article';
@@ -24,13 +25,13 @@ interface Props {
   noindex?: boolean;
 }
 const {
-  title, searchTitle, description = 'Frente Amplio', image, type = 'website', published, modified,
+  title, searchTitle, description = 'Frente Amplio', canonical, image, type = 'website', published, modified,
   lang = DEFAULT_LANG, translations = {}, languageLinks, noindex = false,
 } = Astro.props;
 const alternates = LANGS.filter((l) => translations[l]).map((l) => [l, new URL(withBase(translations[l]!), Astro.site).href]);
 const xDefault = translations[DEFAULT_LANG] && new URL(withBase(translations[DEFAULT_LANG]!), Astro.site).href;
 const fullTitle = `${searchTitle ?? title} – Frente Amplio`;
-const url = new URL(Astro.url.pathname, Astro.site).href;
+const url = new URL(canonical ? withBase(canonical) : Astro.url.pathname, Astro.site).href;
 const ogImage = new URL(withBase(image ?? OG_IMAGE[lang]), Astro.site).href;
 ---
 <!doctype html>

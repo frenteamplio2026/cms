@@ -340,7 +340,7 @@ export interface Listing {
 const listingsCache = new Map<Lang, Promise<Listing[]>>();
 
 /**
- * Los listados de un idioma, en el orden de la barra. /programa/ lleva a «Todas».
+ * Los listados de un idioma, en el orden de la barra. /programa/ muestra «Todas».
  * Una categoría sin medidas en ese idioma no tiene página.
  */
 export function getListings(lang: Lang): Promise<Listing[]> {

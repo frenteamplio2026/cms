@@ -1,7 +1,7 @@
 ---
+import ProgramListing from '../../components/ProgramListing.astro';
 import { getListings } from '../../lib/programa';
-import { withBase } from '../../lib/url';
 
 const listings = await getListings('es');
-return Astro.redirect(withBase(listings[0].path));
 ---
+<ProgramListing listing={listings[0]} listings={listings} />
