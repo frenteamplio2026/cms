@@ -13,6 +13,20 @@
 <body>
   <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
   <script>
+    function hideLocaleCopy() {
+      if (!location.hash.startsWith('#/collections/medidas/')) return;
+      for (const button of document.querySelectorAll('[role="button"]')) {
+        if (button.textContent.trim() === 'Fill in from another locale') {
+          const dropdown = button.parentElement?.parentElement?.parentElement;
+          if (dropdown) dropdown.hidden = true;
+        }
+      }
+    }
+
+    new MutationObserver(hideLocaleCopy).observe(document.body, { childList: true, subtree: true });
+    window.addEventListener('hashchange', hideLocaleCopy);
+    hideLocaleCopy();
+
     const STOPWORDS = new Set(('a al ante bajo con contra de del desde durante e el en entre es ha han hacia hasta ' +
       'la las le les lo los mas o para pero por que se segun sin sobre su sus tras u un una unas unos y ya').split(' '));
     const MAX_WORDS = 10;
