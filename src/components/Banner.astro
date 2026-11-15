@@ -67,7 +67,7 @@ const copy = {
     </h2>
     <a class="btn" href={aboutPath(lang)}>{copy.link}</a>
   </div>
-  <Marquee class="logo-marquee" label={copy.parties}>
+  <Marquee class="logo-marquee" label={copy.parties} speed={30}>
     {parties.map(({ src, alt }) => (
       <li><img src={src} alt={alt} height="50" loading="lazy" decoding="async"></li>
     ))}
