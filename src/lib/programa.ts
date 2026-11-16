@@ -75,8 +75,9 @@ export const categoryUrl = (c: Category, lang: Lang) => programUrl(lang, CATEGOR
 // Textos de la interfaz. Los de catalán, gallego y euskera son un borrador: revisar con traducción.
 // PDF del programa en cada idioma, como ruta de public/ (p. ej. '/programa/programa-frente-amplio.pdf').
 // Un idioma sin PDF usa el de castellano; sin ninguno, el módulo de descarga sale como «Próximamente».
-// De momento ocultos: las etiquetas de categoría (en la barra del listado y en cada medida) y el hueco
-// para la imagen en la cabecera de las medidas. Las páginas de categoría siguen existiendo.
+// De momento ocultos: la barra de filtros del listado («Todas», «Principales medidas» y las categorías),
+// la etiqueta de categoría de cada medida y el hueco para la imagen en la cabecera de las medidas.
+// Las páginas de categoría y de principales siguen existiendo.
 // Para volver a mostrarlos, poner a true.
 export const SHOW_CATEGORIES = false;
 export const SHOW_MEASURE_IMAGE = false;
