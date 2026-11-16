@@ -105,7 +105,7 @@ export function homePage(path: string, lang: string, name: string, description: 
     inLanguage: lang,
     isPartOf: { '@id': WEBSITE_ID },
     about: { '@id': ORGANIZATION_ID },
-    primaryImageOfPage: `${SITE}img/og-programa.jpg`,
+    primaryImageOfPage: `${SITE}img/${{ es: 'og', ca: 'og-ca', gl: 'og-gl', eu: 'og-eu' }[lang] ?? 'og'}.jpg`,
   };
 }
 

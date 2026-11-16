@@ -2,7 +2,7 @@
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { breadcrumbs, jsonLd, ORGANIZATION, WEBSITE, webPage } from '../lib/organization';
-import { DEFAULT_OG_IMAGE } from '../lib/news';
+import { OG_IMAGE } from '../lib/i18n';
 import { withBase } from '../lib/url';
 
 const source = await readFile(resolve(process.cwd(), 'src/assets/taxtherich.html'), 'utf8');
@@ -23,7 +23,7 @@ const graph = {
 const title = 'Tax the Rich · Frente Amplio';
 const description = (source.match(/<meta name="description" content="([^"]*)"/) ?? [])[1] ?? '';
 const url = new URL(withBase('/taxtherich/'), Astro.site).href;
-const image = new URL(withBase(DEFAULT_OG_IMAGE), Astro.site).href;
+const image = new URL(withBase(OG_IMAGE.es), Astro.site).href;
 const head = [
   `<link rel="canonical" href="${url}">`,
   `<meta property="og:title" content="${title}">`,
