@@ -67,10 +67,10 @@ const ogImage = new URL(withBase(image ?? OG_IMAGE[lang]), Astro.site).href;
   <meta name="twitter:description" content={description}>
   <meta name="twitter:image" content={ogImage}>
 
-  <link rel="icon" type="image/png" href={withBase('/favicon/favicon-96x96.png')} sizes="96x96">
-  <link rel="icon" type="image/svg+xml" href={withBase('/favicon/favicon.svg')}>
-  <link rel="shortcut icon" href={withBase('/favicon/favicon.ico')}>
-  <link rel="apple-touch-icon" sizes="180x180" href={withBase('/favicon/apple-touch-icon.png')}>
+  <link rel="icon" type="image/png" href={withBase('/favicon/favicon-96x96.png?v=2')} sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href={withBase('/favicon/favicon.svg?v=2')}>
+  <link rel="shortcut icon" href={withBase('/favicon/favicon.ico?v=2')}>
+  <link rel="apple-touch-icon" sizes="180x180" href={withBase('/favicon/apple-touch-icon.png?v=2')}>
   <link rel="manifest" href={withBase('/favicon/site.webmanifest')}>
   <link rel="preload" href={withBase('/fonts/MarrSans/MarrSans-Medium.otf')} as="font" type="font/otf" crossorigin>
   <slot name="head-start" />

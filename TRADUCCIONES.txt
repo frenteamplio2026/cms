@@ -5,25 +5,25 @@ Alcance: textos visibles de páginas y componentes. Se excluyen noticias, págin
 
 NAVEGACION
 
-es: Somos
-ca: Som
-gl: Somos
-eu: Gara
+es: Quiénes somos
+ca: Qui som
+gl: Quen somos
+eu: Nor gara
 
-es: Queremos
-ca: Volem
-gl: Queremos
-eu: Nahi dugu
+es: Qué queremos
+ca: Què volem
+gl: Que queremos
+eu: Zer nahi dugu
 
-es: Participa
-ca: Participa
-gl: Participa
-eu: Parte hartu
+es: Qué hacemos
+ca: Què fem
+gl: Que facemos
+eu: Zer egiten dugu
 
-es: Hacemos
-ca: Fem
-gl: Facemos
-eu: Egiten dugu
+es: Cómo participar
+ca: Com participar
+gl: Como participar
+eu: Nola parte hartu
 
 es: Hacer una donación
 ca: Fes una donació
@@ -92,6 +92,11 @@ es: Un equipo para hacerlo posible
 ca: Un equip per fer-ho possible
 gl: Un equipo para facelo posible
 eu: Hori posible egiteko talde bat
+
+es: Ver la candidatura en tu provincia
+ca: Veure la candidatura a la teva província
+gl: Ver a candidatura na túa provincia
+eu: Ikusi zure probintziako hautagaitza
 
 es: Ada Colau
 

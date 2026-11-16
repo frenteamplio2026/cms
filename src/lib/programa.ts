@@ -75,12 +75,26 @@ export const categoryUrl = (c: Category, lang: Lang) => programUrl(lang, CATEGOR
 // Textos de la interfaz. Los de catalán, gallego y euskera son un borrador: revisar con traducción.
 // PDF del programa en cada idioma, como ruta de public/ (p. ej. '/programa/programa-frente-amplio.pdf').
 // Un idioma sin PDF usa el de castellano; sin ninguno, el módulo de descarga sale como «Próximamente».
+// De momento ocultos: las etiquetas de categoría (en la barra del listado y en cada medida) y el hueco
+// para la imagen en la cabecera de las medidas. Las páginas de categoría siguen existiendo.
+// Para volver a mostrarlos, poner a true.
+export const SHOW_CATEGORIES = false;
+export const SHOW_MEASURE_IMAGE = false;
+
+/** Imagen para redes de los listados y de las medidas sin imagen propia (1200×630), en cada idioma. */
+export const PROGRAM_OG_IMAGE: Record<Lang, string> = {
+  es: '/img/og-programa.jpg',
+  ca: '/img/og-programa-ca.jpg',
+  gl: '/img/og-programa-gl.jpg',
+  eu: '/img/og-programa-eu.jpg',
+};
+
 export const PROGRAM_PDF: Partial<Record<Lang, string>> = {};
 
 export const TEXT = {
   es: {
     program: 'Programa',
-    title: 'La vida por delante',
+    title: 'Un programa como una casa',
     intro: 'Un programa para recuperar el derecho al futuro',
     principales: 'Principales medidas',
     principalesSlug: 'principales',
@@ -101,7 +115,7 @@ export const TEXT = {
   },
   ca: {
     program: 'Programa',
-    title: 'La vida per davant',
+    title: 'Un programa com una casa',
     intro: 'Un programa per recuperar el dret al futur',
     principales: 'Mesures principals',
     principalesSlug: 'principals',
@@ -122,7 +136,7 @@ export const TEXT = {
   },
   gl: {
     program: 'Programa',
-    title: 'A vida por diante',
+    title: 'Un programa coma unha casa',
     intro: 'Un programa para recuperar o dereito ao futuro',
     principales: 'Medidas principais',
     principalesSlug: 'principais',
@@ -143,7 +157,7 @@ export const TEXT = {
   },
   eu: {
     program: 'Programa',
-    title: 'Bizitza aurrean',
+    title: 'Etxe bat bezalako programa bat',
     intro: 'Etorkizunerako eskubidea berreskuratzeko programa bat',
     principales: 'Neurri nagusiak',
     principalesSlug: 'nagusiak',

@@ -7,7 +7,7 @@ import ShareButtons from './ShareButtons.astro';
 import { withBase } from '../lib/url';
 import { HOME_NAME, LANGS, homePath } from '../lib/i18n';
 import {
-  TEXT, categoryName, categoryUrl, descriptionOf, imagesOf, modifiedOf, paragraphsOf, programUrl, withoutLinks,
+  PROGRAM_OG_IMAGE, SHOW_CATEGORIES, SHOW_MEASURE_IMAGE, TEXT, categoryName, categoryUrl, descriptionOf, imagesOf, modifiedOf, paragraphsOf, programUrl, withoutLinks,
   translationsOf, urlOf, faqAnchors, type Medida,
 } from '../lib/programa';
 import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
@@ -65,16 +65,16 @@ const graph = {
 <Base
   title={title}
   description={description}
-  image={images?.og.src}
+  image={images?.og.src ?? PROGRAM_OG_IMAGE[lang]}
   lang={lang}
   translations={translations}
   languageLinks={languageLinks}
 >
   <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
-  <div class="measure-band">
+  <div class:list={['measure-band', { 'is-compact': !SHOW_MEASURE_IMAGE }]}>
     <nav class="measure-column measure-band-nav" aria-label={t.breadcrumbs}>
       <a class="measure-back" href={withBase(programUrl(lang))}>{t.back}</a>
-      <a class="program-tag" href={withBase(categoryUrl(category, lang))}>{categoryName(category, lang)}</a>
+      {SHOW_CATEGORIES && <a class="program-tag" href={withBase(categoryUrl(category, lang))}>{categoryName(category, lang)}</a>}
     </nav>
   </div>
   <article class="measure-column measure">
