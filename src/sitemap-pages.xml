@@ -165,4 +165,7 @@
     <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/posta-bidezko-botoa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/voto-por-correo/"/>
   </url>
+  <url>
+    <loc>https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf</loc>
+  </url>
 </urlset>
