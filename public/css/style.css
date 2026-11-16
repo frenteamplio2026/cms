@@ -153,15 +153,21 @@ h6 {
   --color-purple: #CAB9EE;
   --color-purple-alt: #7370fd;
   --color-brown: #ECE1DB;
+  --color-brown-alt: #EFE8E5;
 
   --color-bg: #ffffff;
   --color-text: #18181b;
+  --color-text-inverted: #FFFFFF;
   --color-selection: var(--color-green);
   --color-muted: #555555;
   --color-social: var(--color-red);
   --color-social-hover: var(--color-red-alt);
   --color-whatsapp: #25d366;
   --color-whatsapp-text: #ffffff;
+  --color-gain:#3D7300;
+  --color-gain-bg:#E7F6C4;
+  --color-cost:#C2301B;
+  --color-cost-bg:#FCE3DD;
   
   --color-button-bg: var(--color-green);
   --color-button-text: var(--color-text);
