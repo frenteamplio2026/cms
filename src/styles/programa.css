@@ -189,6 +189,10 @@
   color: #000;
 }
 
+.measure-band.is-compact {
+  min-height: 0;
+}
+
 .measure-band-nav {
   display: flex;
   flex-wrap: wrap;

@@ -37,7 +37,7 @@ const { title, imageLabel, caption, cta } = Astro.props;
 
   .hero-wrap {
     display: grid;
-    grid-template-columns: 1fr 1.5fr;
+    grid-template-columns: 1.15fr 1.35fr;
     align-items: stretch;
     max-width: 1200px;
     margin: 0 auto;
@@ -67,7 +67,7 @@ const { title, imageLabel, caption, cta } = Astro.props;
 
   .hero-text h1 {
     color: var(--color-hero-title) !important;
-    font-size: clamp(60px, 10vw, 120px);
+    font-size: clamp(60px, 10vw, 140px);
   }
 
   .hero-image {
@@ -81,6 +81,13 @@ const { title, imageLabel, caption, cta } = Astro.props;
   .hero-photo {
     position: relative;
     width: min(100%, calc(100cqh * 900 / 812));
+  }
+
+  /* Ada un poco hacia la izquierda, hacia el titular. En móvil la foto ocupa todo el ancho y no se mueve. */
+  @media (min-width: 681px) {
+    .hero-photo {
+      transform: translateX(-10%);
+    }
   }
 
   .hero-photo img {
@@ -126,7 +133,7 @@ const { title, imageLabel, caption, cta } = Astro.props;
     }
 
     .hero-text h1 {
-      font-size: 112px;
+      font-size: 140px;
     }
   }
 </style>

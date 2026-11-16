@@ -1,4 +1,6 @@
 ---
+import { aboutPath } from '../lib/i18n';
+
 interface Props {
   lang: 'es' | 'ca' | 'gl' | 'eu';
 }
@@ -8,21 +10,25 @@ const copy = {
   es: {
     subtitle: 'Candidatura',
     title: 'Un equipo para hacerlo posible',
+    link: 'Ver la candidatura en tu provincia',
     roles: ['Candidata a la presidencia', 'Cabeza de lista por Madrid', 'Candidato tercero por Madrid', 'Candidata cuarta por Madrid'],
   },
   ca: {
     subtitle: 'Candidatura',
     title: 'Un equip per fer-ho possible',
+    link: 'Veure la candidatura a la teva província',
     roles: ['Candidata a la presidència', 'Cap de llista per Madrid', 'Candidat tercer per Madrid', 'Candidata quarta per Madrid'],
   },
   gl: {
     subtitle: 'Candidatura',
     title: 'Un equipo para facelo posible',
+    link: 'Ver a candidatura na túa provincia',
     roles: ['Candidata á presidencia', 'Cabeza de lista por Madrid', 'Candidato terceiro por Madrid', 'Candidata cuarta por Madrid'],
   },
   eu: {
     subtitle: 'Hautagaitza',
     title: 'Hori posible egiteko talde bat',
+    link: 'Ikusi zure probintziako hautagaitza',
     roles: ['Presidentetzarako hautagaia', 'Madrilgo zerrendaburua', 'Madrilgo hirugarren hautagaia', 'Madrilgo laugarren hautagaia'],
   },
 }[lang];
@@ -51,6 +57,7 @@ const candidates = [
         </article>
       ))}
     </div>
+    <a class="btn candidature-home-link" href={`${aboutPath(lang)}#en-tu-provincia`}>{copy.link}</a>
   </div>
 </section>
 
@@ -81,6 +88,10 @@ const candidates = [
     font-weight: 700;
     line-height: 1;
     color: var(--color-red);
+  }
+
+  .candidature-home-link {
+    margin-top: 32px;
   }
 
   .candidature-grid {

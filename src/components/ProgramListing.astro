@@ -8,7 +8,7 @@ import ProgramDownload from './ProgramDownload.astro';
 import { withBase } from '../lib/url';
 import { HOME_NAME, LANGS, homePath } from '../lib/i18n';
 import {
-  TEXT, altOf, imagesOf, latestOf, programUrl, translationsOfListing, urlOf, type Listing,
+  PROGRAM_OG_IMAGE, TEXT, altOf, imagesOf, latestOf, programUrl, translationsOfListing, urlOf, type Listing,
 } from '../lib/programa';
 import { ORGANIZATION, SITE, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
 import '../styles/programa.css';
@@ -61,6 +61,7 @@ const graph = {
   title={isRoot ? t.program : `${listing.name} · ${t.program}`}
   description={listing.description}
   canonical={listing.path}
+  image={PROGRAM_OG_IMAGE[lang]}
   lang={lang}
   translations={translations}
   languageLinks={languageLinks}
