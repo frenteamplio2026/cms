@@ -33,7 +33,7 @@ export const VOLUNTEER_URL: Record<Lang, string> = {
 };
 
 /** Imagen para redes de cada idioma (1200×630). */
-export const OG_IMAGE: Record<Lang, string> = { es: '/img/og.jpg', ca: '/img/og-ca.jpg', gl: '/img/og-gl.jpg', eu: '/img/og-eu.jpg' };
+export const OG_IMAGE: Record<Lang, string> = { es: '/img/og-programa.jpg', ca: '/img/og-programa-ca.jpg', gl: '/img/og-programa-gl.jpg', eu: '/img/og-programa-eu.jpg' };
 
 export const OG_LOCALE: Record<Lang, string> = { es: 'es_ES', ca: 'ca_ES', gl: 'gl_ES', eu: 'eu_ES' };
 

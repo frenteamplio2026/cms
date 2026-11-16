@@ -7,7 +7,7 @@ import { imageFinder, slugOfFile } from './slug';
 export type Noticia = CollectionEntry<'noticias'>;
 
 export const CATEGORIES = { 'press-release': 'Nota de prensa', statement: 'Comunicado' } as const;
-export const DEFAULT_OG_IMAGE = '/img/og.jpg';
+export const DEFAULT_OG_IMAGE = '/img/og-programa.jpg';
 const TZ = 'Europe/Madrid';
 
 // Imágenes subidas desde /admin. La noticia guarda una ruta; se busca el fichero por su nombre.
