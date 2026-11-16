@@ -50,6 +50,7 @@ const candidates = [
           <div class="candidature-card-texts">
             <h3>
               <span>{c.name}</span>
+              {' '}
               {c.surname.split(' ').map((part) => <span>{part}</span>)}
             </h3>
             <h4>{c.role}</h4>

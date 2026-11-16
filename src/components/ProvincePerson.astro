@@ -19,7 +19,7 @@ const featured = Boolean(person.photo || links.length);
 <li class:list={['pc-person', { 'is-featured': featured }]} value={position}>
   {person.photo && <img class="pc-photo" src={person.photo} alt="" width="64" height="64" loading="lazy" decoding="async" />}
   <span class="pc-person-text">
-    <span class="pc-name">{person.name}{person.party && <span class="pc-party"> {person.party}</span>}</span>
+    <span class="pc-name">{person.name}{person.party && <span class="pc-party">{' · '}{person.party}</span>}{person.substitutes && '; '}</span>
     {links.length > 0 && (
       <span class="pc-links">
         {links.map((link) => (
