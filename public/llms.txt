@@ -16,6 +16,7 @@ La web está disponible en castellano, catalán, gallego y euskera. El lema de l
 - [Quiénes somos](https://frenteamplio.info/quienes-somos/): los partidos de la coalición y las candidaturas al Congreso y al Senado en cada provincia, con titulares y suplentes
 - [Participa](https://frenteamplio.info/participa/): cómo colaborar en la campaña: hacerse voluntario/a y apoderado/a para el 29N, donar o recibir el boletín
 - [Programa](https://frenteamplio.info/programa/): las medidas del programa por categorías (vivienda, cambio climático, sanidad, impuestos, trabajo y exterior), cada una con sus preguntas y respuestas
+- [Programa completo en PDF](https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf): el programa electoral entero, en castellano
 - [Voto por correo](https://frenteamplio.info/voto-por-correo/): cómo votar por correo en las elecciones generales del 29N, con los plazos (pedirlo hasta el 19 de noviembre, enviarlo hasta el 25)
 - [Tax the Rich](https://frenteamplio.info/taxtherich/): calculadora de qué se podría hacer con un impuesto a las 50 mayores fortunas de España en tren, sanidad, educación y vivienda
 - [Donaciones](https://cause.lundadonate.org/frenteamplio/donar): plataforma de donaciones a la campaña

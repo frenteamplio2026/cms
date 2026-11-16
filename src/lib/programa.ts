@@ -90,7 +90,12 @@ export const PROGRAM_OG_IMAGE: Record<Lang, string> = {
   eu: '/img/og-programa-eu.jpg',
 };
 
-export const PROGRAM_PDF: Partial<Record<Lang, string>> = {};
+export const PROGRAM_PDF: Partial<Record<Lang, string>> = {
+  es: '/pdf/ProgramaFrenteAmplio.pdf',
+  ca: '/pdf/ProgramaFrenteAmplio.pdf',
+  gl: '/pdf/ProgramaFrenteAmplio.pdf',
+  eu: '/pdf/ProgramaFrenteAmplio.pdf',
+};
 
 export const TEXT = {
   es: {
