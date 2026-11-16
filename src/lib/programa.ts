@@ -115,6 +115,8 @@ export const TEXT = {
     filters: 'Medidas por tema',
     back: '← Todo el programa',
     breadcrumbs: 'Migas de pan',
+    published: 'Publicado',
+    updated: 'Actualizado',
     faq: 'Preguntas y respuestas',
     share: 'Compartir',
     shareOn: (network: string) => `Compartir en ${network}`,
@@ -136,6 +138,8 @@ export const TEXT = {
     filters: 'Mesures per tema',
     back: '← Tot el programa',
     breadcrumbs: 'Molles de pa',
+    published: 'Publicat',
+    updated: 'Actualitzat',
     faq: 'Preguntes i respostes',
     share: 'Comparteix',
     shareOn: (network: string) => `Comparteix a ${network}`,
@@ -157,6 +161,8 @@ export const TEXT = {
     filters: 'Medidas por tema',
     back: '← Todo o programa',
     breadcrumbs: 'Migas de pan',
+    published: 'Publicado',
+    updated: 'Actualizado',
     faq: 'Preguntas e respostas',
     share: 'Compartir',
     shareOn: (network: string) => `Compartir en ${network}`,
@@ -178,6 +184,8 @@ export const TEXT = {
     filters: 'Neurriak gaika',
     back: '← Programa osoa',
     breadcrumbs: 'Ogi-apurrak',
+    published: 'Argitaratua',
+    updated: 'Eguneratua',
     faq: 'Galderak eta erantzunak',
     share: 'Partekatu',
     shareOn: (network: string) => `Partekatu ${network} bidez`,
@@ -254,6 +262,20 @@ export async function getMedidas(lang: Lang): Promise<Medida[]> {
 export async function translationsOf(m: Medida): Promise<Partial<Record<Lang, Medida>>> {
   const all = await loadAll();
   return Object.fromEntries(all.filter((t) => t.key === m.key).map((t) => [t.lang, t]));
+}
+
+/** Primera fecha en Git del fichero, usada como fecha de publicación. */
+export function publishedOf(m: Medida): Date | undefined {
+  try {
+    const out = execFileSync('git', ['log', '--follow', '--diff-filter=A', '--format=%cI', '--reverse', '--', m.entry.filePath!], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    const first = out.split('\n')[0];
+    return first ? new Date(first) : undefined;
+  } catch {
+    return undefined;
+  }
 }
 
 /**

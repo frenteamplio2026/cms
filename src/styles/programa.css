@@ -241,6 +241,29 @@
   line-height: 1.2;
 }
 
+.measure-dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 0 0 20px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.measure-dates div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.measure-dates dt {
+  font-weight: 600;
+}
+
+.measure-dates dd {
+  margin: 0;
+}
+
 .measure-body p,
 .measure-body li {
   margin: 0 0 16px;

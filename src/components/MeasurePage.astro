@@ -7,7 +7,7 @@ import ShareButtons from './ShareButtons.astro';
 import { withBase } from '../lib/url';
 import { HOME_NAME, LANGS, homePath } from '../lib/i18n';
 import {
-  PROGRAM_OG_IMAGE, SHOW_CATEGORIES, SHOW_MEASURE_IMAGE, TEXT, categoryName, categoryUrl, descriptionOf, imagesOf, modifiedOf, paragraphsOf, programUrl, withoutLinks,
+  PROGRAM_OG_IMAGE, SHOW_CATEGORIES, SHOW_MEASURE_IMAGE, TEXT, categoryName, categoryUrl, descriptionOf, imagesOf, modifiedOf, paragraphsOf, programUrl, publishedOf, withoutLinks,
   translationsOf, urlOf, faqAnchors, type Medida,
 } from '../lib/programa';
 import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
@@ -24,7 +24,11 @@ const { Content } = await render(medida.entry);
 const images = await imagesOf(medida);
 const description = descriptionOf(medida);
 const url = new URL(Astro.url.pathname, Astro.site).href;
+const published = publishedOf(medida);
 const modified = modifiedOf(medida);
+const locale: Record<typeof lang, string> = { es: 'es-ES', ca: 'ca-ES', gl: 'gl-ES', eu: 'eu-ES' };
+const dateFormat = new Intl.DateTimeFormat(locale[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const formatDate = (date: Date) => dateFormat.format(date);
 const anchors = faqAnchors(faq);
 
 // La misma medida en otros idiomas; si no está traducida a alguno, el selector lleva a su programa.
@@ -35,7 +39,12 @@ const languageLinks = Object.fromEntries(LANGS.map((l) => [l, translations[l] ??
 const graph = {
   '@context': 'https://schema.org',
   '@graph': [
-    webPage(urlOf(medida), { name: title, description, ...(modified && { dateModified: modified.toISOString() }) }, lang),
+    webPage(urlOf(medida), {
+      name: title,
+      description,
+      ...(published && { datePublished: published.toISOString() }),
+      ...(modified && { dateModified: modified.toISOString() }),
+    }, lang),
     ...(faq.length
       ? [{
           '@type': 'FAQPage',
@@ -81,6 +90,10 @@ const graph = {
     <header class="measure-head">
       <h1>{title}</h1>
       <p class="measure-summary">{summary}</p>
+      {(published || modified) && <dl class="measure-dates">
+        {published && <div><dt>{t.published}</dt><dd><time datetime={published.toISOString()}>{formatDate(published)}</time></dd></div>}
+        {modified && <div><dt>{t.updated}</dt><dd><time datetime={modified.toISOString()}>{formatDate(modified)}</time></dd></div>}
+      </dl>}
       <ShareButtons url={url} title={title} label={t.share} labelFor={t.shareOn} />
     </header>
     <div class="measure-body">
