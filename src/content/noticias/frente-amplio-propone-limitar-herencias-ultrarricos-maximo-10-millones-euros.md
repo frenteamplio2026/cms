@@ -5,14 +5,10 @@ title: El Frente Amplio propone limitar las herencias de los ultrarricos a un
   máximo de 10 millones de euros por heredero
 created_by: Admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
-summary: >-
-  El portavoz de campaña del Frente Amplio, Pablo Bustinduy, ha presentado este
-  lunes el programa para las elecciones del 29N junto con los responsables de
-  las áreas principales, Joan Mena, Isabel Rosa, Carlos Sánchez Mato y Sandra
-  Ladra.
-
-
-  Entre las medidas más destacadas está la limitación de herencias; impuestos a los ultrarricos, a los bancos y a la acumulación de vivienda; una prestación universal por crianza, comedores escolares gratuitos o un Fondo Generacional Solar
+summary: El portavoz de campaña del Frente Amplio, Pablo Bustinduy, ha
+  presentado este lunes el programa para las elecciones del 29N junto con los
+  responsables de las áreas principales, Joan Mena, Isabel Rosa, Carlos Sánchez
+  Mato y Sandra Ladra.
 category: press-release
 byline: Prensa Frente Amplio
 date: 2026-11-16T12:07:00.000+01:00
