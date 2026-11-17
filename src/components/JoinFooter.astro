@@ -1,76 +1,82 @@
 ---
 interface Props {
   lang: 'es' | 'ca' | 'gl' | 'eu';
-  footer?: boolean;
 }
 
-const { lang, footer = false } = Astro.props as Props;
+const { lang } = Astro.props as Props;
 const copy = {
   es: {
-    title: 'Únete al Frente AMPLIO para las elecciones generales del 29N',
+    title: 'Únete a la campaña',
+    subtitle: 'Entérate de todos los eventos, novedades y acciones de campaña en tu barrio',
     name: 'Nombre *',
     email: 'Correo electrónico *',
     postal: 'Código postal *',
     privacyBefore: 'He leído y acepto la',
     privacy: 'política de privacidad',
     privacyAfter: '',
-    submit: '¡Quiero estar informado!',
-    success: 'Gracias, pronto te enviaremos información',
+    submit: 'Unirme',
+    success: '¡Pronto te enviaremos más información!',
     error: 'No se ha podido enviar el formulario. Inténtalo de nuevo.',
   },
   ca: {
-    title: 'Uneix-te al Front AMPLI per a les eleccions generals del 29N',
+    title: 'Uneix-te a la campanya',
+    subtitle: 'Assabenta’t de tots els esdeveniments, novetats i accions de campanya al teu barri',
     name: 'Nom *',
     email: 'Correu electrònic *',
     postal: 'Codi postal *',
     privacyBefore: 'He llegit i accepto la',
     privacy: 'política de privacitat',
     privacyAfter: '',
-    submit: 'Vull estar informat!',
-    success: 'Gràcies, aviat t’enviarem informació',
+    submit: 'Unir-m’hi',
+    success: 'Aviat t’enviarem informació!',
     error: 'No s’ha pogut enviar el formulari. Torna-ho a intentar.',
   },
   gl: {
-    title: 'Únete á Fronte AMPLA para as eleccións xerais do 29N',
+    title: 'Únete á campaña',
+    subtitle: 'Entérate de todos os eventos, novidades e accións de campaña no teu barrio',
     name: 'Nome *',
     email: 'Correo electrónico *',
     postal: 'Código postal *',
     privacyBefore: 'Lin e acepto a',
     privacy: 'política de privacidade',
     privacyAfter: '',
-    submit: 'Quero estar informado!',
-    success: 'Grazas, axiña che enviaremos información',
+    submit: 'Unirme',
+    success: 'Axiña che enviaremos información',
     error: 'Non se puido enviar o formulario. Inténtao de novo.',
   },
   eu: {
-    title: 'Batu Fronte ZABALERA 29Nko hauteskunde orokorretarako',
+    title: 'Batu kanpainara',
+    subtitle: 'Ezagutu zure auzoko kanpainako ekitaldi, berritasun eta ekintza guztiak',
     name: 'Izena *',
     email: 'Posta elektronikoa *',
     postal: 'Posta kodea *',
     privacyBefore: '',
     privacy: 'pribatutasun-politika',
     privacyAfter: 'irakurri eta onartzen dut',
-    submit: 'Informatuta egon nahi dut!',
-    success: 'Eskerrik asko, laster bidaliko dizugu informazioa',
+    submit: 'Bat egin',
+    success: 'Laster bidaliko dizugu informazioa!',
     error: 'Ezin izan da formularioa bidali. Saiatu berriro.',
   },
 }[lang];
 ---
 
-<section class:list={['join', 'join-home', { 'join-home--footer': footer }]} aria-labelledby="join-home-title">
+<section class:list={['join', 'join-home']} aria-labelledby="join-home-title">
   <div class="join-home-content">
-    <h2 id="join-home-title" class="join-home-title">{copy.title}</h2>
+    <div class="join-home-intro">
+      <h2 id="join-home-title" class="join-home-title">{copy.title}</h2>
+      <p>{copy.subtitle}</p>
+    </div>
     <form class="join-home-form" data-success={copy.success} data-error={copy.error}>
       <div class="join-home-fields">
         <input class="required" id="form-first_name" name="first_name" placeholder={copy.name} aria-label={copy.name} type="text" autocomplete="given-name" required>
         <input class="required" id="form-email" name="email" placeholder={copy.email} aria-label={copy.email} type="email" autocomplete="email" required>
         <input class="required" id="form-zip_code" name="zip_code" placeholder={copy.postal} aria-label={copy.postal} type="text" autocomplete="postal-code" required>
+        <button class="btn" type="submit">{copy.submit}</button>
       </div>
       <label class="join-home-privacy">
         <input type="checkbox" name="GDPR2" value="1" class="required" required>
         <span>{copy.privacyBefore} <a href="/privacidad/" target="_blank" rel="noopener noreferrer">{copy.privacy}</a> {copy.privacyAfter}</span>
       </label>
-      <button class="btn" type="submit">{copy.submit}</button>
       <p class="join-home-message" role="status" aria-live="polite"></p>
     </form>
   </div>
@@ -116,50 +122,51 @@ const copy = {
 
 <style>
   .join-home-content {
-    max-width: 900px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 360px));
+    gap: 40px;
+    max-width: 1200px;
     margin: 0 auto;
-    text-align: center;
+    align-items: start;
+    justify-content: space-between;
   }
 
-  .join-home h2 {
-    max-width: 800px;
-    margin: 0 auto 28px;
-    font-family: 'Marr Sans Condensed', sans-serif;
-    font-size: 40px;
-    font-weight: 700;
-    line-height: 1.15;
-  }
-
-  .join-home--footer {
+  .join-home {
     padding: 0 0 36px;
     background: transparent;
   }
 
-  .join-home--footer h2 {
-    font-size: 24px;
-    margin-bottom: 12px;
+  .join-home h2 {
+    margin: 0 0 12px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.15;
   }
-
 
   .join-home-form {
     display: grid;
-    justify-items: center;
     gap: 16px;
   }
 
   .join-home-fields {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
     width: 100%;
+  }
+
+  .join-home-fields input[name="first_name"],
+  .join-home-fields input[name="email"] {
+    grid-column: 1 / -1;
   }
 
   .join-home-fields input {
     width: 100%;
     min-width: 0;
     padding: 7px 10px;
-    border: 2px solid var(--color-form-border);
-    border-radius: 6px;
+    border: none;
+    border-radius: 0;
     color: var(--color-form-text);
   }
 
@@ -186,6 +193,13 @@ const copy = {
     text-decoration: underline;
   }
 
+  .join-home-form .btn {
+    color: #fff;
+    border: none;
+    border-radius: 0;
+    background-color: var(--color-red);
+  }
+
   .join-home-form .btn:disabled {
     opacity: 0.6;
     cursor: wait;
@@ -200,16 +214,14 @@ const copy = {
   }
 
   @media (max-width: 700px) {
+    .join-home-content {
+      grid-template-columns: minmax(0, 500px);
+      justify-content: center;
+      gap: 24px;
+    }
+
     .join-home h2 {
       font-size: 30px;
-    }
-
-    .join-home--footer h2 {
-      font-size: 24px;
-    }
-
-    .join-home-fields {
-      grid-template-columns: 1fr;
     }
   }
 </style>
