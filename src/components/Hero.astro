@@ -22,7 +22,7 @@ const { lang, title, imageLabel, caption, cta } = Astro.props as Props;
     </div>
     <div class="hero-image">
       <div class="hero-photo">
-        <img src="/img/hero1.png" alt={imageLabel} width="900" height="812" />
+        <img src="/img/hero1.webp" alt={imageLabel} width="900" height="812" fetchpriority="high" />
         <p class="hero-caption">{caption.map((line, index) => <>{index > 0 && <br />}{line}</>)}</p>
       </div>
     </div>

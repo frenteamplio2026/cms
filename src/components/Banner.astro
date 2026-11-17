@@ -8,18 +8,18 @@ interface Props {
 
 const { lang } = Astro.props;
 const parties = [
-  { src: '/img/parties/comuns.svg', alt: 'Comuns' },
-  { src: '/img/parties/masmadrid.svg', alt: 'Más Madrid' },
-  { src: '/img/parties/iu.svg', alt: 'Izquierda Unida' },
-  { src: '/img/parties/sumar.svg', alt: 'Movimiento Sumar' },
-  { src: '/img/parties/cha.svg', alt: 'Chunta Aragonesista' },
-  { src: '/img/parties/izquierdaasturiana.svg', alt: 'Izquierda Asturiana' },
-  { src: '/img/parties/recortescero.svg', alt: 'Recortes Cero' },
-  { src: '/img/parties/batzarre.svg', alt: 'Batzarre' },
-  { src: '/img/parties/equo.svg', alt: 'Verdes Equo' },
-  { src: '/img/parties/iniciativa.svg', alt: 'Iniciativa del Pueblo Andaluz' },
-  { src: '/img/parties/somos.svg', alt: 'Somos Asturies' },
-  { src: '/img/parties/alternativa.svg', alt: 'Alternativa Republicana' },
+  { src: '/img/parties/comuns.svg', alt: 'Comuns', width: 200 },
+  { src: '/img/parties/masmadrid.svg', alt: 'Más Madrid', width: 109 },
+  { src: '/img/parties/iu.svg', alt: 'Izquierda Unida', width: 150 },
+  { src: '/img/parties/sumar.svg', alt: 'Movimiento Sumar', width: 150 },
+  { src: '/img/parties/cha.svg', alt: 'Chunta Aragonesista', width: 87 },
+  { src: '/img/parties/izquierdaasturiana.svg', alt: 'Izquierda Asturiana', width: 87 },
+  { src: '/img/parties/recortescero.svg', alt: 'Recortes Cero', width: 97 },
+  { src: '/img/parties/batzarre.svg', alt: 'Batzarre', width: 164 },
+  { src: '/img/parties/equo.svg', alt: 'Verdes Equo', width: 82 },
+  { src: '/img/parties/iniciativa.svg', alt: 'Iniciativa del Pueblo Andaluz', width: 147 },
+  { src: '/img/parties/somos.svg', alt: 'Somos Asturies', width: 149 },
+  { src: '/img/parties/alternativa.svg', alt: 'Alternativa Republicana', width: 229 },
 ];
 const copy = {
   es: {
@@ -68,8 +68,8 @@ const copy = {
     <a class="btn" href={aboutPath(lang)}>{copy.link}</a>
   </div>
   <Marquee class="logo-marquee" label={copy.parties} speed={30}>
-    {parties.map(({ src, alt }) => (
-      <li><img src={src} alt={alt} height="50" loading="lazy" decoding="async"></li>
+    {parties.map(({ src, alt, width }) => (
+      <li><img src={src} alt={alt} width={width} height="50" loading="lazy" decoding="async"></li>
     ))}
   </Marquee>
 </section>
