@@ -1,7 +1,7 @@
 ---
 draft: false
 url: tax-the-rich
-title: Impost als ultrarics i límit màxim a les herències
+title: Impost als ultrarics
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Front Ampli apujarà els impostos als ultrarics.
