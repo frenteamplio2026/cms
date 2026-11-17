@@ -5,15 +5,16 @@ title: Tax the rich
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: Frente Amplio taldeak zergak igoko dizkie aberatsenei.
-description: Frente Amplio taldeak milioi bat eurotik gorako ondareei %2ko
-  zerga eta 50 milioitik gorakoei %3koa proposatzen die, fortuna handiak
-  zergapetzeko.
+description: Frente Amplio taldeak milioi bat eurotik gorako ondareei %2ko zerga
+  eta 50 milioitik gorakoei %3koa proposatzen die, fortuna handiak zergapetzeko.
 category: impuestos
 principal: true
 portada: true
 order: -10
+image: null
 faq:
-  - question: Zergatik proposatzen du Frente Amplio taldeak aberatsenei zerga bat ezartzea?
+  - question: Zergatik proposatzen du Frente Amplio taldeak aberatsenei zerga bat
+      ezartzea?
     answer: >-
       EsadeEcPol-ek 2025eko ekainean argitaratutako La desigualdad de la riqueza
       por comunidades autónomas azterlanaren arabera, ondare handieneko
@@ -27,10 +28,12 @@ faq:
 
 
       Gure ustez, banaketa horrek justifikatzen du ondare handienak dituzten pertsonen zerga-ekarpena handitzea, osasuna, hezkuntza eta bizi-baldintza duinak bezalako eskubideak finantzatzeko.
-  - question: Zergatik defendatzen du Frente Amplio taldeak progresibitate fiskal handiagoa?
+  - question: Zergatik defendatzen du Frente Amplio taldeak progresibitate fiskal
+      handiagoa?
     answer: >-
-      Aberatsenei zerga ezartzea proposatzen dugu, beharrezkotzat jotzen dugulako
-      fortuna handienek ekarpen handiagoa egitea zerbitzu publikoak mantentzeko.
+      Aberatsenei zerga ezartzea proposatzen dugu, beharrezkotzat jotzen
+      dugulako fortuna handienek ekarpen handiagoa egitea zerbitzu publikoak
+      mantentzeko.
 
 
       Fedeak egindako Espainiako etxeen arteko zergen eta prestazioen banaketari buruzko Behatokiaren hamargarren txostenak PFEZaren batez besteko tasa eraginkorraren jaitsiera identifikatzen du errenta-tarte altuenean.

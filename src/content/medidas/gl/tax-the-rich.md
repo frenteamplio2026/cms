@@ -12,6 +12,7 @@ category: impuestos
 principal: true
 portada: true
 order: -10
+image: null
 faq:
   - question: Por que propón a Fronte Amplia un imposto aos ultrarricos?
     answer: >-
@@ -46,8 +47,8 @@ faq:
       grandes fortunas, non os salarios nin as pensións.
   - question: Pagaríase o imposto ademais do Imposto sobre o Patrimonio?
     answer: A proposta prevé descontar as cantidades efectivamente pagadas polo
-      Imposto sobre o Patrimonio para evitar duplicidades. O obxectivo é garantir
-      unha tributación mínima das grandes fortunas, mesmo cando existan
+      Imposto sobre o Patrimonio para evitar duplicidades. O obxectivo é
+      garantir unha tributación mínima das grandes fortunas, mesmo cando existan
       bonificacións autonómicas.
 ---
 Desde a Fronte Amplia queremos aumentar a tributación das grandes fortunas para reducir a desigualdade económica e reforzar o financiamento dos servizos públicos e os dereitos sociais. A proposta parte da elevada concentración da riqueza e das diferenzas na tributación efectiva dos fogares con maiores ingresos.

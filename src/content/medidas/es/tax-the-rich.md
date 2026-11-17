@@ -1,9 +1,9 @@
 ---
 draft: false
 url: tax-the-rich
-title: Tax the rich
+title: Impuesto a los ultrarricos y límite máximo a las herencias
 created_by: admin <admin@frenteamplio.info>
-updated_by: admin <admin@frenteamplio.info>
+updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio subirá los impuestos a los ultrarricos.
 description: El Frente Amplio propone un impuesto del 2% a patrimonios desde un
   millón de euros y del 3% a partir de 50 millones para gravar las grandes
