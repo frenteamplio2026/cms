@@ -172,7 +172,7 @@ h6 {
   --color-button-bg: var(--color-green);
   --color-button-text: var(--color-text);
   
-  --color-form-bg: #FFFFFF;
+  --color-form-bg: var(--color-purple);
   --color-form-text: var(--color-text);
   --color-form-selection: var(--color-purple);
   --color-form-border: var(--color-text);
@@ -246,6 +246,15 @@ a {
 
 li {
   font-size: clamp(18px, 2vw, 20px);
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  background: var(--color-bg);
 }
 
 /* Buttons */
