@@ -3,7 +3,7 @@ draft: false
 url: impuesto-grandes-empresas
 title: Impuesto a las grandes empresas
 created_by: admin <admin@frenteamplio.info>
-updated_by: admin <admin@frenteamplio.info>
+updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio va a subir el Impuesto de Sociedades a las grandes empresas.
 description: el Frente Amplio propone un mínimo del 20% en el Impuesto de
   Sociedades para grandes empresas y bancos, sin aumentar la carga fiscal de las

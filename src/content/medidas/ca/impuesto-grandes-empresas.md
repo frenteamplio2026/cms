@@ -4,17 +4,17 @@ url: impost-grans-empreses
 title: Impost a les grans empreses
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
-summary: El Front Amplio apujarà l’Impost sobre Societats a les grans empreses.
-description: El Front Amplio proposa un mínim del 20% en l’Impost sobre
-  Societats per a les grans empreses i els bancs, sense augmentar la càrrega
-  fiscal de les pimes.
+summary: El Front Ampli apujarà l’Impost sobre Societats a les grans empreses.
+description: El Front Ampli proposa un mínim del 20% en l’Impost sobre Societats
+  per a les grans empreses i els bancs, sense augmentar la càrrega fiscal de les
+  pimes.
 category: impuestos
 principal: true
 portada: true
 order: 0
 image: null
 faq:
-  - question: Per què proposa el Front Amplio reformar l’Impost sobre Societats?
+  - question: Per què proposa el Front Ampli reformar l’Impost sobre Societats?
     answer: >-
       Segons les estadístiques de l’Agència Tributària corresponents al 2024,
       les empreses de més de 5.000 treballadors van tributar a un tipus efectiu
@@ -34,7 +34,7 @@ faq:
 
 
       La proposta se centra a modificar les regles que determinen quant paguen efectivament les grans companyies pels seus beneficis.
-  - question: Què proposa el Front Amplio per a les grans empreses?
+  - question: Què proposa el Front Ampli per a les grans empreses?
     answer: Establir un tipus efectiu mínim en l’Impost sobre Societats sobre el seu
       resultat comptable, limitar les deduccions i modificar les regles que
       permeten reduir-ne la tributació.
