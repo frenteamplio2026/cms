@@ -8,8 +8,9 @@ summary: El Frente Amplio simplificará la burocracia, protegerá los alquileres
   comerciales y establecerá cuotas bonificadas para autónomos con bajos
   ingresos.
 category: trabajo
-principal: false
+principal: true
 portada: false
+order: 8
 faq:
   - question: ¿Qué propone el Frente Amplio para ayudar a los autónomos?
     answer: >-

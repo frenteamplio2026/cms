@@ -8,9 +8,9 @@ summary: Frente Amplio taldeak burokrazia sinplifikatuko du,
   merkataritza-lokalen alokairuak babestuko ditu eta diru-sarrera txikiak
   dituzten autonomoentzako kuota hobaridunak ezarriko ditu.
 category: trabajo
-principal: false
+principal: true
 portada: false
-order: null
+order: 8
 image: null
 faq:
   - question: Zer proposatzen du Frente Amplio taldeak autonomoei laguntzeko?

@@ -7,9 +7,9 @@ updated_by: admin <admin@frenteamplio.info>
 summary: El Front Ampli simplificarà la burocràcia, protegirà els lloguers
   comercials i establirà quotes bonificades per a autònoms amb ingressos baixos.
 category: trabajo
-principal: false
+principal: true
 portada: false
-order: null
+order: 8
 image: null
 faq:
   - question: Què proposa el Front Ampli per ajudar els autònoms?

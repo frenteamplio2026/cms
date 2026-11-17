@@ -7,9 +7,9 @@ updated_by: admin <admin@frenteamplio.info>
 summary: A Fronte Amplia simplificará a burocracia, protexerá os alugueiros
   comerciais e establecerá cotas bonificadas para autónomos con baixos ingresos.
 category: trabajo
-principal: false
+principal: true
 portada: false
-order: null
+order: 8
 image: null
 faq:
   - question: Que propón a Fronte Amplia para axudar os autónomos?
