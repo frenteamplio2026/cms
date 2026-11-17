@@ -1,7 +1,7 @@
 ---
 draft: false
 url: impost-antiespeculacio
-title: Tothom té dret a una casa, ningú a tenir-ne més de tres
+title: Tothom té dret a una casa
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Front Ampli crearà un impost del 10% a l'acumulació d'habitatges.

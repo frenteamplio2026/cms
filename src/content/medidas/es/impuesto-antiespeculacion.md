@@ -1,7 +1,7 @@
 ---
 draft: false
 url: impuesto-antiespeculacion
-title: Todo el mundo tiene derecho a una casa, nadie a tener más de tres
+title: Todo el mundo tiene derecho a una casa
 created_by: admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio creará un impuesto del 10% a la acumulación de viviendas
