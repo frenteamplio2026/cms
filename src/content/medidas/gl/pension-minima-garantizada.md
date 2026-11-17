@@ -9,6 +9,7 @@ category: trabajo
 principal: false
 portada: false
 order: 20
+image: null
 faq:
   - question: Que propón a Fronte Amplia para mellorar as pensións?
     answer: >-
@@ -45,12 +46,12 @@ faq:
 
       Segundo o Ministerio de Inclusión, Seguridade Social e Migracións, a idade media de acceso á xubilación en 2026 situábase en 65,4 anos, fronte aos 64,4 anos de 2019. Este incremento produciuse nun contexto de redución das xubilacións anticipadas e aumento das xubilacións demoradas.
   - question: Cal sería a pensión mínima coa Fronte Amplia?
-    answer: Propoñemos que ningunha pensión, contributiva ou non contributiva,
-      sexa inferior ao salario mínimo interprofesional. En 2026, o SMI está
-      fixado en 1.221 euros mensuais en catorce pagas. En 2027, será de 1.286
-      euros mensuais.
+    answer: Propoñemos que ningunha pensión, contributiva ou non contributiva, sexa
+      inferior ao salario mínimo interprofesional. En 2026, o SMI está fixado en
+      1.221 euros mensuais en catorce pagas. En 2027, será de 1.286 euros
+      mensuais.
   - question: Subirían as pensións mínimas cando aumentase o SMI?
-    answer: Si. A proposta establece que as pensións mínimas aumenten ao mesmo
-      ritmo que o salario mínimo interprofesional.
+    answer: Si. A proposta establece que as pensións mínimas aumenten ao mesmo ritmo
+      que o salario mínimo interprofesional.
 ---
 Desde a Fronte Amplia propoñemos garantir que ningunha pensión, contributiva ou non contributiva, sexa inferior ao salario mínimo interprofesional (SMI) e recuperar a xubilación aos 65 anos. Queremos garantir unhas pensións públicas dignas e reforzar o seu financiamento mediante o aumento progresivo das bases máximas de cotización e unha achega adicional das empresas máis automatizadas ao Mecanismo de Equidade Interxeracional.

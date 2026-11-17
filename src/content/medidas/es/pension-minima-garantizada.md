@@ -3,7 +3,7 @@ draft: false
 url: pension-minima-garantizada
 title: Pensión mínima garantizada
 created_by: admin <admin@frenteamplio.info>
-updated_by: admin <admin@frenteamplio.info>
+updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio instaurará una pensión mínima y la jubilación a los 65 años.
 category: trabajo
 principal: false
