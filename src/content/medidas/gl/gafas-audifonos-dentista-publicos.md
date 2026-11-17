@@ -8,6 +8,8 @@ summary: A Fronte Amplia incluirá lentes, audífonos e dentista na sanidade pú
 category: sanidad
 principal: false
 portada: false
+order: null
+image: null
 faq:
   - question: Que propón a Fronte Amplia para ampliar a sanidade pública?
     answer: >-
@@ -43,17 +45,16 @@ faq:
 
       Prestaremos especial atención ás persoas maiores de 65 anos, para evitar que a perda de audición se converta nunha perda de autonomía, de calidade de vida ou de relacións sociais.
   - question: Que propón a Fronte Amplia para a atención á menopausa?
-    answer: >-
-      Propoñemos incorporar a atención integral ao climaterio e á menopausa como
-      un dereito garantido pola sanidade pública. Queremos ampliar as consultas e
-      ofrecer unha atención individualizada e multidisciplinar, adaptada ás
-      necesidades de cada persoa. Tamén formulamos establecer mecanismos de
-      control dos prezos dos medicamentos para evitar desabastecementos e subas
-      especulativas.
+    answer: Propoñemos incorporar a atención integral ao climaterio e á menopausa
+      como un dereito garantido pola sanidade pública. Queremos ampliar as
+      consultas e ofrecer unha atención individualizada e multidisciplinar,
+      adaptada ás necesidades de cada persoa. Tamén formulamos establecer
+      mecanismos de control dos prezos dos medicamentos para evitar
+      desabastecementos e subas especulativas.
   - question: Como beneficiaría esta ampliación da sanidade pública ás familias?
     answer: >-
-      Ampliar as prestacións da sanidade pública permitiría reducir os gastos que
-      actualmente deben asumir moitas familias para coidar a súa saúde.
+      Ampliar as prestacións da sanidade pública permitiría reducir os gastos
+      que actualmente deben asumir moitas familias para coidar a súa saúde.
 
 
       Un tratamento dental, unhas lentes ou uns audífonos poden supoñer un gasto de centos ou mesmo miles de euros. Queremos que estes coidados estean cubertos progresivamente polo sistema público, de maneira que ninguén teña que renunciar a eles por motivos económicos.
