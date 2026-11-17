@@ -1,5 +1,9 @@
 ---
+import JoinHero from './JoinHero.astro';
+import type { JoinLang } from '../lib/join';
+
 interface Props {
+  lang: JoinLang;
   title: string;
   imageLabel: string;
   /** Pie de la foto, una línea por elemento. */
@@ -8,7 +12,7 @@ interface Props {
   cta?: { label: string; href: string };
 }
 
-const { title, imageLabel, caption, cta } = Astro.props;
+const { lang, title, imageLabel, caption, cta } = Astro.props as Props;
 ---
 <section class="hero">
   <div class="hero-wrap">
@@ -23,10 +27,12 @@ const { title, imageLabel, caption, cta } = Astro.props;
       </div>
     </div>
   </div>
+  <JoinHero lang={lang} />
 </section>
 
 <style>
   .hero {
+    position: relative;
     --color-hero-title: var(--color-green);
     --color-hero-text: var(--color-text);
     --color-hero-selection: var(--color-purple);
@@ -124,6 +130,12 @@ const { title, imageLabel, caption, cta } = Astro.props;
       right: 16px;
       transform: none;
       font-size: clamp(16px, 4.6vw, 24px);
+    }
+  }
+
+  @media (min-width: 951px) {
+    .hero-text {
+      padding-bottom: 200px;
     }
   }
 

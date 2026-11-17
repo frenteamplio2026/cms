@@ -17,7 +17,7 @@ const details = {
 }[lang];
 ---
 <footer class="site-footer">
-  {showJoin && <JoinFooter lang={lang} footer />}
+  {showJoin && <JoinFooter lang={lang} />}
   <div class="site-footer-row">
     <a class="logo" href={logoHref ?? details.home}>
       <img src={details.logo} alt={details.alt} width="240" height="32">
