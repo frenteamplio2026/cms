@@ -3,7 +3,7 @@ draft: false
 url: proteccion-autonomos-pequeno-comercio
 title: Protección para autónomos y pequeño comercio
 created_by: admin <admin@frenteamplio.info>
-updated_by: admin <admin@frenteamplio.info>
+updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio simplificará la burocracia, protegerá los alquileres
   comerciales y establecerá cuotas bonificadas para autónomos con bajos
   ingresos.

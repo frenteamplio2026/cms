@@ -9,6 +9,8 @@ summary: A Fronte Amplia simplificará a burocracia, protexerá os alugueiros
 category: trabajo
 principal: false
 portada: false
+order: null
+image: null
 faq:
   - question: Que propón a Fronte Amplia para axudar os autónomos?
     answer: >-
@@ -27,14 +29,16 @@ faq:
 
 
       Tamén queremos establecer unha tributación simplificada para autónomos e socios cooperativistas de rendas baixas, reforzar o portelo único administrativo e reducir os trámites burocráticos.
-  - question: Que propón a Fronte Amplia para os autónomos con ingresos inferiores ao SMI?
+  - question: Que propón a Fronte Amplia para os autónomos con ingresos inferiores
+      ao SMI?
     answer: >-
       Queremos establecer un réxime específico de cotización para as persoas
       autónomas con ingresos reducidos.
 
 
       A nosa proposta contempla que quen teña ingresos reais inferiores ao salario mínimo interprofesional anual por causas obxectivas, como as condicións do mercado ou o inicio da actividade, poida acollerse a unha cotización fixa bonificada sen perder dereitos de protección social.
-  - question: Como protexerá a Fronte Amplia os pequenos comercios fronte ás subas do alugueiro?
+  - question: Como protexerá a Fronte Amplia os pequenos comercios fronte ás subas
+      do alugueiro?
     answer: >-
       Propoñemos reformar a Lei de arrendamentos urbanos para protexer as
       persoas autónomas e pequenas empresas que desenvolven a súa actividade en
