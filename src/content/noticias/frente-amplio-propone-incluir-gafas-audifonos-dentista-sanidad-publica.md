@@ -14,7 +14,7 @@ date: 2026-11-14T14:23:00.000+01:00
 image: /uploads/noticias/adasevilla.jpg
 image_caption: Ada Colau en el acto de Frente Amplio en Sevilla
 hide_image: false
-featured: true
+featured: false
 ---
 La candidata a la presidencia del Gobierno, Ada Colau, ha presentado una propuesta para ampliar la sanidad pública con tres medidas que garantizarían el acceso a gafas, audífonos y atención bucodental.
 
