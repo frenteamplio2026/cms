@@ -6,9 +6,9 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Front Amplio inclourà ulleres, audiòfons i dentista a la sanitat pública.
 category: sanidad
-principal: false
+principal: true
 portada: false
-order: null
+order: 7
 image: null
 faq:
   - question: Què proposa el Front Ampli per ampliar la sanitat pública?

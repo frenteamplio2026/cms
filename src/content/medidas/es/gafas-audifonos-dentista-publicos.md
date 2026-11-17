@@ -6,8 +6,9 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio incluirá gafas, audífonos y dentista en la sanidad pública
 category: sanidad
-principal: false
+principal: true
 portada: false
+order: 7
 faq:
   - question: ¿Qué propone el Frente Amplio para ampliar la sanidad pública?
     answer: >-

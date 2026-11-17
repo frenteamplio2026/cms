@@ -7,9 +7,9 @@ updated_by: admin <admin@frenteamplio.info>
 summary: Frente Amplio taldeak betaurrekoak, audifonoak eta dentista osasun
   publikoan sartuko ditu.
 category: sanidad
-principal: false
+principal: true
 portada: false
-order: null
+order: 7
 image: null
 faq:
   - question: Zer proposatzen du Frente Amplio taldeak osasun publikoa zabaltzeko?

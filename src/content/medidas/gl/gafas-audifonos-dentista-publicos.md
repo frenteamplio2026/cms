@@ -6,9 +6,9 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: A Fronte Amplia incluirá lentes, audífonos e dentista na sanidade pública.
 category: sanidad
-principal: false
+principal: true
 portada: false
-order: null
+order: 7
 image: null
 faq:
   - question: Que propón a Fronte Amplia para ampliar a sanidade pública?
