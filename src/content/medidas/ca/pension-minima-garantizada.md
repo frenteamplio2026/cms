@@ -1,7 +1,7 @@
 ---
 draft: false
 url: pensio-minima-garantida
-title: Pensió mínima garantida
+title: Pensió mínima igual a l'SMI
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Front Ampli instaurarà una pensió mínima i la jubilació als 65 anys.
