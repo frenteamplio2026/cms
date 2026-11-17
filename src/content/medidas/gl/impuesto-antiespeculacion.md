@@ -8,7 +8,7 @@ summary: A Fronte Amplia creará un imposto do 10% á acumulación de vivendas.
 category: impuestos
 principal: false
 portada: false
-order: null
+order: 1
 image: null
 faq:
   - question: Por que propón a Fronte Amplia gravar a acumulación de vivendas?

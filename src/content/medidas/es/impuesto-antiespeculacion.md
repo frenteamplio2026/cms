@@ -8,6 +8,7 @@ summary: El Frente Amplio creará un impuesto del 10% a la acumulación de vivie
 category: impuestos
 principal: false
 portada: false
+order: 1
 faq:
   - question: ¿Por qué propone el Frente Amplio gravar la acumulación de viviendas?
     answer: >-

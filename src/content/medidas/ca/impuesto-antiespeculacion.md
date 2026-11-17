@@ -8,7 +8,7 @@ summary: El Front Ampli crearà un impost del 10% a l'acumulació d'habitatges.
 category: impuestos
 principal: false
 portada: false
-order: null
+order: 1
 image: null
 faq:
   - question: Per què proposa el Front Ampli gravar l'acumulació d'habitatges?

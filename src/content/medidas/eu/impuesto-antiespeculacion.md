@@ -8,7 +8,7 @@ summary: Frente Amplio taldeak %10eko zerga sortuko du etxebizitzen metaketaren 
 category: impuestos
 principal: false
 portada: false
-order: null
+order: 1
 image: null
 faq:
   - question: Zergatik proposatzen du Frente Amplio taldeak etxebizitzen metaketa
