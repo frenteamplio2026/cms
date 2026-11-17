@@ -49,6 +49,6 @@ faq:
       efectiu del 7,97% sobre els seus beneficis, davant del 18,78% de les
       petites empreses i del 17,61% de les mitjanes empreses.
 ---
-Les grans empreses i els bancs tributen menys pels seus beneficis que les petites i mitjanes empreses. Per corregir aquesta desigualtat, des del Front Amplio proposem establir un tipus efectiu mínim del 20% en l’Impost sobre Societats per a les grans empreses i els grups corporatius, calculat sobre el seu resultat comptable ajustat.
+Les grans empreses i els bancs tributen menys pels seus beneficis que les petites i mitjanes empreses. Per corregir aquesta desigualtat, des del Front Ampli proposem establir un tipus efectiu mínim del 20% en l’Impost sobre Societats per a les grans empreses i els grups corporatius, calculat sobre el seu resultat comptable ajustat.
 
 La reforma pretén augmentar la contribució fiscal de les companyies amb més beneficis mitjançant la limitació de les deduccions i la modificació de les regles tributàries, sense incrementar la càrrega fiscal de les petites i mitjanes empreses.
