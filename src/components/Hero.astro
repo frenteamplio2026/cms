@@ -33,6 +33,7 @@ const { lang, title, imageLabel, caption, cta } = Astro.props as Props;
 <style>
   .hero {
     position: relative;
+    overflow: hidden;
     --color-hero-title: var(--color-green);
     --color-hero-text: var(--color-text);
     --color-hero-selection: var(--color-purple);
@@ -86,7 +87,7 @@ const { lang, title, imageLabel, caption, cta } = Astro.props as Props;
 
   .hero-photo {
     position: relative;
-    width: min(100%, calc(100cqh * 900 / 812));
+    width: min(112%, calc(100cqh * 900 / 812));
   }
 
   /* Ada un poco hacia la izquierda, hacia el titular. En móvil la foto ocupa todo el ancho y no se mueve. */
