@@ -564,7 +564,6 @@ main {
 
 .join {
   padding: clamp(32px, 7vw, 96px) clamp(16px, 4vw, 48px) clamp(24px, 5vw, 64px);
-  background: var(--color-form-bg);
   color: var(--color-form-text);
 }
 
