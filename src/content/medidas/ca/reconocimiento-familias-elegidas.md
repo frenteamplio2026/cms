@@ -6,9 +6,9 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Front Ampli reconeixerà les famílies escollides i les persones no binàries.
 category: sanidad
-principal: false
+principal: true
 portada: false
-order: null
+order: 7
 image: null
 faq:
   - question: Què proposa el Front Ampli per reconèixer les famílies escollides?

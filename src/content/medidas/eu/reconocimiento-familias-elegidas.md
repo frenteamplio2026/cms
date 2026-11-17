@@ -7,9 +7,9 @@ updated_by: admin <admin@frenteamplio.info>
 summary: Frente Amplio taldeak aukeratutako familiak eta pertsona ez-binarioak
   aitortuko ditu.
 category: sanidad
-principal: false
+principal: true
 portada: false
-order: null
+order: 7
 image: null
 faq:
   - question: Zer proposatzen du Frente Amplio taldeak aukeratutako familiak aitortzeko?

@@ -6,8 +6,9 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio reconocerá las familias elegidas y a las personas no binarias
 category: sanidad
-principal: false
+principal: true
 portada: false
+order: 7
 faq:
   - question: ¿Qué propone el Frente Amplio para reconocer las familias elegidas?
     answer: >-
