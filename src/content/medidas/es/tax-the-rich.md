@@ -11,7 +11,7 @@ description: El Frente Amplio propone un impuesto del 2% a patrimonios desde un
 category: impuestos
 principal: true
 portada: true
-order: -10
+order: 4
 faq:
   - question: ¿Por qué propone el Frente Amplio un impuesto a los ultrarricos?
     answer: >-

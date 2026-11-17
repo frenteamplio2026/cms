@@ -10,7 +10,7 @@ description: Frente Amplio taldeak milioi bat eurotik gorako ondareei %2ko zerga
 category: impuestos
 principal: true
 portada: true
-order: -10
+order: 4
 image: null
 faq:
   - question: Zergatik proposatzen du Frente Amplio taldeak aberatsenei zerga bat

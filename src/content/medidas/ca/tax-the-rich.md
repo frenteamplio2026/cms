@@ -11,7 +11,7 @@ description: El Front Ampli proposa un impost del 2% als patrimonis a partir
 category: impuestos
 principal: true
 portada: true
-order: -10
+order: 4
 image: null
 faq:
   - question: Per què proposa el Front Ampli un impost als ultrarics?

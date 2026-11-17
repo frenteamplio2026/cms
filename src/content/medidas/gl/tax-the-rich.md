@@ -11,7 +11,7 @@ description: A Fronte Amplia propón un imposto do 2% aos patrimonios a partir
 category: impuestos
 principal: true
 portada: true
-order: -10
+order: 4
 image: null
 faq:
   - question: Por que propón a Fronte Amplia un imposto aos ultrarricos?
