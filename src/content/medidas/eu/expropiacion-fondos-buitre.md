@@ -11,7 +11,7 @@ description: Frente Amplio-k enpresa handien eta inbertsio-funtsen etxebizitzak
 category: vivienda
 principal: true
 portada: true
-order: 10
+order: 2
 image: null
 faq:
   - question: Zergatik proposatzen du Frente Amplio-k enpresa handien etxebizitzak

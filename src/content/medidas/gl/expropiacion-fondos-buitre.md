@@ -11,7 +11,7 @@ description: A Fronte Ampla propón expropiar vivendas de grandes empresas e
 category: vivienda
 principal: true
 portada: true
-order: 10
+order: 2
 image: null
 faq:
   - question: Por que propón a Fronte Ampla expropiar vivendas de grandes empresas?

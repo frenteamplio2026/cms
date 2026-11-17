@@ -10,7 +10,7 @@ description: El Front Ampli proposa expropiar habitatges de grans empreses i
 category: vivienda
 principal: true
 portada: true
-order: 10
+order: 2
 image: null
 faq:
   - question: Per què proposa el Front Ampli expropiar habitatges de grans empreses?
