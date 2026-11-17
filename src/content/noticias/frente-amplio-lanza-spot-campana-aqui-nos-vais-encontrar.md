@@ -17,7 +17,7 @@ image: /uploads/noticias/cartela_16x9-3-.png
 image_alt: "El Frente Amplio lanza su spot de campaña: 'Aquí nos vais a encontrar'"
 image_caption: "El Frente Amplio lanza su spot de campaña: 'Aquí nos vais a encontrar'"
 hide_image: true
-featured: true
+featured: false
 ---
 <div class="embed">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/J6jcOqJ-Mng?si=T8fnm_N3vVa2DHvE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
