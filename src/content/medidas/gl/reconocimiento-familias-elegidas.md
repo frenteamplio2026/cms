@@ -8,6 +8,8 @@ summary: A Fronte Amplia recoñecerá as familias escollidas e as persoas non bi
 category: sanidad
 principal: false
 portada: false
+order: null
+image: null
 faq:
   - question: Que propón a Fronte Amplia para recoñecer as familias escollidas?
     answer: >-
@@ -17,19 +19,22 @@ faq:
 
 
       Queremos que as persoas poidan designar amizades e outras persoas de confianza como referentes para exercer dereitos relacionados cos coidados, o acompañamento e a crianza de menores.
-  - question: Poderanse pedir permisos retribuídos para coidar amizades ou persoas próximas?
+  - question: Poderanse pedir permisos retribuídos para coidar amizades ou persoas
+      próximas?
     answer: >-
-      Si. Propoñemos ampliar os permisos laborais retribuídos para que as persoas
-      designadas como referentes poidan exercer dereitos por enfermidade,
-      hospitalización, falecemento e coidados, aínda que non sexan familiares
-      nin convivan no mesmo domicilio.
+      Si. Propoñemos ampliar os permisos laborais retribuídos para que as
+      persoas designadas como referentes poidan exercer dereitos por
+      enfermidade, hospitalización, falecemento e coidados, aínda que non sexan
+      familiares nin convivan no mesmo domicilio.
 
 
       Tamén queremos recoñecer estes vínculos para o acompañamento e a crianza de menores, ampliando a protección laboral de quen asuma responsabilidades de coidados.
-  - question: Será obrigatorio coidar as persoas que formen parte dunha familia escollida?
+  - question: Será obrigatorio coidar as persoas que formen parte dunha familia
+      escollida?
     answer: >-
-      Non. A proposta da Fronte Amplia establece que o recoñecemento destas redes
-      será voluntario e non suporá a imposición automática de obrigas de coidado.
+      Non. A proposta da Fronte Amplia establece que o recoñecemento destas
+      redes será voluntario e non suporá a imposición automática de obrigas de
+      coidado.
 
 
       Defendemos que recoñecer os vínculos afectivos non pode servir para substituír as responsabilidades das administracións públicas. O Estado e as comunidades autónomas deberán seguir garantindo o acceso a coidados dignos, universais e de calidade.
@@ -43,8 +48,8 @@ faq:
   - question: Como protexerá a Fronte Amplia os dereitos das persoas LGTBIQA+?
     answer: >
       Propoñemos garantir a aplicación plena da Lei trans e reforzar as medidas
-      contra as agresións, a discriminación e os discursos de odio por orientación
-      sexual, identidade ou expresión de xénero.
+      contra as agresións, a discriminación e os discursos de odio por
+      orientación sexual, identidade ou expresión de xénero.
 
 
       Tamén queremos crear un Observatorio Estatal contra a LGTBIQA+fobia que recolla casos de discriminación e violencia e se coordine cos observatorios territoriais.

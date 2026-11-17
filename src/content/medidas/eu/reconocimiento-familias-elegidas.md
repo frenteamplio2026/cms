@@ -4,20 +4,25 @@ url: aukeratutako-familien-aitortza
 title: Aukeratutako familien aitortza
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
-summary: Frente Amplio taldeak aukeratutako familiak eta pertsona ez-binarioak aitortuko ditu.
+summary: Frente Amplio taldeak aukeratutako familiak eta pertsona ez-binarioak
+  aitortuko ditu.
 category: sanidad
 principal: false
 portada: false
+order: null
+image: null
 faq:
   - question: Zer proposatzen du Frente Amplio taldeak aukeratutako familiak aitortzeko?
     answer: >-
       Frente Amplio taldeak erreferentziazko pertsonak askatasunez izendatzeko
       printzipioa Familien Legean sartzea proposatzen du, ahaidetasunaz edo
-      bizikidetzaz harago dauden lotura afektiboak eta zaintza-loturak aitortzeko.
+      bizikidetzaz harago dauden lotura afektiboak eta zaintza-loturak
+      aitortzeko.
 
 
       Nahi dugu pertsonek lagunak eta konfiantzazko beste pertsona batzuk erreferente gisa izendatu ahal izatea, zaintzarekin, laguntzarekin eta adingabeen hazkuntzarekin lotutako eskubideak baliatzeko.
-  - question: Eskatu ahal izango al dira baimen ordainduak lagunak edo hurbileko pertsonak zaintzeko?
+  - question: Eskatu ahal izango al dira baimen ordainduak lagunak edo hurbileko
+      pertsonak zaintzeko?
     answer: >-
       Bai. Laneko baimen ordainduak zabaltzea proposatzen dugu, erreferente gisa
       izendatutako pertsonek gaixotasunagatik, ospitaleratzeagatik,
@@ -36,8 +41,8 @@ faq:
       Defendatzen dugu lotura afektiboak aitortzeak ezin duela administrazio publikoen erantzukizunak ordezkatzeko balio. Estatuak eta autonomia-erkidegoek zaintza duin, unibertsal eta kalitatezkoak eskuratzeko aukera bermatzen jarraitu beharko dute.
   - question: Zer proposatzen du Frente Amplio taldeak pertsona ez-binarioentzat?
     answer: >-
-      Pertsona ez-binarioak aitortzea eta pertsona transak eta LGTBIQA+ pertsonak
-      babesteko legedia modu eraginkorrean garatzea proposatzen dugu.
+      Pertsona ez-binarioak aitortzea eta pertsona transak eta LGTBIQA+
+      pertsonak babesteko legedia modu eraginkorrean garatzea proposatzen dugu.
 
 
       Haien eskubideak bermatu eta genero-identitate edo -adierazpenagatiko diskriminazioari aurre egin nahi diogu, besteak beste enpleguan, hezkuntzan, osasungintzan, etxebizitzan, kirolean, kulturan eta zerbitzu publikoetan.

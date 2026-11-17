@@ -3,7 +3,7 @@ draft: false
 url: reconocimiento-familias-elegidas
 title: Reconocimiento de las familias elegidas
 created_by: admin <admin@frenteamplio.info>
-updated_by: admin <admin@frenteamplio.info>
+updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio reconocerá las familias elegidas y a las personas no binarias
 category: sanidad
 principal: false
