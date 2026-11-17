@@ -1,7 +1,7 @@
 ---
 draft: false
 url: proteccion-autonomos-pequeno-comercio
-title: Protección para autónomos y pequeño comercio
+title: "Autónomos y pequeño comercio: menos papeleo, más protección"
 created_by: admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio simplificará la burocracia, protegerá los alquileres

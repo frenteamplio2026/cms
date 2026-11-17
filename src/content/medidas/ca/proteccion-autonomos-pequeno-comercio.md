@@ -1,7 +1,7 @@
 ---
 draft: false
 url: proteccio-autonoms-petit-comerc
-title: Protecció per a autònoms i petit comerç
+title: "Autònoms i petit comerç: menys paperassa, més protecció"
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Front Ampli simplificarà la burocràcia, protegirà els lloguers
