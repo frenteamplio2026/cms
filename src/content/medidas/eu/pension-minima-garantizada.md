@@ -7,9 +7,9 @@ updated_by: admin <admin@frenteamplio.info>
 summary: Frente Amplio taldeak gutxieneko pentsioa eta 65 urterekin erretiratzea
   ezarriko ditu.
 category: trabajo
-principal: false
-portada: false
-order: 20
+principal: true
+portada: true
+order: 5
 image: null
 faq:
   - question: Zer proposatzen du Frente Amplio taldeak pentsioak hobetzeko?

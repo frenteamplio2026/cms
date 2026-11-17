@@ -6,9 +6,9 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: A Fronte Amplia instaurará unha pensión mínima e a xubilación aos 65 anos.
 category: trabajo
-principal: false
-portada: false
-order: 20
+principal: true
+portada: true
+order: 5
 image: null
 faq:
   - question: Que propón a Fronte Amplia para mellorar as pensións?

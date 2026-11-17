@@ -6,9 +6,9 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Front Ampli instaurarà una pensió mínima i la jubilació als 65 anys.
 category: trabajo
-principal: false
-portada: false
-order: 20
+principal: true
+portada: true
+order: 5
 image: null
 faq:
   - question: Què proposa el Front Ampli per millorar les pensions?

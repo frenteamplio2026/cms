@@ -6,9 +6,9 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio instaurará una pensión mínima y la jubilación a los 65 años.
 category: trabajo
-principal: false
-portada: false
-order: 20
+principal: true
+portada: true
+order: 5
 faq:
   - question: ¿Qué propone el Frente Amplio para mejorar las pensiones?
     answer: >-
