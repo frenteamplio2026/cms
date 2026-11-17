@@ -1,0 +1,149 @@
+---
+interface Props {
+  lang: 'es' | 'ca' | 'gl' | 'eu';
+}
+
+const { lang } = Astro.props;
+const copy = {
+  es: {
+    label: 'Calculadora',
+    title: 'Si ganamos, ganas.',
+    description: 'Hemos creado una calculadora para simular cómo te beneficiaría nuestra reforma fiscal.',
+    button: 'Calcular con mis datos',
+    note: 'Abstenerse ultraricos',
+  },
+  ca: {
+    label: 'Calculadora',
+    title: 'Si guanyem, guanyes.',
+    description: 'Hem creat una calculadora per simular com et beneficiaria la nostra reforma fiscal.',
+    button: 'Calcular amb les meves dades',
+    note: 'Abstenir-se ultrarics',
+  },
+  gl: {
+    label: 'Calculadora',
+    title: 'Se gañamos, gañas.',
+    description: 'Creamos unha calculadora para simular como te beneficiaría a nosa reforma fiscal.',
+    button: 'Calcular cos meus datos',
+    note: 'Absterse ultrarricos',
+  },
+  eu: {
+    label: 'Kalkulagailua',
+    title: 'Irabazten badugu, irabazten duzu.',
+    description: 'Kalkulagailu bat sortu dugu gure zerga-erreformak zer onura ekarriko lizkizukeen simulatzeko.',
+    button: 'Kalkulatu nire datuekin',
+    note: 'Aberatsenek ez parte hartu',
+  },
+}[lang];
+---
+
+<section class="calculator-home" aria-labelledby="calculator-home-title">
+  <div class="calculator-home-content">
+    <div class="calculator-home-copy">
+      <p class="calculator-home-label">{copy.label}</p>
+      <h2 id="calculator-home-title">{copy.title}</h2>
+      <p class="calculator-home-description">{copy.description}</p>
+      <div class="calculator-home-action">
+        <a class="btn calculator-home-button" href="/calculadora/">{copy.button}</a>
+        <p class="calculator-home-note">{copy.note}</p>
+      </div>
+    </div>
+    <img class="calculator-home-image" src="/img/calculadora.svg" alt="" aria-hidden="true" />
+  </div>
+</section>
+
+<style>
+  .calculator-home {
+    overflow: hidden;
+    background: var(--color-purple-alt);
+    color: white;
+  }
+
+  .calculator-home-content {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    min-height: 512px;
+    margin: 0 auto;
+    padding: 48px 20px 56px;
+  }
+
+  .calculator-home-copy {
+    position: relative;
+    z-index: 1;
+    max-width: 540px;
+  }
+
+  .calculator-home-label {
+    margin: 0 0 20px;
+    font-size: 22px;
+    font-weight: 500;
+  }
+
+  .calculator-home h2 {
+    max-width: 500px;
+    margin: 0 0 28px;
+    color: var(--color-green);
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: 88px;
+    font-weight: 700;
+    line-height: 0.9;
+  }
+
+  .calculator-home-description {
+    max-width: 460px;
+    margin: 0 0 20px;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.25;
+  }
+
+  .calculator-home-action {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+  }
+
+  .calculator-home-button {
+    background: var(--color-green);
+    color: var(--color-text);
+    text-align: center;
+  }
+
+  .calculator-home-note {
+    margin: 4px 0 0;
+    color: var(--color-green);
+    font-size: 12px;
+  }
+
+  .calculator-home-image {
+    position: absolute;
+    bottom: -100px;
+    right: 20px;
+    width: min(40%, 460px);
+    height: auto;
+  }
+
+  @media (max-width: 860px) {
+    .calculator-home-content {
+      display: block;
+      min-height: 0;
+      padding: 48px 20px;
+    }
+
+    .calculator-home h2 {
+      font-size: 56px;
+      overflow-wrap: anywhere;
+    }
+
+    .calculator-home-description {
+      font-size: 22px;
+    }
+
+    .calculator-home-image {
+      display: none;
+    }
+  }
+</style>
