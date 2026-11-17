@@ -1,7 +1,7 @@
 ---
 draft: false
 url: reconeixement-families-escollides
-title: Reconeixement de les famílies escollides
+title: Famílies escollides i persones no binàries
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Front Ampli reconeixerà les famílies escollides i les persones no binàries.
