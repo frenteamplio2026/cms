@@ -10,7 +10,7 @@ description: Frente Amplio-k enpresa handien eta inbertsio-funtsen etxebizitzak
   etxebizitza-parke publikoa handitzeko.
 category: vivienda
 principal: true
-portada: true
+portada: false
 order: 2
 image: null
 faq:
