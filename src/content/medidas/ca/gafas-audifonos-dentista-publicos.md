@@ -1,7 +1,7 @@
 ---
 draft: false
 url: ulleres-audifons-dentista-publics
-title: Ulleres, audiòfons i dentista públics
+title: Les teves ulleres, el teu dentista i el teu audiòfon, a la pública
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Front Amplio inclourà ulleres, audiòfons i dentista a la sanitat pública.

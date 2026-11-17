@@ -1,7 +1,7 @@
 ---
 draft: false
 url: gafas-audifonos-dentista-publicos
-title: Gafas, audífonos y dentista públicos
+title: Tus gafas, tu dentista y tu audífono, en la pública
 created_by: admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio incluirá gafas, audífonos y dentista en la sanidad pública
