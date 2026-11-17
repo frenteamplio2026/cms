@@ -6,7 +6,7 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: Frente Amplio taldeak %10eko zerga sortuko du etxebizitzen metaketaren gainean.
 category: impuestos
-principal: false
+principal: true
 portada: false
 order: 1
 image: null

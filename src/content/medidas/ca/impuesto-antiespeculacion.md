@@ -6,7 +6,7 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Front Ampli crearà un impost del 10% a l'acumulació d'habitatges.
 category: impuestos
-principal: false
+principal: true
 portada: false
 order: 1
 image: null

@@ -6,7 +6,7 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: A Fronte Amplia creará un imposto do 10% á acumulación de vivendas.
 category: impuestos
-principal: false
+principal: true
 portada: false
 order: 1
 image: null

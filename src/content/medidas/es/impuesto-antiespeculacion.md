@@ -6,7 +6,7 @@ created_by: admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio creará un impuesto del 10% a la acumulación de viviendas
 category: impuestos
-principal: false
+principal: true
 portada: false
 order: 1
 faq:
