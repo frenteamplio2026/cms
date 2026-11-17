@@ -1,7 +1,7 @@
 ---
 draft: false
 url: expropiacio-als-fons-voltor
-title: Expropiació als fons voltor
+title: Expropiar als fons voltor i acabar amb els habitatges turístics
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Frente Amplio expropiarà habitatges als fons voltor.
