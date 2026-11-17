@@ -1,7 +1,7 @@
 ---
 draft: false
 url: expropiacion-fondos-buitre
-title: Expropiar a los fondos buitre y acabar con los pisos turísticos
+title: Expropiar a los fondos buitre
 created_by: admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio va a expropiar viviendas a fondos buitre.
