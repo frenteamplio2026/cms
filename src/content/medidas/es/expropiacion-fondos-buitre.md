@@ -3,7 +3,7 @@ draft: false
 url: expropiacion-fondos-buitre
 title: Expropiación a fondos buitre
 created_by: admin <admin@frenteamplio.info>
-updated_by: admin <admin@frenteamplio.info>
+updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio va a expropiar viviendas a fondos buitre.
 category: vivienda
 principal: true

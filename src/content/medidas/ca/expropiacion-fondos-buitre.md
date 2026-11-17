@@ -5,7 +5,7 @@ title: Expropiació als fons voltor
 created_by: admin <admin@frenteamplio.info>
 updated_by: admin <admin@frenteamplio.info>
 summary: El Frente Amplio expropiarà habitatges als fons voltor.
-description: El Frente Amplio proposa expropiar habitatges de grans empreses i
+description: El Front Ampli proposa expropiar habitatges de grans empreses i
   fons d’inversió a un preu just per ampliar el parc públic de lloguer social.
 category: vivienda
 principal: true
@@ -13,7 +13,7 @@ portada: true
 order: 10
 image: null
 faq:
-  - question: Per què proposa el Frente Amplio expropiar habitatges de grans empreses?
+  - question: Per què proposa el Front Ampli expropiar habitatges de grans empreses?
     answer: >-
       Segons l’informe El problema de la concentración inmobiliaria en España,
       elaborat pel Ministeri de Consum i el CSIC, entre 2008 i 2022 els immobles
@@ -36,7 +36,7 @@ faq:
 
 
       La proposta s’adreça a la concentració corporativa d’habitatges, sense estendre l’expropiació a les famílies que tenen el seu habitatge habitual o un pis llogat. La finalitat és que una proporció més gran del parc residencial es gestioni públicament i es destini al lloguer social.
-  - question: El Frente Amplio proposa expropiar habitatges a petits propietaris?
+  - question: El Front Ampli proposa expropiar habitatges a petits propietaris?
     answer: No. La proposta afecta únicament grans propietaris corporatius privats.
       Les famílies que tenen un habitatge en propietat o un pis llogat en queden
       excloses.
@@ -44,6 +44,6 @@ faq:
     answer: Sí. La proposta preveu el pagament d’un preu just pels habitatges
       incorporats al parc públic.
 ---
-Des del Frente Amplio volem recuperar per al parc públic habitatges que han estat adquirits i acumulats per grans empreses i fons d’inversió. La mesura busca reduir el pes dels propietaris corporatius en el mercat residencial i ampliar l’oferta pública de lloguer social.
+Des del Front Ampli volem recuperar per al parc públic habitatges que han estat adquirits i acumulats per grans empreses i fons d’inversió. La mesura busca reduir el pes dels propietaris corporatius en el mercat residencial i ampliar l’oferta pública de lloguer social.
 
 Proposem una llei estatal per expropiar habitatges de fons d’inversió i grans propietaris corporatius i incorporar-los al parc públic de lloguer social. La mesura s’aplicaria progressivament a les empreses que acumulen grans quantitats d’habitatges, mitjançant el pagament d’un preu just. Les famílies propietàries del seu habitatge o d’un pis de lloguer en quedarien excloses.
