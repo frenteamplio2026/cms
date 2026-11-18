@@ -38,5 +38,5 @@ Desde el Frente Amplio estamos encantadas y encantados con que nuestro proyecto 
 **Esta es la información del acto**
 
 <div class="embed">
-<img src="https://frenteamplio.info/b0509f7c-adc5-4f29-a380-d64672b51a3e" alt="Descripción de la imagen" style="width: 100%; height: auto;">
+<img src="https://frenteamplio.info/b0509f7c-adc5-4f29-a380-d64672b51a3e" alt="Cartel de Barcelona" style="width: 100%; height: auto;">
 </div><!--embed-->
