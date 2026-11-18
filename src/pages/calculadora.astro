@@ -790,7 +790,7 @@ const SEC_PERSONA_TRAB = {
     N('gastos', 'Gastos deducibles de la actividad', 8000, { u: '€/año', hint: 'Sin contar tu cuota de autónomos, que se calcula aparte.' }),
     N('edad', 'Edad', 35, { u: 'años' }),
     C('tarifaPlana', 'Tengo tarifa plana (80 €/mes)', false),
-    C('rebajaAuto', 'Aplicar también a autónomos la rebaja del IRPF hasta 27.000 €', false, { tag: 'Supuesto', hint: 'El programa la plantea para las rentas del trabajo; no dice si llega a autónomos.' }),
+    C('rebajaAuto', 'Aplicar también a autónomos la rebaja del IRPF hasta 27.000 €', true),
     L('irpf25', 'tramo150'),
   ]},
 };
@@ -1015,8 +1015,8 @@ function defaults() {
   for (const s of [...Object.values(SEC_PERSONA_TRAB), ...SEC_COMUNES, ...SEC_EMPRESA]) for (const f of s.fields) if (f.k) d[f.k] = f.def;
   return d;
 }
-// Estado vacío: importes a 0, casillas sin marcar; se mantienen edad, jornada, personas y opciones de los desplegables
-const KEEP = { edad: 35, jornada: 40, personas: 1, compraTipo: 8 };
+// Estado vacío: importes a 0 y casillas sin marcar, salvo la rebaja del IRPF para autónomos
+const KEEP = { edad: 35, jornada: 40, personas: 1, compraTipo: 8, rebajaAuto: true };
 function zeroState() {
   const d = defaults();
   for (const k in d) {
@@ -1449,7 +1449,7 @@ const MEDIDAS = [
   ['Impuesto a las grandes herencias', 'Impuesto estatal complementario de Sucesiones para lo que se reciba por encima de 1 M€ por beneficiario, con tarifa progresiva hasta el 34 % y descontando lo pagado a la comunidad. Límite de 10 M€ por heredero: lo que lo supere tributa al 100 %, salvo una vivienda. Mantiene las reducciones por parentesco, vivienda habitual y empresa familiar.', 's', 'Por encima de 10 M€ por heredero, después de reducciones y sin contar la vivienda habitual heredada, todo va a impuestos. Tarifa estatal de Sucesiones sin coeficientes por patrimonio previo, con reducciones del 95 % por vivienda habitual (hasta 122.606 €) y empresa familiar para cónyuge, hijos y padres.', 'herencias'],
   ['Impuesto a grandes inmuebles', 'Un impuesto adicional sobre las propiedades de más de 1 M€ y un IBI con tipos progresivos según el valor catastral y más alto para grandes tenedores.', 's', 'Sin tipos en el programa: mínimo estatal por inmueble del 0,6 % del valor catastral hasta 2 M€, 0,8 % de 2 a 5 M€ y 1 % por encima, descontando el IBI que ya se paga.', 'inmuebles'],
   ['Base del ahorro', 'Equiparar poco a poco la tributación del capital y la del trabajo.', 's', 'El programa no da la escala. Se usa un supuesto propio, de 7 tramos del 19 % al 40 %, aplicado a intereses, dividendos y ganancias.', 'ahorro'],
-  ['IRPF de las rentas bajas', 'Ampliar la reducción por rendimientos del trabajo para que quien cobre el SMI de 2027 (18.000 €) no pague IRPF, con una reducción que baja de forma paulatina hasta desaparecer en 27.000 €.', 's', 'Reducción que deja a cero la cuota de un sueldo de 18.000 € y baja en línea recta hasta 27.000 € brutos. Se mantiene la deducción actual por SMI.', 'irpf25'],
+  ['IRPF de las rentas bajas', 'Ampliar la reducción por rendimientos del trabajo para que quien cobre el SMI de 2027 (18.000 €) no pague IRPF, con una reducción que baja de forma paulatina hasta desaparecer en 27.000 €.', 's', 'Reducción que deja a cero la cuota de un sueldo de 18.000 € y baja en línea recta hasta 27.000 € brutos. Se aplica también por defecto a autónomos. Se mantiene la deducción actual por SMI.', 'irpf25'],
   ['IRPF de las rentas altas', 'Más tramos desde 120.000 € y tipos marginales crecientes hasta el 52 % a partir de 300.000 €, como en el programa de Sumar de 2023.', 's', 'Tramos intermedios propios: 47 % de 120.000 a 200.000 €, 50 % hasta 300.000 € y 52 % por encima, sobre toda la base general.', 'tramo150'],
   ['Planes de pensiones individuales', 'Suprimir las deducciones por aportaciones a planes de pensiones privados individuales.', 'm', 'La aportación deja de reducir la base general.', 'planes'],
   ['Sociedades: mínimo del 20 %', 'Tributación mínima efectiva del 20 % para grandes empresas y multinacionales, sin subir la carga de las pymes. Compensación de pérdidas limitada a 4 años, fin de la consolidación fiscal y de la exención de dividendos de fuera de la UE.', 's', 'Grandes empresas: 20 M€ o más de cifra de negocios. Mínimo del 20 % sobre el resultado contable.', 'sociedades'],
