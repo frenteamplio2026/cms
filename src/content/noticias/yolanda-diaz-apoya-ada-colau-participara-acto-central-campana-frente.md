@@ -33,10 +33,8 @@ Por eso, esperamos que otra de esas medidas frenteamplistas y que parecen estar 
 
 Sabemos que el frenteamplismo está de moda en los programas electorales. Lo estamos viendo a diario en los anuncios sobre vivienda, en la expectación que ha generado la prestación universal por crianza, o en algunas de nuestras propuestas fiscales para los ricos. 
 
-Desde el Frente Amplio estamos encantadas y encantados con que nuestro proyecto de país genere ilusión en las fuerzas progresistas. Pero también tenemos claro que sin Yolanda Díaz, tener un contrato indefinido no sería la norma en España; que sin Ada Colau, tener un alquiler indefinido a un precio asequible no será más que otro anuncio caído en el olvido.\
-\
-**Esta es la información del acto**
+Desde el Frente Amplio estamos encantadas y encantados con que nuestro proyecto de país genere ilusión en las fuerzas progresistas. Pero también tenemos claro que sin Yolanda Díaz, tener un contrato indefinido no sería la norma en España; que sin Ada Colau, tener un alquiler indefinido a un precio asequible no será más que otro anuncio caído en el olvido.
 
 <div class="embed">
-<img src="src/assets/noticias/fa-acte-central-21_11-1080x1440.jpg" alt="Cartel de Barcelona" style="width: 100%; height: auto;">
+<img src="https://frenteamplio.info/assets/noticias/fa-acte-central-21_11-1080x1440.jpg" alt="Cartel de Barcelona" style="width: 100%; height: auto;">
 </div><!--embed-->
