@@ -35,8 +35,8 @@ Sabemos que el frenteamplismo está de moda en los programas electorales. Lo est
 
 Desde el Frente Amplio estamos encantadas y encantados con que nuestro proyecto de país genere ilusión en las fuerzas progresistas. Pero también tenemos claro que sin Yolanda Díaz, tener un contrato indefinido no sería la norma en España; que sin Ada Colau, tener un alquiler indefinido a un precio asequible no será más que otro anuncio caído en el olvido.\
 \
-**Esta es la información del acto:**
+**Esta es la información del acto**
 
-**¿Cuándo?** Sábado 21 de noviembre, 11.30 horas\
-**¿Dónde?** Parc de Sant Martí, Barcelona.\
-**Participan**: Gerardo Pisarello, Ada Colau, Yolanda Díaz Ernest Urtasun y Emilio Delgado.
+<div class="embed">
+<img src="https://frenteamplio.info/b0509f7c-adc5-4f29-a380-d64672b51a3e" alt="Descripción de la imagen" style="width: 100%; height: auto;">
+</div><!--embed-->
