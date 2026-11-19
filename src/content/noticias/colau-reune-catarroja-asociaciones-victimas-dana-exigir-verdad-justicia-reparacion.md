@@ -17,7 +17,7 @@ image: /uploads/noticias/photo_6051000156154433973_w.jpg
 image_caption: Ada Colau y Toni Valero en la reunión con las asociaciones de
   víctimas de la DANA
 hide_image: false
-featured: false
+featured: true
 ---
 ​La reunión aborda tanto la exigencia de responsabilidades institucionales y prevención futura como el drama habitacional que sufren los municipios afectados, donde el precio del alquiler en Catarroja se ha disparado un 23% tras la catástrofe.
 
