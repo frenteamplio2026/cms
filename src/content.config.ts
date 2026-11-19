@@ -36,7 +36,13 @@ const medidas = defineCollection({
     title: z.string().max(160).nullish(),
     summary: z.string().nullish(),
     description: z.string().nullish(), // para buscadores y redes; si falta, se usa el resumen
-    category: z.enum(['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior']),
+    key_data: z.string().nullish(),
+    category: z.enum([
+      'vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior',
+      'derechos-sociales', 'emprendimiento-industria', 'agricultura', 'despoblacion',
+      'empleo-publico', 'territorios', 'municipalismo', 'economia', 'democracia-digital',
+      'igualdad', 'migraciones', 'democracia',
+    ]),
     principal: z.boolean().nullish().transform((v) => v ?? false),
     portada: z.boolean().nullish().transform((v) => v ?? false),
     order: z.number().nullish(),

@@ -1,6 +1,6 @@
 ---
 import { withBase } from '../lib/url';
-import { CATEGORY_KEYS, SHOW_CATEGORIES, TEXT, type Listing } from '../lib/programa';
+import { CATEGORY_KEYS, TEXT, type Listing } from '../lib/programa';
 
 interface Props {
   listings: Listing[];
@@ -10,7 +10,7 @@ const { listings, current } = Astro.props;
 const isCategory = (l: Listing) => (CATEGORY_KEYS as readonly string[]).includes(l.key);
 // Primero «Todas» y «Principales», luego la raya y las categorías.
 const general = listings.filter((l) => !isCategory(l));
-const categories = SHOW_CATEGORIES ? listings.filter(isCategory) : [];
+const categories = listings.filter(isCategory);
 // Al cambiar de listado, la página se abre a la altura de las etiquetas, como si fuera un filtro.
 const href = (l: Listing) => `${withBase(l.path)}#medidas`;
 ---

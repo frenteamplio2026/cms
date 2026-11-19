@@ -1,13 +1,15 @@
 ---
 // Página de una medida en un idioma: /programa/<medida>/, /cat/programa/<mesura>/…
 import { render } from 'astro:content';
+import { createSatteriMarkdownProcessor } from '@astrojs/markdown-satteri';
 import Base from '../layouts/Base.astro';
 import Faq from './Faq.astro';
+import MeasureCard from './MeasureCard.astro';
 import ShareButtons from './ShareButtons.astro';
 import { withBase } from '../lib/url';
 import { HOME_NAME, LANGS, homePath } from '../lib/i18n';
 import {
-  PROGRAM_OG_IMAGE, SHOW_CATEGORIES, SHOW_MEASURE_IMAGE, TEXT, categoryName, categoryUrl, descriptionOf, imagesOf, modifiedOf, paragraphsOf, programUrl, publishedOf, withoutLinks,
+  PROGRAM_OG_IMAGE, SHOW_CATEGORIES, SHOW_MEASURE_IMAGE, TEXT, altOf, categoryName, categoryUrl, descriptionOf, getMedidas, imagesOf, modifiedOf, paragraphsOf, programUrl, publishedOf, withoutLinks,
   translationsOf, urlOf, faqAnchors, type Medida,
 } from '../lib/programa';
 import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
@@ -18,9 +20,12 @@ interface Props {
 }
 const { medida } = Astro.props;
 const { lang, title, summary } = medida;
-const { category, faq } = medida.data;
+const { category, faq, key_data } = medida.data;
 const t = TEXT[lang];
 const { Content } = await render(medida.entry);
+const keyDataHtml = key_data?.trim()
+  ? (await (await createSatteriMarkdownProcessor({ syntaxHighlight: false })).render(key_data)).code
+  : undefined;
 const images = await imagesOf(medida);
 const description = descriptionOf(medida);
 const url = new URL(Astro.url.pathname, Astro.site).href;
@@ -30,6 +35,14 @@ const locale: Record<typeof lang, string> = { es: 'es-ES', ca: 'ca-ES', gl: 'gl-
 const dateFormat = new Intl.DateTimeFormat(locale[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const formatDate = (date: Date) => dateFormat.format(date);
 const anchors = faqAnchors(faq);
+const measures = await getMedidas(lang);
+const index = measures.findIndex((m) => m.key === medida.key);
+if (index === -1) throw new Error(`Medida no encontrada en el listado: ${lang}/${medida.key}`);
+const neighbors = await Promise.all([
+  measures[index - 1], measures[index + 1],
+].filter((measure) => measure !== undefined).map(async (measure) => ({
+  measure, images: await imagesOf(measure),
+})));
 
 // La misma medida en otros idiomas; si no está traducida a alguno, el selector lleva a su programa.
 const others = await translationsOf(medida);
@@ -96,9 +109,27 @@ const graph = {
       </dl>}
       <ShareButtons url={url} title={title} label={t.share} labelFor={t.shareOn} />
     </header>
+    {keyDataHtml && <div class="measure-key-data">
+      <h3>{t.keyData}</h3>
+      <Fragment set:html={keyDataHtml} />
+    </div>}
     <div class="measure-body">
       <Content />
     </div>
     <Faq items={faq} title={t.faq} />
+    {neighbors.length > 0 && <section class="measure-neighbors" aria-labelledby="other-measures-title">
+      <h3 id="other-measures-title">{t.otherMeasures}</h3>
+      <nav class="measure-neighbors-grid" aria-labelledby="other-measures-title">
+        {neighbors.map(({ measure, images }) => (
+          <MeasureCard
+            title={measure.title}
+            summary={measure.summary}
+            href={withBase(urlOf(measure))}
+            thumb={images?.thumb}
+            alt={altOf(measure)}
+          />
+        ))}
+      </nav>
+    </section>}
   </article>
 </Base>

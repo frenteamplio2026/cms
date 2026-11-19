@@ -62,20 +62,40 @@
 
     const PROGRAM_TEXT = {
       es: {
-        prefix: '', back: '← Todo el programa', faq: 'Preguntas y respuestas',
-        categories: { vivienda: 'Vivienda', 'cambio-climatico': 'Cambio climático', sanidad: 'Sanidad', impuestos: 'Impuestos', trabajo: 'Trabajo', exterior: 'Exterior' },
+        prefix: '', back: '← Todo el programa', faq: 'Preguntas y respuestas', keyData: 'Los datos clave',
+        categories: {
+          vivienda: 'Garantizar el derecho a la vivienda', 'cambio-climatico': 'Transición ecológica', sanidad: 'Servicios públicos de calidad', impuestos: 'Reforma fiscal', trabajo: 'Salarios y pensiones dignos, precios asequibles', exterior: 'Seguridad humana, paz, solidaridad y Europa',
+          'derechos-sociales': 'Derechos sociales para una vida digna', 'emprendimiento-industria': 'Estado emprendedor y política industrial', agricultura: 'Agricultura, ganadería y pesca sostenibles', despoblacion: 'Despoblación e insularidad',
+          'empleo-publico': 'Empleo público de calidad', territorios: 'Financiación autonómica y vertebración territorial', municipalismo: 'Ayuntamientos con recursos y autonomía', economia: 'Democracia económica',
+          'democracia-digital': 'Poder digital y pluralismo informativo', igualdad: 'Igualdad y más derechos', migraciones: 'Migraciones y antirracismo', democracia: 'Democracia avanzada',
+        },
       },
       ca: {
-        prefix: 'cat/', back: '← Tot el programa', faq: 'Preguntes i respostes',
-        categories: { vivienda: 'Habitatge', 'cambio-climatico': 'Canvi climàtic', sanidad: 'Sanitat', impuestos: 'Impostos', trabajo: 'Treball', exterior: 'Exterior' },
+        prefix: 'cat/', back: '← Tot el programa', faq: 'Preguntes i respostes', keyData: 'Les dades clau',
+        categories: {
+          vivienda: "Garantir el dret a l'habitatge", 'cambio-climatico': 'Transició ecològica', sanidad: 'Serveis públics de qualitat', impuestos: 'Reforma fiscal', trabajo: 'Salaris i pensions dignes, preus assequibles', exterior: 'Seguretat humana, pau, solidaritat i Europa',
+          'derechos-sociales': 'Drets socials per a una vida digna', 'emprendimiento-industria': 'Estat emprenedor i política industrial', agricultura: 'Agricultura, ramaderia i pesca sostenibles', despoblacion: 'Despoblament i insularitat',
+          'empleo-publico': 'Ocupació pública de qualitat', territorios: 'Finançament autonòmic i vertebració territorial', municipalismo: 'Ajuntaments amb recursos i autonomia', economia: 'Democràcia econòmica',
+          'democracia-digital': 'Poder digital i pluralisme informatiu', igualdad: 'Igualtat i més drets', migraciones: 'Migracions i antiracisme', democracia: 'Democràcia avançada',
+        },
       },
       gl: {
-        prefix: 'gal/', back: '← Todo o programa', faq: 'Preguntas e respostas',
-        categories: { vivienda: 'Vivenda', 'cambio-climatico': 'Cambio climático', sanidad: 'Sanidade', impuestos: 'Impostos', trabajo: 'Traballo', exterior: 'Exterior' },
+        prefix: 'gal/', back: '← Todo o programa', faq: 'Preguntas e respostas', keyData: 'Os datos clave',
+        categories: {
+          vivienda: 'Garantir o dereito á vivenda', 'cambio-climatico': 'Transición ecolóxica', sanidad: 'Servizos públicos de calidade', impuestos: 'Reforma fiscal', trabajo: 'Salarios e pensións dignos, prezos accesibles', exterior: 'Seguridade humana, paz, solidariedade e Europa',
+          'derechos-sociales': 'Dereitos sociais para unha vida digna', 'emprendimiento-industria': 'Estado emprendedor e política industrial', agricultura: 'Agricultura, gandaría e pesca sostibles', despoblacion: 'Despoboamento e insularidade',
+          'empleo-publico': 'Emprego público de calidade', territorios: 'Financiamento autonómico e vertebración territorial', municipalismo: 'Concellos con recursos e autonomía', economia: 'Democracia económica',
+          'democracia-digital': 'Poder dixital e pluralismo informativo', igualdad: 'Igualdade e máis dereitos', migraciones: 'Migracións e antirracismo', democracia: 'Democracia avanzada',
+        },
       },
       eu: {
-        prefix: 'eu/', back: '← Programa osoa', faq: 'Galderak eta erantzunak',
-        categories: { vivienda: 'Etxebizitza', 'cambio-climatico': 'Klima-aldaketa', sanidad: 'Osasuna', impuestos: 'Zergak', trabajo: 'Lana', exterior: 'Kanpo-politika' },
+        prefix: 'eu/', back: '← Programa osoa', faq: 'Galderak eta erantzunak', keyData: 'Datu nagusiak',
+        categories: {
+          vivienda: 'Etxebizitzarako eskubidea bermatzea', 'cambio-climatico': 'Trantsizio ekologikoa', sanidad: 'Kalitatezko zerbitzu publikoak', impuestos: 'Erreforma fiskala', trabajo: 'Soldata eta pentsio duinak, prezio eskuragarriak', exterior: 'Giza segurtasuna, bakea, elkartasuna eta Europa',
+          'derechos-sociales': 'Bizitza duin baterako eskubide sozialak', 'emprendimiento-industria': 'Estatu ekintzailea eta industria-politika', agricultura: 'Nekazaritza, abeltzaintza eta arrantza jasangarriak', despoblacion: 'Despopulazioa eta uharte-izaera',
+          'empleo-publico': 'Kalitatezko enplegu publikoa', territorios: 'Autonomia-erkidegoen finantzaketa eta lurralde-egituraketa', municipalismo: 'Baliabideak eta autonomia dituzten udalak', economia: 'Demokrazia ekonomikoa',
+          'democracia-digital': 'Botere digitala eta informazio-aniztasuna', igualdad: 'Berdintasuna eta eskubide gehiago', migraciones: 'Migrazioak eta arrazakeriaren aurkako borroka', democracia: 'Demokrazia aurreratua',
+        },
       },
     };
 
@@ -84,10 +104,10 @@
       return ['ca', 'gl', 'eu'].find((locale) => entry.getIn(['i18n', locale, 'data']) === data) || 'es';
     }
     const PROGRAM_RESERVED = {
-      es: ['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior', 'todas', 'principales'],
-      ca: ['habitatge', 'canvi-climatic', 'sanitat', 'impostos', 'treball', 'exterior', 'totes', 'principals'],
-      gl: ['vivenda', 'cambio-climatico', 'sanidade', 'impostos', 'traballo', 'exterior', 'todas', 'principais'],
-      eu: ['etxebizitza', 'klima-aldaketa', 'osasuna', 'zergak', 'lana', 'kanpo-politika', 'guztiak', 'nagusiak'],
+      es: ['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior', 'derechos-sociales', 'emprendimiento-industria', 'agricultura', 'despoblacion', 'empleo-publico', 'territorios', 'municipalismo', 'economia', 'democracia-digital', 'igualdad', 'migraciones', 'democracia', 'todas', 'principales'],
+      ca: ['habitatge', 'canvi-climatic', 'sanitat', 'impostos', 'treball', 'exterior', 'drets-socials', 'emprenedoria-industria', 'agricultura', 'despoblament', 'ocupacio-publica', 'territoris', 'municipalisme', 'economia', 'democracia-digital', 'igualtat', 'migracions', 'democracia', 'totes', 'principals'],
+      gl: ['vivenda', 'cambio-climatico', 'sanidade', 'impostos', 'traballo', 'exterior', 'dereitos-sociais', 'emprendemento-industria', 'agricultura', 'despoboamento', 'emprego-publico', 'territorios', 'municipalismo', 'economia', 'democracia-digital', 'igualdade', 'migracions', 'democracia', 'todas', 'principais'],
+      eu: ['etxebizitza', 'klima-aldaketa', 'osasuna', 'zergak', 'lana', 'kanpo-politika', 'gizarte-eskubideak', 'ekintzailetza-industria', 'nekazaritza', 'despopulazioa', 'enplegu-publikoa', 'lurraldeak', 'udalismoa', 'ekonomia', 'demokrazia-digitala', 'berdintasuna', 'migrazioak', 'demokrazia', 'guztiak', 'nagusiak'],
     };
 
     function newUrl(collection, title, locale = 'es') {
@@ -269,6 +289,10 @@
             h('header', { className: 'measure-head' },
               h('h1', null, data.get('title')),
               h('p', { className: 'measure-summary' }, data.get('summary')),
+            ),
+            data.get('key_data') && String(data.get('key_data')).trim() && h('div', { className: 'measure-key-data' },
+              h('h3', null, text.keyData),
+              widgetFor('key_data'),
             ),
             h('div', { className: 'measure-body' }, widgetFor('body')),
             items.length > 0 && h('section', { className: 'faq' },

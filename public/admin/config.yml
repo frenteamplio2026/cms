@@ -110,17 +110,38 @@ collections:
         i18n: duplicate
         widget: select
         options:
-          - { label: Vivienda, value: vivienda }
-          - { label: Cambio climático, value: cambio-climatico }
-          - { label: Sanidad, value: sanidad }
-          - { label: Impuestos, value: impuestos }
-          - { label: Trabajo, value: trabajo }
-          - { label: Exterior, value: exterior }
+          - { label: Garantizar el derecho a la vivienda, value: vivienda }
+          - { label: Transición ecológica, value: cambio-climatico }
+          - { label: Servicios públicos de calidad, value: sanidad }
+          - { label: Reforma fiscal, value: impuestos }
+          - { label: 'Salarios y pensiones dignos, precios asequibles', value: trabajo }
+          - { label: 'Seguridad humana, paz, solidaridad y Europa', value: exterior }
+          - { label: Derechos sociales para una vida digna, value: derechos-sociales }
+          - { label: Estado emprendedor y política industrial, value: emprendimiento-industria }
+          - { label: 'Agricultura, ganadería y pesca sostenibles', value: agricultura }
+          - { label: Despoblación e insularidad, value: despoblacion }
+          - { label: Empleo público de calidad, value: empleo-publico }
+          - { label: Financiación autonómica y vertebración territorial, value: territorios }
+          - { label: Ayuntamientos con recursos y autonomía, value: municipalismo }
+          - { label: Democracia económica, value: economia }
+          - { label: Poder digital y pluralismo informativo, value: democracia-digital }
+          - { label: Igualdad y más derechos, value: igualdad }
+          - { label: Migraciones y antirracismo, value: migraciones }
+          - { label: Democracia avanzada, value: democracia }
       - { name: principal, label: Medida principal, widget: boolean, default: false, required: false, hint: 'Si marcas este campo, la noticia aparecerá en las medidas principales de la página del programa', i18n: duplicate }
       - { name: portada, label: En portada, widget: boolean, default: false, required: false, hint: 'Si marcas este campo, la medida aparecerá en la portada (Home).', i18n: duplicate }
       - { name: order, label: Orden, widget: number, value_type: int, required: false, hint: 'Las medidas con número más bajo salen primero. Sin número, van al final, por orden alfabético.', i18n: duplicate }
       - { name: image, label: Imagen, widget: noticia-image, required: false, hint: 'Para la tarjeta y para compartir en redes. Mínimo 1200 px de ancho. Sin imagen, la tarjeta lleva un bloque naranja.', i18n: duplicate }
       - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.', i18n: true }
+      - name: key_data
+        label: Datos clave
+        i18n: true
+        widget: markdown
+        required: false
+        hint: 'Opcional. Se muestra antes del texto de la medida.'
+        modes: [rich_text]
+        buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list]
+        editor_components: []
       - name: body
         label: Texto
         i18n: true

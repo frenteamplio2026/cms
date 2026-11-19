@@ -69,6 +69,7 @@ Cómo salen solas, gastando minutos de Actions solo mientras hay algo programado
 
 Una medida se publica en un idioma cuando tiene título, resumen y texto en ese idioma. La categoría,
 «Principal», el orden y la imagen se ponen una vez, en castellano, y valen para todos.
+«Datos clave» es opcional, se traduce por idioma y aparece con formato y un título automático antes del texto de la medida.
 
 Decap enseña dos paneles. El de la derecha es o el otro idioma o la vista previa:
 

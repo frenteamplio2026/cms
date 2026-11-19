@@ -26,46 +26,123 @@ export interface Medida {
 /* ---------- Categorías y textos de la interfaz ---------- */
 
 /** Categorías, en el orden de la barra. La clave es lo que guarda /admin; las mismas que allí. */
-export const CATEGORY_KEYS = ['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior'] as const;
+export const CATEGORY_KEYS = [
+  'vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior',
+  'derechos-sociales', 'emprendimiento-industria', 'agricultura', 'despoblacion',
+  'empleo-publico', 'territorios', 'municipalismo', 'economia', 'democracia-digital',
+  'igualdad', 'migraciones', 'democracia',
+] as const;
 export type Category = (typeof CATEGORY_KEYS)[number];
 
 // Nombre en la etiqueta, URL y de qué trata (para la descripción de la página). Revisar con traducción.
 const CATEGORIES: Record<Category, Record<Lang, { name: string; slug: string; about: string }>> = {
   vivienda: {
-    es: { name: 'Vivienda', slug: 'vivienda', about: 'vivienda' },
-    ca: { name: 'Habitatge', slug: 'habitatge', about: 'habitatge' },
-    gl: { name: 'Vivenda', slug: 'vivenda', about: 'vivenda' },
-    eu: { name: 'Etxebizitza', slug: 'etxebizitza', about: 'etxebizitza' },
+    es: { name: 'Garantizar el derecho a la vivienda', slug: 'vivienda', about: 'el derecho a la vivienda' },
+    ca: { name: "Garantir el dret a l'habitatge", slug: 'habitatge', about: "el dret a l'habitatge" },
+    gl: { name: 'Garantir o dereito á vivenda', slug: 'vivenda', about: 'o dereito á vivenda' },
+    eu: { name: 'Etxebizitzarako eskubidea bermatzea', slug: 'etxebizitza', about: 'etxebizitzarako eskubidea' },
   },
   'cambio-climatico': {
-    es: { name: 'Cambio climático', slug: 'cambio-climatico', about: 'cambio climático' },
-    ca: { name: 'Canvi climàtic', slug: 'canvi-climatic', about: 'canvi climàtic' },
-    gl: { name: 'Cambio climático', slug: 'cambio-climatico', about: 'cambio climático' },
-    eu: { name: 'Klima-aldaketa', slug: 'klima-aldaketa', about: 'klima-aldaketa' },
+    es: { name: 'Transición ecológica', slug: 'cambio-climatico', about: 'transición ecológica' },
+    ca: { name: 'Transició ecològica', slug: 'canvi-climatic', about: 'transició ecològica' },
+    gl: { name: 'Transición ecolóxica', slug: 'cambio-climatico', about: 'transición ecolóxica' },
+    eu: { name: 'Trantsizio ekologikoa', slug: 'klima-aldaketa', about: 'trantsizio ekologikoa' },
   },
   sanidad: {
-    es: { name: 'Sanidad', slug: 'sanidad', about: 'sanidad' },
-    ca: { name: 'Sanitat', slug: 'sanitat', about: 'sanitat' },
-    gl: { name: 'Sanidade', slug: 'sanidade', about: 'sanidade' },
-    eu: { name: 'Osasuna', slug: 'osasuna', about: 'osasuna' },
+    es: { name: 'Servicios públicos de calidad', slug: 'sanidad', about: 'servicios públicos de calidad' },
+    ca: { name: 'Serveis públics de qualitat', slug: 'sanitat', about: 'serveis públics de qualitat' },
+    gl: { name: 'Servizos públicos de calidade', slug: 'sanidade', about: 'servizos públicos de calidade' },
+    eu: { name: 'Kalitatezko zerbitzu publikoak', slug: 'osasuna', about: 'kalitatezko zerbitzu publikoak' },
   },
   impuestos: {
-    es: { name: 'Impuestos', slug: 'impuestos', about: 'impuestos' },
-    ca: { name: 'Impostos', slug: 'impostos', about: 'impostos' },
-    gl: { name: 'Impostos', slug: 'impostos', about: 'impostos' },
-    eu: { name: 'Zergak', slug: 'zergak', about: 'zergak' },
+    es: { name: 'Reforma fiscal', slug: 'impuestos', about: 'reforma fiscal' },
+    ca: { name: 'Reforma fiscal', slug: 'impostos', about: 'reforma fiscal' },
+    gl: { name: 'Reforma fiscal', slug: 'impostos', about: 'reforma fiscal' },
+    eu: { name: 'Erreforma fiskala', slug: 'zergak', about: 'erreforma fiskala' },
   },
   trabajo: {
-    es: { name: 'Trabajo', slug: 'trabajo', about: 'trabajo' },
-    ca: { name: 'Treball', slug: 'treball', about: 'treball' },
-    gl: { name: 'Traballo', slug: 'traballo', about: 'traballo' },
-    eu: { name: 'Lana', slug: 'lana', about: 'lana' },
+    es: { name: 'Salarios y pensiones dignos, precios asequibles', slug: 'trabajo', about: 'salarios y pensiones dignos y precios asequibles' },
+    ca: { name: 'Salaris i pensions dignes, preus assequibles', slug: 'treball', about: 'salaris i pensions dignes i preus assequibles' },
+    gl: { name: 'Salarios e pensións dignos, prezos accesibles', slug: 'traballo', about: 'salarios e pensións dignos e prezos accesibles' },
+    eu: { name: 'Soldata eta pentsio duinak, prezio eskuragarriak', slug: 'lana', about: 'soldata eta pentsio duinak eta prezio eskuragarriak' },
   },
   exterior: {
-    es: { name: 'Exterior', slug: 'exterior', about: 'política exterior' },
-    ca: { name: 'Exterior', slug: 'exterior', about: 'política exterior' },
-    gl: { name: 'Exterior', slug: 'exterior', about: 'política exterior' },
-    eu: { name: 'Kanpo-politika', slug: 'kanpo-politika', about: 'kanpo-politika' },
+    es: { name: 'Seguridad humana, paz, solidaridad y Europa', slug: 'exterior', about: 'seguridad humana, paz, solidaridad y Europa' },
+    ca: { name: 'Seguretat humana, pau, solidaritat i Europa', slug: 'exterior', about: 'seguretat humana, pau, solidaritat i Europa' },
+    gl: { name: 'Seguridade humana, paz, solidariedade e Europa', slug: 'exterior', about: 'seguridade humana, paz, solidariedade e Europa' },
+    eu: { name: 'Giza segurtasuna, bakea, elkartasuna eta Europa', slug: 'kanpo-politika', about: 'giza segurtasuna, bakea, elkartasuna eta Europa' },
+  },
+  'derechos-sociales': {
+    es: { name: 'Derechos sociales para una vida digna', slug: 'derechos-sociales', about: 'derechos sociales para una vida digna' },
+    ca: { name: 'Drets socials per a una vida digna', slug: 'drets-socials', about: 'drets socials per a una vida digna' },
+    gl: { name: 'Dereitos sociais para unha vida digna', slug: 'dereitos-sociais', about: 'dereitos sociais para unha vida digna' },
+    eu: { name: 'Bizitza duin baterako eskubide sozialak', slug: 'gizarte-eskubideak', about: 'bizitza duin baterako eskubide sozialak' },
+  },
+  'emprendimiento-industria': {
+    es: { name: 'Estado emprendedor y política industrial', slug: 'emprendimiento-industria', about: 'Estado emprendedor y política industrial' },
+    ca: { name: 'Estat emprenedor i política industrial', slug: 'emprenedoria-industria', about: 'Estat emprenedor i política industrial' },
+    gl: { name: 'Estado emprendedor e política industrial', slug: 'emprendemento-industria', about: 'Estado emprendedor e política industrial' },
+    eu: { name: 'Estatu ekintzailea eta industria-politika', slug: 'ekintzailetza-industria', about: 'estatu ekintzailea eta industria-politika' },
+  },
+  agricultura: {
+    es: { name: 'Agricultura, ganadería y pesca sostenibles', slug: 'agricultura', about: 'agricultura, ganadería y pesca sostenibles' },
+    ca: { name: 'Agricultura, ramaderia i pesca sostenibles', slug: 'agricultura', about: 'agricultura, ramaderia i pesca sostenibles' },
+    gl: { name: 'Agricultura, gandaría e pesca sostibles', slug: 'agricultura', about: 'agricultura, gandaría e pesca sostibles' },
+    eu: { name: 'Nekazaritza, abeltzaintza eta arrantza jasangarriak', slug: 'nekazaritza', about: 'nekazaritza, abeltzaintza eta arrantza jasangarriak' },
+  },
+  despoblacion: {
+    es: { name: 'Despoblación e insularidad', slug: 'despoblacion', about: 'despoblación e insularidad' },
+    ca: { name: 'Despoblament i insularitat', slug: 'despoblament', about: 'despoblament i insularitat' },
+    gl: { name: 'Despoboamento e insularidade', slug: 'despoboamento', about: 'despoboamento e insularidade' },
+    eu: { name: 'Despopulazioa eta uharte-izaera', slug: 'despopulazioa', about: 'despopulazioa eta uharte-izaera' },
+  },
+  'empleo-publico': {
+    es: { name: 'Empleo público de calidad', slug: 'empleo-publico', about: 'empleo público de calidad' },
+    ca: { name: 'Ocupació pública de qualitat', slug: 'ocupacio-publica', about: 'ocupació pública de qualitat' },
+    gl: { name: 'Emprego público de calidade', slug: 'emprego-publico', about: 'emprego público de calidade' },
+    eu: { name: 'Kalitatezko enplegu publikoa', slug: 'enplegu-publikoa', about: 'kalitatezko enplegu publikoa' },
+  },
+  territorios: {
+    es: { name: 'Financiación autonómica y vertebración territorial', slug: 'territorios', about: 'financiación autonómica y vertebración territorial' },
+    ca: { name: 'Finançament autonòmic i vertebració territorial', slug: 'territoris', about: 'finançament autonòmic i vertebració territorial' },
+    gl: { name: 'Financiamento autonómico e vertebración territorial', slug: 'territorios', about: 'financiamento autonómico e vertebración territorial' },
+    eu: { name: 'Autonomia-erkidegoen finantzaketa eta lurralde-egituraketa', slug: 'lurraldeak', about: 'autonomia-erkidegoen finantzaketa eta lurralde-egituraketa' },
+  },
+  municipalismo: {
+    es: { name: 'Ayuntamientos con recursos y autonomía', slug: 'municipalismo', about: 'ayuntamientos con recursos y autonomía' },
+    ca: { name: 'Ajuntaments amb recursos i autonomia', slug: 'municipalisme', about: 'ajuntaments amb recursos i autonomia' },
+    gl: { name: 'Concellos con recursos e autonomía', slug: 'municipalismo', about: 'concellos con recursos e autonomía' },
+    eu: { name: 'Baliabideak eta autonomia dituzten udalak', slug: 'udalismoa', about: 'baliabideak eta autonomia dituzten udalak' },
+  },
+  economia: {
+    es: { name: 'Democracia económica', slug: 'economia', about: 'democracia económica' },
+    ca: { name: 'Democràcia econòmica', slug: 'economia', about: 'democràcia econòmica' },
+    gl: { name: 'Democracia económica', slug: 'economia', about: 'democracia económica' },
+    eu: { name: 'Demokrazia ekonomikoa', slug: 'ekonomia', about: 'demokrazia ekonomikoa' },
+  },
+  'democracia-digital': {
+    es: { name: 'Poder digital y pluralismo informativo', slug: 'democracia-digital', about: 'poder digital y pluralismo informativo' },
+    ca: { name: 'Poder digital i pluralisme informatiu', slug: 'democracia-digital', about: 'poder digital i pluralisme informatiu' },
+    gl: { name: 'Poder dixital e pluralismo informativo', slug: 'democracia-digital', about: 'poder dixital e pluralismo informativo' },
+    eu: { name: 'Botere digitala eta informazio-aniztasuna', slug: 'demokrazia-digitala', about: 'botere digitala eta informazio-aniztasuna' },
+  },
+  igualdad: {
+    es: { name: 'Igualdad y más derechos', slug: 'igualdad', about: 'igualdad y más derechos' },
+    ca: { name: 'Igualtat i més drets', slug: 'igualtat', about: 'igualtat i més drets' },
+    gl: { name: 'Igualdade e máis dereitos', slug: 'igualdade', about: 'igualdade e máis dereitos' },
+    eu: { name: 'Berdintasuna eta eskubide gehiago', slug: 'berdintasuna', about: 'berdintasuna eta eskubide gehiago' },
+  },
+  migraciones: {
+    es: { name: 'Migraciones y antirracismo', slug: 'migraciones', about: 'migraciones y antirracismo' },
+    ca: { name: 'Migracions i antiracisme', slug: 'migracions', about: 'migracions i antiracisme' },
+    gl: { name: 'Migracións e antirracismo', slug: 'migracions', about: 'migracións e antirracismo' },
+    eu: { name: 'Migrazioak eta arrazakeriaren aurkako borroka', slug: 'migrazioak', about: 'migrazioak eta arrazakeriaren aurkako borroka' },
+  },
+  democracia: {
+    es: { name: 'Democracia avanzada', slug: 'democracia', about: 'democracia avanzada' },
+    ca: { name: 'Democràcia avançada', slug: 'democracia', about: 'democràcia avançada' },
+    gl: { name: 'Democracia avanzada', slug: 'democracia', about: 'democracia avanzada' },
+    eu: { name: 'Demokrazia aurreratua', slug: 'demokrazia', about: 'demokrazia aurreratua' },
   },
 };
 
@@ -75,9 +152,7 @@ export const categoryUrl = (c: Category, lang: Lang) => programUrl(lang, CATEGOR
 // Textos de la interfaz. Los de catalán, gallego y euskera son un borrador: revisar con traducción.
 // PDF del programa en cada idioma, como ruta de public/ (p. ej. '/programa/programa-frente-amplio.pdf').
 // Un idioma sin PDF usa el de castellano; sin ninguno, el módulo de descarga sale como «Próximamente».
-// De momento ocultos: la barra de filtros del listado («Todas», «Principales medidas» y las categorías),
-// la etiqueta de categoría de cada medida y el hueco para la imagen en la cabecera de las medidas.
-// Las páginas de categoría y de principales siguen existiendo.
+// De momento ocultos: la etiqueta de categoría de cada medida y el hueco para la imagen en su cabecera.
 // Para volver a mostrarlos, poner a true.
 export const SHOW_CATEGORIES = false;
 export const SHOW_MEASURE_IMAGE = false;
@@ -117,7 +192,9 @@ export const TEXT = {
     breadcrumbs: 'Migas de pan',
     published: 'Publicado',
     updated: 'Actualizado',
+    keyData: 'Los datos clave',
     faq: 'Preguntas y respuestas',
+    otherMeasures: 'Otras medidas',
     share: 'Compartir',
     shareOn: (network: string) => `Compartir en ${network}`,
   },
@@ -140,7 +217,9 @@ export const TEXT = {
     breadcrumbs: 'Molles de pa',
     published: 'Publicat',
     updated: 'Actualitzat',
+    keyData: 'Les dades clau',
     faq: 'Preguntes i respostes',
+    otherMeasures: 'Altres mesures',
     share: 'Comparteix',
     shareOn: (network: string) => `Comparteix a ${network}`,
   },
@@ -163,7 +242,9 @@ export const TEXT = {
     breadcrumbs: 'Migas de pan',
     published: 'Publicado',
     updated: 'Actualizado',
+    keyData: 'Os datos clave',
     faq: 'Preguntas e respostas',
+    otherMeasures: 'Outras medidas',
     share: 'Compartir',
     shareOn: (network: string) => `Compartir en ${network}`,
   },
@@ -186,7 +267,9 @@ export const TEXT = {
     breadcrumbs: 'Ogi-apurrak',
     published: 'Argitaratua',
     updated: 'Eguneratua',
+    keyData: 'Datu nagusiak',
     faq: 'Galderak eta erantzunak',
+    otherMeasures: 'Beste neurri batzuk',
     share: 'Partekatu',
     shareOn: (network: string) => `Partekatu ${network} bidez`,
   },

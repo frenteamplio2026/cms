@@ -8,7 +8,7 @@ import ProgramDownload from './ProgramDownload.astro';
 import { withBase } from '../lib/url';
 import { HOME_NAME, LANGS, homePath } from '../lib/i18n';
 import {
-  PROGRAM_OG_IMAGE, SHOW_CATEGORIES, TEXT, altOf, imagesOf, latestOf, programUrl, translationsOfListing, urlOf, type Listing,
+  PROGRAM_OG_IMAGE, TEXT, altOf, imagesOf, latestOf, programUrl, translationsOfListing, urlOf, type Listing,
 } from '../lib/programa';
 import { ORGANIZATION, SITE, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
 import '../styles/programa.css';
@@ -74,7 +74,7 @@ const graph = {
   </header>
   <section class="program-shell" id="medidas" aria-label={t.measures}>
     {listing.medidas.length === 0 && <p>{t.empty}</p>}
-    {SHOW_CATEGORIES && listings.length > 1 && <ProgramFilters listings={listings} current={listing.key} />}
+    {listings.length > 1 && <ProgramFilters listings={listings} current={listing.key} />}
     <div class="measure-grid">
       {cards.map(({ m, images }) => (
         <MeasureCard
