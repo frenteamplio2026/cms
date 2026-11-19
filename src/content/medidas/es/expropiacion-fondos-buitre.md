@@ -7,7 +7,7 @@ updated_by: Admin <admin@frenteamplio.info>
 summary: El Frente Amplio va a expropiar viviendas a fondos buitre.
 category: vivienda
 principal: true
-portada: false
+portada: true
 order: 2
 faq:
   - question: ¿Por qué propone el Frente Amplio expropiar viviendas de grandes empresas?

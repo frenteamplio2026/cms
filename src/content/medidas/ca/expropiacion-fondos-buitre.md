@@ -9,7 +9,7 @@ description: El Front Ampli proposa expropiar habitatges de grans empreses i
   fons d’inversió a un preu just per ampliar el parc públic de lloguer social.
 category: vivienda
 principal: true
-portada: false
+portada: true
 order: 2
 image: null
 faq:

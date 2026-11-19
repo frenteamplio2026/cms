@@ -10,7 +10,7 @@ description: A Fronte Ampla propón expropiar vivendas de grandes empresas e
   alugueiro social.
 category: vivienda
 principal: true
-portada: false
+portada: true
 order: 2
 image: null
 faq:
