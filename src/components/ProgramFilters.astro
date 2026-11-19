@@ -11,8 +11,7 @@ const isCategory = (l: Listing) => (CATEGORY_KEYS as readonly string[]).includes
 // Primero «Todas» y «Principales», luego la raya y las categorías.
 const general = listings.filter((l) => !isCategory(l));
 const categories = listings.filter(isCategory);
-// Al cambiar de listado, la página se abre a la altura de las etiquetas, como si fuera un filtro.
-const href = (l: Listing) => `${withBase(l.path)}#medidas`;
+const href = (l: Listing) => withBase(l.path);
 ---
 <nav class="program-filters" aria-label={TEXT[listings[0].lang].filters}>
   {general.map((l) => (
