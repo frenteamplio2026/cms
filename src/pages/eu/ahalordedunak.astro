@@ -1,0 +1,14 @@
+---
+import ApoderadoPage from '../../components/ApoderadoPage.astro';
+import GuiaApoderadoEu from '../../components/GuiaApoderadoEu.astro';
+import { APODERADO_PATHS } from '../../lib/i18n';
+---
+<ApoderadoPage
+  lang="eu"
+  title="Ahalordedunen gida"
+  description="Fronte Zabaleko ahalordedun eta artekarientzako gida, azaroaren 29ko hauteskunde-egunerako."
+  canonical={APODERADO_PATHS.eu}
+  translations={APODERADO_PATHS}
+>
+  <GuiaApoderadoEu />
+</ApoderadoPage>

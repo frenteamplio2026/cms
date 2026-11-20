@@ -21,6 +21,14 @@ export const participatePath = (lang: Lang) => localePath(lang, `/${PARTICIPATE_
 const POSTAL_VOTE_SLUG: Record<Lang, string> = { es: 'voto-por-correo', ca: 'vot-per-correu', gl: 'voto-por-correo', eu: 'posta-bidezko-botoa' };
 export const postalVotePath = (lang: Lang) => localePath(lang, `/${POSTAL_VOTE_SLUG[lang]}/`);
 
+/** Guía de apoderadas en cada idioma. */
+export const APODERADO_PATHS: Record<Lang, string> = {
+  es: '/apoderadas/',
+  ca: '/cat/apoderades/',
+  gl: '/gal/apoderadas/',
+  eu: '/eu/ahalordedunak/',
+};
+
 /** Página de donaciones (externa, la misma en todos los idiomas). */
 export const DONATE_URL = 'https://cause.lundadonate.org/frenteamplio/donar';
 

@@ -1,0 +1,14 @@
+---
+import ApoderadoPage from '../../components/ApoderadoPage.astro';
+import GuiaApoderadoCa from '../../components/GuiaApoderadoCa.astro';
+import { APODERADO_PATHS } from '../../lib/i18n';
+---
+<ApoderadoPage
+  lang="ca"
+  title="Guia d'apoderades i apoderats"
+  description="Guia per a apoderades i interventors del Front Ampli durant la jornada electoral del 29 de novembre."
+  canonical={APODERADO_PATHS.ca}
+  translations={APODERADO_PATHS}
+>
+  <GuiaApoderadoCa />
+</ApoderadoPage>
