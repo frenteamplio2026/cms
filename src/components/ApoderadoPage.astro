@@ -56,7 +56,7 @@ const { lang, title, description, canonical, translations } = Astro.props;
   }
 
   .guide-content :global(h2) {
-    margin: 48px 0 16px;
+    margin: 48px 0 0;
     background: var(--color-red);
     color: white;
     padding: 10px 12px;
@@ -65,7 +65,9 @@ const { lang, title, description, canonical, translations } = Astro.props;
     scroll-margin-top: calc(var(--header-height) + 16px);
   }
 
-  .guide-content :global(h1 + h2) {
+  .guide-content :global(h1 + h2),
+  .guide-content :global(h2 + h3),
+  .guide-content :global(h3 + h4) {
     margin-top: 0;
   }
 
@@ -98,7 +100,7 @@ const { lang, title, description, canonical, translations } = Astro.props;
   }
 
   .guide-content :global(.guide-index ul) {
-    margin: 0;
+    margin: 20px 0;
     padding: 0;
     list-style: none;
   }
@@ -109,7 +111,7 @@ const { lang, title, description, canonical, translations } = Astro.props;
   }
 
   .guide-content :global(h3) {
-    margin: 32px 0 12px;
+    margin: 32px 0 0;
     font-size: clamp(21px, 2.6vw, 26px);
     line-height: 1.2;
     background: var(--color-green);
@@ -117,7 +119,7 @@ const { lang, title, description, canonical, translations } = Astro.props;
   }
 
   .guide-content :global(h4) {
-    margin: 28px 0 12px;
+    margin: 28px 0 0;
     font-size: clamp(21px, 2.6vw, 26px);
     background: var(--color-brown);
     line-height: 1.25;
@@ -150,12 +152,12 @@ const { lang, title, description, canonical, translations } = Astro.props;
   }
 
   .guide-content :global(p) {
-    margin: 0 12px 20px;
+    margin: 12px 12px 20px;
   }
 
   .guide-content :global(ul),
   .guide-content :global(ol) {
-    margin: 0 12px 24px 12px;
+    margin: 12px;
     padding-left: 20px;
   }
 
@@ -164,7 +166,7 @@ const { lang, title, description, canonical, translations } = Astro.props;
   }
 
   .guide-content :global(blockquote) {
-    margin: 32px 0;
+    margin: 32px 0 0;
     padding: 16px 18px;
     border-radius: 4px;
     background: var(--color-purple);
@@ -176,9 +178,20 @@ const { lang, title, description, canonical, translations } = Astro.props;
   }
 
 
+  .guide-content :global(blockquote p:first-child),
+  .guide-content :global(blockquote li:first-child) {
+    margin-top: 0;
+  }
+
   .guide-content :global(blockquote p:last-child),
   .guide-content :global(blockquote li:last-child) {
     margin-bottom: 0;
+  }
+
+  .guide-content :global(blockquote + h2),
+  .guide-content :global(blockquote + h3),
+  .guide-content :global(blockquote + h4) {
+    margin-top: 0;
   }
 
   .guide-content :global(button) {
