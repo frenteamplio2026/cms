@@ -1,5 +1,5 @@
 // Candidaturas por provincia para la sección «En tu provincia» de Quiénes somos.
-// Los datos salen de src/data/candidaturas.json (scripts/importar-candidaturas.mjs). Ver docs/plan-candidaturas.md.
+// Los datos salen de src/data/candidaturas.json (scripts/importar-candidaturas.mjs).
 import data from '../data/candidaturas.json';
 import type { Lang } from './i18n';
 

@@ -1,5 +1,5 @@
 // Contador común de /tuvotoy3mas/ en Supabase. Solo se pueden ejecutar dos funciones:
-// sumar_uno() (suma 1) y leer_total(). SQL en docs/plan-trae3.md.
+// sumar_uno() (suma 1) y leer_total().
 // sumar_uno() recibe también el tipo de mensaje y el idioma, que solo suman a un total por tipo.
 // No se guarda nada de quien suma: ni IP ni hora.
 // La clave es la pública (publishable/anon) del proyecto: está pensada para ir en el navegador.

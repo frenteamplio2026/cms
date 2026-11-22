@@ -1,6 +1,5 @@
 // Convierte el documento de candidaturas (Markdown exportado del .docx) en src/data/candidaturas.json.
 // Se ejecuta una vez: node scripts/importar-candidaturas.mjs "ruta/al/Candidaturas_….docx.md"
-// Ver docs/plan-candidaturas.md.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 
 const source = process.argv[2];

@@ -1,5 +1,5 @@
 // Mensajes de /tuvotoy3mas/ y sus versiones en catalán, gallego y euskera.
-// Castellano: copys corregidos recibidos el 2026-11-20, con retoques de ortografía (ver docs/plan-trae3.md).
+// Castellano: copys corregidos recibidos el 2026-11-20, con retoques de ortografía.
 // Catalán, gallego y euskera: borradores de traducción del 2026-11-20, PENDIENTES DE VALIDAR por cada territorio.
 // Marcas que rellena rellenar():
 //   {enlace}      URL de la página en ese idioma.
