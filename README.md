@@ -5,7 +5,7 @@ Astro (Vue) + Decap CMS + GitHub Actions/Pages.
 - `src/pages/` y `src/components/`: portadas en los cuatro idiomas, páginas legales y de agradecimiento.
 - `public/`: ficheros estáticos servidos tal cual (CSS, fuentes, imágenes, `llms.txt`, `robots.txt`, `/admin/`).
 - `src/content/noticias/*.md`: noticias (título, resumen, fecha, imagen opcional, contenido).
-- `src/content/medidas/<idioma>/*.md`: medidas del programa, una carpeta por idioma (`es`, `ca`, `gl`, `eu`) con el mismo nombre de fichero. Ver `docs/plan-programa.md` y `docs/plan-programa-idiomas.md`.
+- `src/content/medidas/<idioma>/*.md`: medidas del programa, una carpeta por idioma (`es`, `ca`, `gl`, `eu`) con el mismo nombre de fichero.
 - `/noticias/`: listado y detalle. `/programa/` (y `/cat/`, `/gal/`, `/eu/programa/`): medidas por categoría. `/admin/`: Decap CMS (login con GitHub).
 - Cada guardado en Decap hace un commit a `main` y `.github/workflows/deploy.yml` construye y despliega.
 
