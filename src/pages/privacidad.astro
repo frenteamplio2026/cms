@@ -30,7 +30,7 @@ import Footer from '../components/Footer.astro';
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png?v=2" />
   <meta name="apple-mobile-web-app-title" content="Frente Amplio" />
   <link rel="manifest" href="/favicon/site.webmanifest" />
-  <link rel="preload" href="/fonts/MarrSans/MarrSans-Medium.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="/fonts/MarrSans/MarrSans-Medium.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css?v=2">
   <JsonLd nodes={[
     webPage('/privacidad/', { name: 'Política de privacidad', description: 'Política de privacidad y protección de datos de Frente Amplio.', dateModified: '2026-10-06' }),
@@ -86,6 +86,8 @@ import Footer from '../components/Footer.astro';
         <li>Donaciones. Con la finalidad de que las personas interesadas puedan realizar aportaciones económicas para el sustento de la actividad de FRENTE AMPLIO sobre los términos y condiciones previstos en la Ley Orgánica 8/2007 de 4 de julio, sobre financiación de los partidos políticos y en la Ley Orgánica 5/1985 del Régimen Electoral General, recogeremos los datos que nos facilite a través del formulario, para la gestión del cobro de la donación y de cuantas actuaciones se deriven del cumplimiento de las obligaciones establecidas en la normativa vigente.</li>
         <li>Atender las consultas que se nos hagan.</li>
         <li>Gestionar el envío de encuestas y otros estudios estadísticos.</li>
+        <li>Contador común de la herramienta «Tu voto y 3 más» (<a class="link" href="/tuvotoy3mas/">frenteamplio.info/tuvotoy3mas</a>). Cada vez que una persona usa la herramienta para enviar un mensaje por WhatsApp, se suma una unidad a un contador total de mensajes enviados y otra al total del tipo de mensaje elegido (por ejemplo, «Voto útil») en el idioma de la página. No se guarda ningún dato de quien hace la suma (ni la dirección IP ni la hora), de modo que los contadores son anónimos. El contador se aloja en Supabase, en servidores situados en la Unión Europea.<br>
+        La herramienta no recoge el nombre ni el teléfono de las personas a las que se escribe, ni el contenido de los mensajes: esa información se queda únicamente en el dispositivo de quien la usa y no se envía a FRENTE AMPLIO ni a terceros. El envío del mensaje se hace a través de WhatsApp, sujeto a su propia política de privacidad.</li>
       </ol>
       <p>Con tu inscripción, aceptas el tratamiento de tus datos personales por parte de las entidades Corresponsables, y de sus encargados de tratamiento, exclusivamente para los fines indicados.</p>
 

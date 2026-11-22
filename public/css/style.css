@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Marr Sans";
-  src: url("../fonts/MarrSans/MarrSans-Medium.otf") format("opentype");
+  src: url("../fonts/MarrSans/MarrSans-Medium.woff2") format("woff2"), url("../fonts/MarrSans/MarrSans-Medium.otf") format("opentype");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: "Marr Sans";
-  src: url("../fonts/MarrSans/MarrSans-MediumItalic.otf") format("opentype");
+  src: url("../fonts/MarrSans/MarrSans-MediumItalic.woff2") format("woff2"), url("../fonts/MarrSans/MarrSans-MediumItalic.otf") format("opentype");
   font-style: italic;
   font-weight: 400;
   font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
   font-family: "Marr Sans";
-  src: url("../fonts/MarrSans/MarrSans-Bold.otf") format("opentype");
+  src: url("../fonts/MarrSans/MarrSans-Bold.woff2") format("woff2"), url("../fonts/MarrSans/MarrSans-Bold.otf") format("opentype");
   font-style: normal;
   font-weight: 700;
   font-display: swap;
@@ -24,7 +24,7 @@
 
 @font-face {
   font-family: "Marr Sans";
-  src: url("../fonts/MarrSans/MarrSans-BoldItalic.otf") format("opentype");
+  src: url("../fonts/MarrSans/MarrSans-BoldItalic.woff2") format("woff2"), url("../fonts/MarrSans/MarrSans-BoldItalic.otf") format("opentype");
   font-style: italic;
   font-weight: 700;
   font-display: swap;
@@ -32,7 +32,7 @@
 
 @font-face {
   font-family: "Marr Sans Condensed";
-  src: url("../fonts/MarrSans/MarrSansCondensed-Semibold.otf") format("opentype");
+  src: url("../fonts/MarrSans/MarrSansCondensed-Semibold.woff2") format("woff2"), url("../fonts/MarrSans/MarrSansCondensed-Semibold.otf") format("opentype");
   font-style: normal;
   font-weight: 600;
   font-display: swap;
@@ -40,7 +40,7 @@
 
 @font-face {
   font-family: "Marr Sans Condensed";
-  src: url("../fonts/MarrSans/MarrSansCondensed-SemiboldItalic.otf") format("opentype");
+  src: url("../fonts/MarrSans/MarrSansCondensed-SemiboldItalic.woff2") format("woff2"), url("../fonts/MarrSans/MarrSansCondensed-SemiboldItalic.otf") format("opentype");
   font-style: italic;
   font-weight: 600;
   font-display: swap;
@@ -48,7 +48,7 @@
 
 @font-face {
   font-family: "Marr Sans Condensed";
-  src: url("../fonts/MarrSans/MarrSansCondensed-Bold.otf") format("opentype");
+  src: url("../fonts/MarrSans/MarrSansCondensed-Bold.woff2") format("woff2"), url("../fonts/MarrSans/MarrSansCondensed-Bold.otf") format("opentype");
   font-style: normal;
   font-weight: 700;
   font-display: swap;
@@ -56,7 +56,7 @@
 
 @font-face {
   font-family: "Marr Sans Condensed";
-  src: url("../fonts/MarrSans/MarrSansCondensed-BoldItalic.otf") format("opentype");
+  src: url("../fonts/MarrSans/MarrSansCondensed-BoldItalic.woff2") format("woff2"), url("../fonts/MarrSans/MarrSansCondensed-BoldItalic.otf") format("opentype");
   font-style: italic;
   font-weight: 700;
   font-display: swap;
