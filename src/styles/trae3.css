@@ -1,0 +1,224 @@
+/* Estilos de /tuvotoy3mas/ («Tu voto y 3 más»). Usan los tokens de public/css/style.css.
+   Todo va con prefijo t3- para no chocar con las clases de la web (.link, .btn, .chip…).
+   Orden: titular y cuenta atrás, contador colectivo, formulario sobre color plano, envíos propios.
+   Pensado primero para móvil; a partir de 600 px solo crecen márgenes y tamaños. */
+
+:root {
+  --t3-rojo: var(--color-red);
+  --t3-rojo-osc: #b82e00;
+  --t3-rojo-claro: #fde4da;
+  --t3-lima: var(--color-green-alt);
+  --t3-tinta: var(--color-text);
+  --t3-gris: var(--color-muted);
+  --t3-borde: var(--color-brown);
+  --t3-fondo: var(--color-brown-alt);
+  /* Contraste AA: el rojo de marca con texto blanco pequeño se queda en 3,9:1; el oscuro llega a 6,1:1.
+     El verde de WhatsApp con blanco da 2:1; este, 3,6:1 (vale para texto grande en negrita). */
+  --t3-verde-wa: #189a4c;
+  --t3-borde-campo: #8c817b;
+}
+
+.t3 { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+.t3 p { margin: 0; font-size: inherit; }
+.t3 h1, .t3 h2, .t3 h3 { line-height: 1; margin: 0; }
+.t3-ancho { width: min(100% - 32px, 640px); margin-inline: auto; }
+
+.t3-oculto {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* 1. Titular */
+/* Sin cabecera (header={false} en Base): fuera el hueco que main le reserva. */
+main:has(> .t3) { padding-top: 0; }
+.t3-idiomas { display: flex; justify-content: flex-end; gap: 4px; padding-top: 10px; }
+.t3-idiomas a {
+  padding: 8px 10px; min-width: 44px; text-align: center; color: var(--t3-tinta); text-decoration: none;
+  font-family: "Marr Sans Condensed", sans-serif; font-weight: 700; font-size: 16px; line-height: 1;
+}
+.t3-idiomas a:hover { text-decoration: underline; }
+.t3-idiomas a[aria-current] { background: var(--t3-tinta); color: #fff; }
+.t3-hero { width: min(100% - 32px, 900px); text-align: center; padding-top: clamp(8px, 3vw, 32px); }
+.t3-decisivo {
+  display: inline-block; background: var(--t3-lima); color: var(--t3-tinta);
+  font-family: "Marr Sans Condensed", sans-serif; font-weight: 700; text-transform: uppercase;
+  font-size: clamp(18px, 4vw, 22px); padding: 8px 16px 6px; line-height: 1;
+}
+.t3-hero h1 {
+  margin-top: 14px; color: var(--t3-rojo); text-transform: uppercase; letter-spacing: -0.01em;
+  font-size: clamp(52px, 15vw, 136px); line-height: .85; white-space: nowrap;
+}
+/* Titulares más largos (catalán, euskera): en dos líneas equilibradas en lugar de encoger. */
+.t3-hero h1.t3-h1-largo { white-space: normal; text-wrap: balance; }
+.t3-minimo {
+  display: block; margin-top: 10px; font-family: "Marr Sans", sans-serif; font-size: clamp(17px, 4vw, 22px);
+  font-weight: 700; text-transform: none; letter-spacing: 0; color: var(--t3-tinta);
+}
+.t3 .t3-sub { font-size: clamp(18px, 4.4vw, 21px); line-height: 1.4; max-width: 34ch; margin: 18px auto 0 !important; }
+
+/* Cuenta atrás: los días mandan */
+.t3-cuenta { margin-top: 20px; display: flex; justify-content: center; align-items: center; gap: 16px; }
+.t3-dias { display: flex; align-items: baseline; gap: 8px; }
+.t3-dias-n {
+  font-family: "Marr Sans Condensed", sans-serif; font-weight: 700; font-size: clamp(72px, 20vw, 112px);
+  line-height: .8; color: var(--t3-tinta); font-variant-numeric: tabular-nums;
+}
+.t3-dias-l { font-family: "Marr Sans Condensed", sans-serif; font-weight: 700; font-size: clamp(28px, 7vw, 40px); }
+.t3-resto { text-align: left; font-size: 15px; line-height: 1.35; color: var(--t3-gris); border-left: 3px solid var(--t3-lima); padding-left: 14px; }
+.t3-resto b { color: var(--t3-tinta); font-variant-numeric: tabular-nums; }
+.t3-cuenta-txt { font-family: "Marr Sans Condensed", sans-serif; font-weight: 700; font-size: clamp(26px, 6vw, 34px); color: var(--t3-rojo); }
+
+/* 2. Contador colectivo */
+.t3-colectivo {
+  margin-top: clamp(24px, 7vw, 56px); padding: clamp(20px, 5vw, 36px) clamp(16px, 4vw, 32px);
+  background: var(--t3-rojo); color: #fff; text-align: center;
+}
+.t3-total {
+  font-family: "Marr Sans Condensed", sans-serif; font-weight: 700; color: var(--t3-lima);
+  font-size: clamp(80px, 24vw, 160px); line-height: .85; font-variant-numeric: tabular-nums;
+}
+.t3-total-lbl { margin-top: 10px; font-size: clamp(18px, 4.4vw, 22px); font-weight: 700; }
+.t3-reto { margin: 24px auto 0; max-width: 520px; }
+.t3-barra { height: 14px; background: rgba(255, 255, 255, .25); overflow: hidden; }
+.t3-barra i { display: block; height: 100%; background: var(--t3-lima); transition: width .4s; }
+.t3-reto-pie { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 12px; flex-wrap: wrap; margin-top: 8px; font-size: 19px; font-weight: 700; text-align: left; }
+.t3-reto-pie b { font-family: "Marr Sans Condensed", sans-serif; font-size: 24px; font-weight: 700; color: var(--t3-lima); font-variant-numeric: tabular-nums; }
+.t3-reto-meta { margin-left: auto; text-align: right; }
+.t3 .t3-aviso { display: inline-block; margin-top: 14px !important; padding: 6px 10px; font-size: 14px; background: var(--t3-tinta); color: #fff; }
+.t3-aviso:empty { display: none; }
+
+/* 3. Formulario sobre color plano */
+.t3-banda { margin-top: 32px; padding: 20px 10px; background: var(--color-purple); }
+.t3-form {
+  width: min(100%, 640px); margin: 0 auto; background: #fff;
+  padding: 22px 16px 20px;
+}
+@media (min-width: 600px) {
+  .t3-banda { margin-top: 56px; padding: 56px 16px; }
+  .t3-form { padding: 36px 32px; }
+}
+.t3 .t3-cta { font-size: clamp(40px, 10vw, 60px); color: var(--t3-rojo); line-height: .9; }
+.t3-vuelta { margin-top: 14px; background: var(--t3-lima); color: var(--t3-tinta); padding: 12px 14px; font-size: 16px; line-height: 1.45; }
+
+.t3 .t3-paso { font-size: clamp(22px, 5vw, 26px); margin: 22px 2px 10px; }
+.t3-paso span {
+  display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: 8px; border-radius: 50%;
+  background: var(--t3-rojo-osc); color: #fff; font-size: .8em; vertical-align: .05em;
+}
+
+.t3-campo {
+  width: 100%; font: inherit; font-size: 17px; padding: 14px; border: 2px solid var(--t3-borde-campo);
+  background: #fff; color: var(--t3-tinta);
+}
+.t3-campo:focus { outline: none; border-color: var(--color-purple-alt); }
+.t3-texto { min-height: 220px; resize: vertical; line-height: 1.45; display: block; }
+.t3-nota { font-size: 14px; color: var(--t3-gris); margin: 6px 2px 0 !important; line-height: 1.4; }
+.t3-ya-escrito { margin: 8px 2px 0; font-size: 14px; color: var(--t3-rojo-osc); font-weight: 700; }
+
+.t3-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.t3-chip {
+  border: 2px solid var(--t3-borde); background: #fff; border-radius: 6px; padding: 10px 15px 9px;
+  font: inherit; font-size: 16px; font-weight: 700; line-height: 1.1; color: var(--t3-tinta); cursor: pointer;
+}
+.t3-chip:hover { border-color: var(--t3-rojo); }
+.t3-chip[aria-pressed="true"] { background: var(--t3-rojo-osc); border-color: var(--t3-rojo-osc); color: #fff; }
+
+.t3-mini { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; font-size: 14px; color: var(--t3-gris); }
+.t3-link { background: none; border: none; color: var(--t3-rojo-osc); font: inherit; font-weight: 700; font-size: 14px; padding: 6px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+.t3-btn-contacto {
+  width: 100%; font: inherit; font-weight: 700; font-size: 16px; padding: 13px; border-radius: 6px;
+  border: 2px dashed var(--t3-rojo); background: var(--t3-rojo-claro); color: var(--t3-rojo-osc); cursor: pointer; margin-bottom: 10px;
+}
+.t3-contacto-sel {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #fff;
+  border: 2px solid var(--t3-rojo); border-radius: 6px; padding: 10px 14px; margin-bottom: 10px; font-size: 15px;
+}
+.t3-contacto-sel[hidden] { display: none; }
+
+.t3-btn-wa {
+  margin-top: 22px; display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%;
+  background: var(--t3-verde-wa); color: #fff; text-decoration: none;
+  font-weight: 700; font-size: 20px; padding: 19px; border-radius: 6px;
+}
+.t3-btn-wa:active { transform: scale(.98); }
+.t3-btn-wa svg { width: 26px; height: 26px; flex: 0 0 auto; }
+.t3-plan-b { margin-top: 12px; background: var(--t3-fondo); padding: 12px 14px; font-size: 15px; line-height: 1.45; }
+.t3-planb-btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.t3-btn-sec {
+  flex: 1 1 auto; text-align: center; border: 2px solid var(--t3-tinta); color: var(--t3-tinta); background: #fff;
+  border-radius: 6px; padding: 11px 12px; font: inherit; font-weight: 700; font-size: 15px; text-decoration: none; cursor: pointer;
+}
+
+/* 4. Tus envíos */
+.t3-tuyo { margin-top: clamp(28px, 7vw, 56px); }
+.t3 .t3-tuyo h2 { font-size: clamp(36px, 8vw, 48px); }
+.t3-stats { margin-top: 16px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: center; }
+@media (max-width: 480px) { .t3-stats { grid-template-columns: 1fr; } }
+.t3-stat { background: var(--t3-lima); padding: 16px 22px; text-align: center; }
+.t3-stat-n { font-family: "Marr Sans Condensed", sans-serif; font-weight: 700; font-size: clamp(56px, 14vw, 72px); line-height: .85; font-variant-numeric: tabular-nums; }
+.t3-stat-l { margin-top: 6px; font-size: 14px; font-weight: 700; }
+.t3-nivel { font-size: 15px; min-width: 0; }
+.t3-nivel .t3-fila-n { display: flex; justify-content: space-between; gap: 4px 10px; flex-wrap: wrap; align-items: center; }
+.t3-insignia { color: var(--t3-rojo-osc); font-weight: 700; }
+.t3-nivel .t3-barra { height: 10px; margin-top: 8px; background: var(--t3-borde); }
+.t3-nivel .t3-barra i { background: var(--t3-rojo); }
+.t3-hitos { display: flex; gap: 6px; margin-top: 8px; }
+.t3-hito { flex: 1; text-align: center; font-size: 13px; font-weight: 700; padding: 6px 2px; background: var(--t3-fondo); color: var(--t3-gris); }
+.t3-hito.t3-ok { background: var(--t3-lima); color: var(--t3-tinta); }
+
+.t3-historial { margin-top: 20px; background: #fff; border: 2px solid var(--t3-borde); padding: 12px 14px; }
+.t3-historial[hidden] { display: none; }
+.t3-historial summary { cursor: pointer; font-weight: 700; font-size: 16px; list-style: none; }
+.t3-historial summary::-webkit-details-marker { display: none; }
+.t3-historial summary::after { content: " ▾"; color: var(--t3-rojo); }
+.t3-historial[open] summary::after { content: " ▴"; }
+.t3-historial .t3-nota { margin: 8px 0 10px !important; }
+.t3-hist-lista {
+  list-style: none; margin: 0; padding: 0 12px 0 0; max-height: 320px; overflow-y: auto; overscroll-behavior: contain;
+}
+/* Firefox: barra estándar. Chrome, Edge y Safari: la de -webkit-, que no lleva flechas. */
+@supports not selector(::-webkit-scrollbar) {
+  .t3-hist-lista { scrollbar-width: thin; scrollbar-color: var(--t3-rojo) var(--t3-fondo); }
+}
+.t3-hist-lista::-webkit-scrollbar { width: 6px; }
+.t3-hist-lista::-webkit-scrollbar-track { background: var(--t3-fondo); }
+.t3-hist-lista::-webkit-scrollbar-thumb { background: var(--t3-rojo); }
+.t3-hist-lista li { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid var(--t3-borde); font-size: 15px; }
+.t3-h-nom { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; }
+.t3-h-info { display: block; font-weight: 400; font-size: 13px; color: var(--t3-gris); }
+.t3-h-btn { flex: 0 0 auto; border: 2px solid var(--t3-rojo); background: #fff; color: var(--t3-rojo-osc); border-radius: 6px; padding: 7px 10px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.t3-hist-borrar { margin-top: 8px; font-size: 14px; color: var(--t3-gris); }
+
+/* Aviso de +1 */
+.t3-toast {
+  position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom));
+  transform: translateX(-50%) translateY(20px); opacity: 0; pointer-events: none;
+  background: var(--t3-tinta); color: #fff; padding: 12px 16px; font-size: 15px;
+  transition: .25s; max-width: calc(100% - 32px); z-index: 50; white-space: nowrap;
+}
+.t3-toast.t3-on { opacity: 1; transform: translateX(-50%); }
+
+/* Subida de nivel */
+.t3-modal { position: fixed; inset: 0; background: rgba(24, 24, 27, .55); display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 60; }
+.t3-modal[hidden] { display: none; }
+.t3-modal-in { background: var(--t3-rojo-osc); color: #fff; padding: 26px 20px 14px; text-align: center; max-width: 360px; width: 100%; animation: t3-pop .45s; }
+.t3-m-emoji { font-size: 56px; line-height: 1; }
+.t3-m-kicker { margin-top: 10px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; }
+.t3-m-nombre { font-family: "Marr Sans Condensed", sans-serif; font-size: 32px; font-weight: 700; color: var(--t3-lima); text-transform: uppercase; margin: 6px 0 8px; line-height: 1; }
+.t3-m-txt { font-size: 15px; line-height: 1.45; margin: 0 0 16px !important; }
+.t3-modal .t3-btn-wa { margin-top: 0; background: var(--t3-lima); color: var(--t3-tinta); }
+.t3-m-cerrar { color: #fff; margin-top: 8px; }
+
+.t3-pop { animation: t3-pop .4s; }
+@keyframes t3-pop { 40% { transform: scale(1.08); } }
+
+.t3 button:focus-visible, .t3 a:focus-visible, .t3-modal :focus-visible {
+  outline: 3px solid var(--color-purple-alt); outline-offset: 2px;
+}
+.t3-modal :focus-visible { outline-color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  .t3-pop, .t3-modal-in { animation: none; }
+  .t3-toast, .t3-barra i { transition: none; }
+}

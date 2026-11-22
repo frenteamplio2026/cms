@@ -34,6 +34,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+        env:
+          # Contador común de /tuvotoy3mas/ (docs/plan-trae3.md). La clave es la pública del proyecto.
+          PUBLIC_SUPABASE_URL: ${{ vars.PUBLIC_SUPABASE_URL }}
+          PUBLIC_SUPABASE_KEY: ${{ vars.PUBLIC_SUPABASE_KEY }}
       - name: Cambios para IndexNow
         id: indexnow
         continue-on-error: true

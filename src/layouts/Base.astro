@@ -23,10 +23,12 @@ interface Props {
   languageLinks?: Partial<Record<Lang, string>>;
   /** Para páginas que no deben salir en buscadores, como el programa de un idioma aún sin medidas. */
   noindex?: boolean;
+  /** false quita la cabecera (logo, menú, Donar e idiomas), para páginas de campaña que van a lo suyo. */
+  header?: boolean;
 }
 const {
   title, searchTitle, description = 'Frente Amplio', canonical, image, type = 'website', published, modified,
-  lang = DEFAULT_LANG, translations = {}, languageLinks, noindex = false,
+  lang = DEFAULT_LANG, translations = {}, languageLinks, noindex = false, header = true,
 } = Astro.props;
 const alternates = LANGS.filter((l) => translations[l]).map((l) => [l, new URL(withBase(translations[l]!), Astro.site).href]);
 const xDefault = translations[DEFAULT_LANG] && new URL(withBase(translations[DEFAULT_LANG]!), Astro.site).href;
@@ -78,7 +80,7 @@ const ogImage = new URL(withBase(image ?? OG_IMAGE[lang]), Astro.site).href;
   <slot name="head" />
 </head>
 <body>
-  <Header lang={lang} languageLinks={languageLinks} />
+  {header && <Header lang={lang} languageLinks={languageLinks} />}
   <main><slot /></main>
   <Footer lang={lang} />
 </body>

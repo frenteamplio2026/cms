@@ -204,4 +204,40 @@
   <url>
     <loc>https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf</loc>
   </url>
+  <url>
+    <loc>https://frenteamplio.info/tuvotoy3mas/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/tuvotoy3mas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/elteuvoti3mes/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/oteuvotoe3mais/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/zurebotoaeta3gehiago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/tuvotoy3mas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cat/elteuvoti3mes/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/tuvotoy3mas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/elteuvoti3mes/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/oteuvotoe3mais/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/zurebotoaeta3gehiago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/tuvotoy3mas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/gal/oteuvotoe3mais/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/tuvotoy3mas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/elteuvoti3mes/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/oteuvotoe3mais/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/zurebotoaeta3gehiago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/tuvotoy3mas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/eu/zurebotoaeta3gehiago/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/tuvotoy3mas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/elteuvoti3mes/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/oteuvotoe3mais/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/zurebotoaeta3gehiago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/tuvotoy3mas/"/>
+  </url>
 </urlset>

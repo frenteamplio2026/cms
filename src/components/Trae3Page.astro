@@ -1,0 +1,134 @@
+---
+// «Tu voto y 3 más» en un idioma. Textos en src/data/trae3-textos.ts y mensajes en src/data/trae3-mensajes.ts;
+// la lógica está en src/scripts/trae3.ts, que lee los del idioma del JSON #t3-datos.
+import Base from '../layouts/Base.astro';
+import JsonLd from './JsonLd.astro';
+import { breadcrumbs, webPage } from '../lib/organization';
+import { withBase } from '../lib/url';
+import { HOME_NAME, LANGS, homePath, trae3Path, type Lang } from '../lib/i18n';
+import { MENSAJES, rellenar } from '../data/trae3-mensajes';
+import { TEXTOS } from '../data/trae3-textos';
+import '../styles/trae3.css';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = TEXTOS[lang].pagina;
+const mensajes = MENSAJES[lang];
+const path = trae3Path(lang);
+const translations = Object.fromEntries(LANGS.map((l) => [l, trae3Path(l)]));
+const enlace = new URL(withBase(path), Astro.site).href;
+const inicial = rellenar(mensajes[0].texto, enlace);
+// Titular largo (catalán, euskera): puede partirse en dos líneas en lugar de encoger.
+const h1Largo = t.h1.length > 14;
+// Imagen para redes: la franja del titular de los carteles del «triple» (1080×1440), recortada a 1200×630.
+const OG: Record<Lang, string> = { es: '/img/og-tuvotoy3mas.jpg', ca: '/img/og-tuvotoy3mas-ca.jpg', gl: '/img/og-tuvotoy3mas-gl.jpg', eu: '/img/og-tuvotoy3mas-eu.jpg' };
+// Sin la cabecera de la web: solo queda esta línea para cambiar de idioma.
+const IDIOMAS: Record<Lang, [string, string]> = { es: ['ES', 'Español'], ca: ['CAT', 'Català'], gl: ['GAL', 'Galego'], eu: ['EUS', 'Euskara'] };
+const datos = JSON.stringify({ mensajes, textos: TEXTOS[lang].script }).replace(/</g, '\\u003c');
+---
+<Base title={t.title} description={t.description} lang={lang} translations={translations} languageLinks={translations} header={false} image={OG[lang]}>
+  <JsonLd slot="head" nodes={[
+    webPage(path, { name: t.title, description: t.description }, lang),
+    breadcrumbs([[HOME_NAME[lang], homePath(lang)], [t.title, path]]),
+  ]} />
+
+  <div class="t3" id="t3" data-enlace={enlace}>
+
+    <nav class="t3-idiomas t3-ancho" aria-label={lang === 'eu' ? 'Hizkuntza' : 'Idioma'}>
+      {LANGS.map((l) => <a href={withBase(trae3Path(l))} lang={l} hreflang={l} title={IDIOMAS[l][1]} aria-current={l === lang ? 'true' : undefined}>{IDIOMAS[l][0]}</a>)}
+    </nav>
+
+    <section class="t3-hero t3-ancho">
+      <span class="t3-decisivo">{t.badge}</span>
+      <h1 class:list={[{ 't3-h1-largo': h1Largo }]}>{t.h1} <span class="t3-minimo">{t.minimo}</span></h1>
+      <p class="t3-sub">{t.sub}</p>
+      <div class="t3-cuenta" id="t3-cuenta" aria-live="off"></div>
+    </section>
+
+    <section class="t3-colectivo t3-ancho" aria-labelledby="t3-total-lbl">
+      <div class="t3-total" id="t3-total">—</div>
+      <div class="t3-total-lbl" id="t3-total-lbl">{t.totalLbl}</div>
+      <div class="t3-reto" id="t3-reto"></div>
+      <p class="t3-aviso" id="t3-aviso" aria-live="polite"></p>
+    </section>
+
+    <section class="t3-banda" aria-labelledby="t3-cta">
+      <div class="t3-form">
+        <h2 class="t3-cta" id="t3-cta">{TEXTOS[lang].script.cta1}</h2>
+        <div class="t3-vuelta" id="t3-vuelta" hidden></div>
+
+        <h3 class="t3-paso"><span>1</span>{t.paso1}</h3>
+        <button class="t3-btn-contacto" id="t3-elegir" type="button" hidden>{t.elegir}</button>
+        <div class="t3-contacto-sel" id="t3-contacto-sel" hidden><span id="t3-contacto-txt"></span><button class="t3-link" id="t3-quitar" type="button">{t.quitar}</button></div>
+        <label class="t3-oculto" for="t3-nombre">{t.nombreLbl}</label>
+        <input class="t3-campo" id="t3-nombre" placeholder={t.nombrePh} autocomplete="off">
+        <p class="t3-nota">{t.nombreNota}</p>
+        <div class="t3-ya-escrito" id="t3-ya-escrito" hidden></div>
+
+        <h3 class="t3-paso"><span>2</span>{t.paso2}</h3>
+        <div class="t3-chips" id="t3-chips" role="group" aria-label={t.chipsLbl}>
+          {mensajes.map((m, i) => <button type="button" class="t3-chip" data-id={m.id} aria-pressed={i === 0 ? 'true' : 'false'}>{m.etiqueta}</button>)}
+        </div>
+
+        <h3 class="t3-paso"><span>3</span>{t.paso3}</h3>
+        <label class="t3-oculto" for="t3-texto">{t.textoLbl}</label>
+        <textarea class="t3-campo t3-texto" id="t3-texto">{inicial}</textarea>
+        <div class="t3-mini">
+          <span id="t3-chars"></span>
+          <button class="t3-link" id="t3-restaurar" type="button">{t.restaurar}</button>
+        </div>
+
+        <a class="t3-btn-wa" id="t3-enviar" href={`https://wa.me/?text=${encodeURIComponent(inicial)}`} target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          {t.enviar}
+        </a>
+        <div class="t3-plan-b" id="t3-planb" hidden>
+          <span id="t3-planb-txt" set:html={t.planB} />
+          <div class="t3-planb-btns">
+            <a class="t3-btn-sec" id="t3-enviar-app" href="whatsapp://send">{t.abrirApp}</a>
+            <button class="t3-btn-sec" id="t3-copiar" type="button">{TEXTOS[lang].script.copiar}</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="t3-tuyo t3-ancho" aria-labelledby="t3-tuyo-h">
+      <h2 id="t3-tuyo-h">{t.tuyoH}</h2>
+      <div class="t3-stats">
+        <div class="t3-stat"><div class="t3-stat-n" id="t3-mios">0</div><div class="t3-stat-l">{t.statL}</div></div>
+        <div class="t3-nivel" id="t3-nivel"></div>
+      </div>
+
+      <details class="t3-historial" id="t3-historial" hidden>
+        <summary>📋 <span id="t3-hist-resumen"></span></summary>
+        <p class="t3-nota">{t.histNota}</p>
+        <ul class="t3-hist-lista" id="t3-hist-lista"></ul>
+        <div class="t3-hist-borrar">
+          <button class="t3-link" id="t3-hist-borrar" type="button">{t.borrarLista}</button>
+          <span id="t3-hist-confirmar" hidden>{t.seguro} <button class="t3-link" id="t3-hist-si" type="button">{t.siBorrar}</button> · <button class="t3-link" id="t3-hist-no" type="button">{t.no}</button></span>
+        </div>
+      </details>
+    </section>
+  </div>
+
+  <div class="t3-modal" id="t3-modal" hidden>
+    <div class="t3-modal-in" role="dialog" aria-modal="true" aria-labelledby="t3-m-nombre">
+      <div class="t3-m-emoji" id="t3-m-emoji">🧡</div>
+      <div class="t3-m-kicker">{t.modalKicker}</div>
+      <div class="t3-m-nombre" id="t3-m-nombre"></div>
+      <p class="t3-m-txt" id="t3-m-txt"></p>
+      <a class="t3-btn-wa" id="t3-m-compartir" href="https://wa.me/" target="_blank" rel="noopener">{t.compartirLogro}</a>
+      <button class="t3-link t3-m-cerrar" id="t3-m-cerrar" type="button">{t.seguir}</button>
+    </div>
+  </div>
+
+  <div class="t3-toast" id="t3-toast" role="status"></div>
+
+  <script type="application/json" id="t3-datos" set:html={datos} />
+</Base>
+
+<script>
+  import '../scripts/trae3';
+</script>

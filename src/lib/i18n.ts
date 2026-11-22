@@ -29,6 +29,10 @@ export const APODERADO_PATHS: Record<Lang, string> = {
   eu: '/eu/ahalordedunak/',
 };
 
+/** «Tu voto y 3 más»: el título sin espacios en cada idioma; es la dirección que va en los mensajes. */
+const TRAE3_SLUG: Record<Lang, string> = { es: 'tuvotoy3mas', ca: 'elteuvoti3mes', gl: 'oteuvotoe3mais', eu: 'zurebotoaeta3gehiago' };
+export const trae3Path = (lang: Lang) => localePath(lang, `/${TRAE3_SLUG[lang]}/`);
+
 /** Página de donaciones (externa, la misma en todos los idiomas). */
 export const DONATE_URL = 'https://cause.lundadonate.org/frenteamplio/donar';
 
