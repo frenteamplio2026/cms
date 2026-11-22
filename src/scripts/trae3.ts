@@ -1,4 +1,4 @@
-// Lógica de /tuvotoy3mas/, adaptada de votetripling.netlify.app.
+// Lógica de /tuvotoy3mas/.
 // Lo personal (marcador, lista de a quién se escribe, nivel) se guarda solo en el móvil.
 // El total común está en Supabase (contador-comun.ts). Cada envío entra en una cola local
 // que se manda al momento; si no hay red, se reintenta en la siguiente lectura o visita.
