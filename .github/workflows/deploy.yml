@@ -1,0 +1,70 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: write # activar y desactivar las comprobaciones de noticias programadas
+    outputs:
+      indexnow: ${{ steps.indexnow.outputs.body }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # para la «Última modificación» de las noticias (src/lib/news.ts)
+      # Misma hora para lo que publica el build y para calcular la próxima programada.
+      - run: echo "PUBLICAR_HASTA=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          PUBLIC_SUPABASE_URL: ${{ vars.PUBLIC_SUPABASE_URL }}
+          PUBLIC_SUPABASE_KEY: ${{ vars.PUBLIC_SUPABASE_KEY }}
+      - name: Cambios para IndexNow
+        id: indexnow
+        continue-on-error: true
+        run: node scripts/indexnow.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - name: Comprobaciones de noticias programadas
+        continue-on-error: true # si falla, la web se publica igual
+        run: node scripts/programadas.mjs desplegado
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Aviso a IndexNow
+        if: needs.build.outputs.indexnow != ''
+        continue-on-error: true
+        env:
+          BODY: ${{ needs.build.outputs.indexnow }}
+        run: >-
+          curl -sS --fail-with-body --max-time 30 -X POST https://api.indexnow.org/indexnow
+          -H "Content-Type: application/json; charset=utf-8" -d "$BODY"

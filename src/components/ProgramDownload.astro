@@ -1,0 +1,84 @@
+---
+// Módulo de descarga del programa en PDF, al final de los listados del programa.
+// Mientras no haya PDF en PROGRAM_PDF (src/lib/programa.ts), el botón sale desactivado con «Próximamente».
+import { withBase } from '../lib/url';
+import { PROGRAM_PDF } from '../lib/programa';
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const copy = {
+  es: { title: 'Llévate el programa', text: 'Todas las medidas en un PDF, para leerlo con calma o compartirlo.', button: 'Descargar el programa (PDF)', soon: 'PDF disponible próximamente', audio: 'O si prefieres, escucha el resumen del programa en audio.', audioButton: 'Escuchar el resumen' },
+  ca: { title: 'Emporta’t el programa', text: 'Totes les mesures en un PDF, per llegir-lo amb calma o compartir-lo.', button: 'Descarregar el programa (PDF)', soon: 'PDF disponible pròximament', audio: 'O si ho prefereixes, escolta el resum del programa en àudio.', audioButton: 'Escoltar el resum' },
+  gl: { title: 'Leva o programa', text: 'Todas as medidas nun PDF, para lelo con calma ou compartilo.', button: 'Descargar o programa (PDF)', soon: 'PDF dispoñible proximamente', audio: 'Ou se prefires, escoita o resumo do programa en audio.', audioButton: 'Escoitar o resumo' },
+  eu: { title: 'Eraman programa', text: 'Neurri guztiak PDF batean, lasai irakurtzeko edo partekatzeko.', button: 'Deskargatu programa (PDF)', soon: 'PDFa laster eskuragarri', audio: 'Edo, nahi baduzu, entzun programaren laburpena audioan.', audioButton: 'Entzun laburpena' },
+}[lang];
+const pdf = PROGRAM_PDF[lang] ?? PROGRAM_PDF.es;
+// El podcast solo existe en castellano, así que el enlace va a su ruta en cualquier idioma.
+const podcastHref = withBase('/podcast/');
+---
+<section class="program-download" aria-labelledby="program-download-title">
+  <h2 id="program-download-title">{copy.title}</h2>
+  <p>{copy.text}</p>
+  {pdf
+    ? <a class="program-download-button" href={withBase(pdf)} download>{copy.button}</a>
+    : <span class="program-download-button is-soon" aria-disabled="true">{copy.soon}</span>}
+  <p>{copy.audio}</p>
+  <a class="program-download-button" href={podcastHref}>{copy.audioButton}</a>
+</section>
+
+<style>
+  .program-download {
+    display: grid;
+    justify-items: center;
+    gap: 20px;
+    padding: clamp(48px, 7vw, 96px) 16px;
+    background: var(--color-purple);
+    color: #000;
+    text-align: center;
+    margin-bottom: -60px;
+  }
+
+  .program-download h2 {
+    margin: 0 0 24px;
+    font-size: clamp(44px, 7vw, 96px);
+    line-height: 0.9;
+  }
+
+  .program-download p {
+    max-width: 560px;
+    margin: 0;
+    font-family: "Marr Sans", sans-serif;
+    font-size: clamp(20px, 2vw, 24px);
+    line-height: 1.3;
+  }
+
+  .program-download-button {
+    margin: 8px 0;
+    padding: 12px 28px;
+    background: #000;
+    color: white;
+    font-family: "Marr Sans Condensed", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .program-download-button:hover {
+    background: var(--color-red);
+  }
+
+  .program-download-button.is-soon {
+    opacity: 0.45;
+    cursor: default;
+  }
+
+  .program-download-button.is-soon:hover {
+    background: #000;
+  }
+</style>

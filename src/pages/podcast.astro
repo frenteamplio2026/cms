@@ -1,0 +1,128 @@
+---
+import Base from '../layouts/Base.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { breadcrumbs, webPage, ORGANIZATION, WEBSITE } from '../lib/organization';
+
+const title = 'Un programa como un podcast';
+const description = 'Resumen locutado del programa del Frente Amplio para las elecciones de noviembre de 2026. Punto por punto y en un lenguaje claro: qué se propone, por qué, y cómo te afecta a ti.';
+const canonical = '/podcast/';
+const SPOTIFY_URL = 'https://open.spotify.com/show/1NJUSZTrnBXnmkkJBRyzPO';
+const THANKS = [
+  'Montse Ibáñez',
+  'Sonia Vergara',
+  'Idoia Irazuzta',
+  'Galicia Méndez',
+  'Raquel',
+  'Inma',
+  'Verónica',
+  'Paloma Luján',
+];
+---
+<Base {title} {description} {canonical} lang="es">
+  <Fragment slot="head">
+    <JsonLd nodes={[
+      webPage(canonical, { name: title, description }, 'es'),
+      breadcrumbs([['Inicio', '/'], [title, canonical]]),
+      WEBSITE,
+      ORGANIZATION,
+    ]} />
+  </Fragment>
+  <header class="podcast-hero">
+    <div class="podcast-hero-content">
+      <h1>{title}</h1>
+      <p>{description}</p>
+      <a class="spotify-btn" href={SPOTIFY_URL} target="_blank" rel="noopener">
+        <svg width="24" height="24" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.48.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+        <span>Escuchar en Spotify</span>
+      </a>
+    </div>
+  </header>
+  <section class="podcast-thanks">
+    <div class="podcast-thanks-content">
+      <h2>Agradecimientos</h2>
+      <p>Este podcast es fruto del trabajo de las compañeras que lo han hecho posible:</p>
+      <ul>
+        {THANKS.map((name) => <li>{name}</li>)}
+      </ul>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .podcast-hero {
+    min-height: clamp(380px, 60vw, 600px);
+    display: grid;
+    place-items: center;
+    padding: clamp(88px, 14vw, 120px) 24px clamp(40px, 8vw, 72px);
+    background: var(--color-green);
+    text-align: center;
+  }
+
+  .podcast-hero-content {
+    max-width: 900px;
+  }
+
+  .podcast-hero h1 {
+    margin: 0 0 20px;
+    line-height: 1;
+  }
+
+  .podcast-hero p {
+    max-width: 780px;
+    margin: 0 auto 32px;
+    font-size: clamp(18px, 2vw, 22px);
+    line-height: 1.4;
+  }
+
+  .spotify-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border-radius: 999px;
+    background: #1DB954;
+    color: #000;
+    font-weight: 700;
+    font-size: 18px;
+    text-decoration: none;
+  }
+
+  .spotify-btn:hover,
+  .spotify-btn:focus-visible {
+    background: #1ed760;
+  }
+
+  .podcast-thanks {
+    padding: clamp(48px, 8vw, 80px) 24px;
+    margin-bottom: -60px;
+  }
+
+  .podcast-thanks-content {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .podcast-thanks h2 {
+    margin: 0 0 16px;
+    font-family: 'Marr Sans Condensed';
+    font-size: clamp(32px, 4vw, 44px);
+    line-height: 1.1;
+  }
+
+  .podcast-thanks p,
+  .podcast-thanks li {
+    font-size: clamp(18px, 2vw, 20px);
+    line-height: 1.5;
+  }
+
+  .podcast-thanks ul {
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+    columns: 2;
+  }
+
+  .podcast-thanks li {
+    padding: 6px 0;
+  }
+</style>

@@ -1,0 +1,119 @@
+/* Estilos de /horoscopo/. Usan los tokens de public/css/style.css; todo con prefijo hs-.
+   Página entera sobre el naranja de marca, sin la cabecera de la web (header={false} en Base). */
+
+.hs {
+  --hs-naranja: var(--color-red);
+  --hs-lima: var(--color-green);
+  --hs-tinta: var(--color-text);
+  --hs-crema: var(--color-brown);
+  --hs-cond: "Marr Sans Condensed", sans-serif;
+  /* Los glifos del zodíaco no están en Marr Sans: que salgan como símbolo del sistema, no como emoji. */
+  --hs-simbolos: "Segoe UI Symbol", "Apple Symbols", "Noto Sans Symbols", sans-serif;
+  background: var(--hs-naranja);
+  color: var(--hs-tinta);
+  font-size: 18px;
+  line-height: 1.45;
+}
+main:has(> .hs) { padding: 0; }
+.hs p, .hs h1, .hs h2, .hs h3 { margin: 0; padding: 0; }
+.hs-ancho { width: min(100% - 32px, 1088px); margin-inline: auto; }
+
+.hs-arriba { padding-top: 16px; }
+.hs-logo { display: inline-block; }
+.hs-logo img { display: block; width: clamp(100px, 28vw, 126px); height: auto; }
+
+/* Portada */
+.hs-hero { padding: clamp(24px, 5vw, 40px) 0 28px; }
+.hs-hero h1 {
+  font-family: var(--hs-cond); font-weight: 700; color: var(--hs-lima);
+  font-size: clamp(52px, 9.5vw, 116px); line-height: .88;
+}
+.hs-hero h1 span { display: block; color: #fff; font-size: .55em; line-height: 1; margin-top: .12em; }
+.hs-hero p { color: #fff; font-size: clamp(18px, 2.4vw, 24px); max-width: 640px; margin-top: 20px; }
+
+.hs-signos {
+  list-style: none; margin-block: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px; padding: 16px 0 56px;
+}
+.hs-signo {
+  height: 100%; min-height: 178px; display: flex; flex-direction: column; gap: 6px;
+  background: var(--hs-crema); color: var(--hs-tinta); text-decoration: none;
+  border-radius: 6px; padding: 18px 16px 16px;
+  transition: transform .15s ease, background-color .15s ease;
+}
+.hs-signo:hover, .hs-signo:focus-visible { background: var(--hs-lima); transform: translateY(-3px); outline: none; }
+.hs-signo strong { font-family: var(--hs-cond); font-weight: 700; font-size: 30px; line-height: 1; }
+.hs-signo small { font-size: 14px; opacity: .75; }
+.hs-glifo {
+  flex: none; display: grid; place-items: center; width: 64px; height: 64px; margin-bottom: 6px;
+  border-radius: 50%; background: var(--hs-naranja); color: var(--hs-lima);
+  font-family: var(--hs-simbolos); font-size: 34px; line-height: 1;
+}
+
+.hs .hs-franja {
+  background: var(--hs-crema); text-align: center; padding: 28px 16px;
+  font-size: clamp(17px, 2.2vw, 22px);
+}
+
+/* Resultado */
+.hs-resultado { width: min(100% - 32px, 820px); padding: 28px 0 calc(72px + env(safe-area-inset-bottom)); }
+.hs-volver { background: none; border: 0; color: #fff; font: inherit; font-size: 16px; font-weight: 700; padding: 6px 0; margin-bottom: 12px; cursor: pointer; }
+.hs-volver:hover { text-decoration: underline; }
+.hs-cabecera { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; }
+.hs-cabecera .hs-glifo { width: 84px; height: 84px; margin: 0; background: var(--hs-lima); color: var(--hs-naranja); font-size: 46px; }
+.hs-cabecera h2 { font-family: var(--hs-cond); font-weight: 700; color: var(--hs-lima); font-size: clamp(48px, 8vw, 84px); line-height: .9; }
+.hs-cabecera p { color: #fff; font-size: 15px; }
+.hs .hs-lema {
+  font-family: var(--hs-cond); font-weight: 700; color: #fff; font-size: clamp(26px, 3.6vw, 38px);
+  line-height: 1.05; margin: -4px 0 24px;
+}
+.hs-lema:empty { display: none; }
+
+.hs-tarjeta { background: var(--hs-crema); border-radius: 8px; padding: clamp(22px, 4vw, 44px); }
+.hs-horoscopo { font-size: clamp(19px, 2.3vw, 23px); line-height: 1.4; }
+.hs-etiqueta { margin: 26px 0 10px; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: .06em; }
+.hs-titulo { font-family: var(--hs-cond); font-weight: 700; font-size: clamp(36px, 5.5vw, 58px); line-height: .95; color: var(--hs-naranja); letter-spacing: -.01em; }
+.hs .hs-resumen { margin-top: 16px; line-height: 1.5; }
+.hs .hs-area { margin-top: 14px; font-size: 14px; opacity: .7; }
+.hs .hs-cierre {
+  margin-top: 26px; padding-top: 18px; border-top: 2px solid var(--hs-tinta);
+  font-family: var(--hs-cond); font-weight: 700; font-size: clamp(22px, 3vw, 28px); line-height: 1.1;
+}
+.hs-acciones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.hs-boton {
+  background: var(--color-button-bg); color: var(--color-button-text); border: 0; cursor: pointer;
+  font: inherit; font-weight: 700; font-size: 16px; padding: 12px 18px; border-radius: 4px; text-decoration: none;
+}
+.hs-boton-sec { background: var(--hs-tinta); color: var(--hs-crema); }
+.hs-boton:hover { filter: brightness(.95); }
+
+.hs-modo {
+  background: transparent; color: var(--hs-tinta); border: 2px solid var(--hs-tinta);
+  font: inherit; font-weight: 700; font-size: 16px; padding: 10px 16px; border-radius: 4px; cursor: pointer;
+}
+.hs-modo[aria-expanded="true"], .hs-modo:hover { background: var(--hs-tinta); color: var(--hs-crema); }
+.hs-redes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.hs-redes[hidden] { display: none; }
+.hs-redes a, .hs-redes button {
+  width: 52px; height: 52px; border: 0; border-radius: 50%; cursor: pointer;
+  display: grid; place-items: center; background: var(--hs-tinta); color: var(--hs-crema);
+  transition: background-color .15s ease, transform .15s ease;
+}
+.hs-redes svg { width: 26px; height: 26px; fill: currentColor; }
+.hs-redes a:hover, .hs-redes button:hover, .hs-redes a:focus-visible, .hs-redes button:focus-visible {
+  background: var(--hs-naranja); color: #fff; transform: translateY(-2px); outline: none;
+}
+.hs .hs-aviso { color: #fff; font-size: 14px; margin-top: 18px; min-height: 1em; }
+
+.hs-animar { animation: hs-entra .35s ease; }
+@keyframes hs-entra { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 560px) {
+  .hs-signos { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .hs-signo { min-height: 150px; padding: 14px 12px; }
+  .hs-signo .hs-glifo { width: 52px; height: 52px; font-size: 28px; }
+  .hs-signo strong { font-size: 26px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hs *, .hs-animar { animation: none !important; transition: none !important; }
+}

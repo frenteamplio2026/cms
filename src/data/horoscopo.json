@@ -1,0 +1,2299 @@
+{
+  "probEstrella": 0.5,
+  "medidas": {
+    "1": {
+      "t": "Todo el mundo tiene derecho a una casa, nadie a tener más de tres",
+      "r": "Crearemos un impuesto del 10 % sobre el valor de los pisos: a las empresas desde el primer inmueble y a los particulares a partir del cuarto, cuando sus propiedades superen los 800.000 euros. Las viviendas en alquiler asequible y estable quedarán exentas: quien baje el alquiler no paga.",
+      "a": "Vivienda",
+      "e": true,
+      "s": false
+    },
+    "2": {
+      "t": "Expropiar a los fondos buitre y acabar con los pisos turísticos",
+      "r": "Aprobaremos una Ley de Expropiación de Viviendas contra Fondos Buitre, en tres fases: primero las entidades con más de 1.000 viviendas, después las de más de 700 y por último las empresas con más de 50 inmuebles. Las viviendas y suelos de la SAREB pasarán a dominio público. Las viviendas serán para vivir: extinguiremos en un máximo de 3 años todas las licencias de pisos turísticos y los alquileres de temporada fraudulentos en edificios residenciales de las zonas tensionadas, para devolverlos al uso residencial estable.",
+      "a": "Vivienda",
+      "e": true,
+      "s": false
+    },
+    "3": {
+      "t": "Alquileres asequibles e indefinidos por ley",
+      "r": "Bajaremos los alquileres por ley en todas las zonas tensionadas: el precio máximo será el menor entre el 25 % de la renta media de los hogares del barrio y el índice oficial de precios, lo que supondrá una reducción media del 35 %, con una rebaja adicional del 30 % en ciudades de más de 200.000 habitantes o con masificación turística. El contrato de alquiler de vivienda será indefinido por defecto. Durante la transición, se prorrogará automáticamente cada 5 años (7 si el casero es una empresa), con preaviso de 6 meses e indemnización de 12 mensualidades si el arrendador incumple los supuestos legales para rescindirlo.",
+      "a": "Vivienda",
+      "e": true,
+      "s": false
+    },
+    "4": {
+      "t": "Impuesto a los ultrarricos y límite máximo a las herencias",
+      "r": "Estableceremos un impuesto estatal y permanente del 2% anual a los patrimonios netos de más de un millón de euros y de un 3 % sobre los de más de 50 millones de euros, sin exenciones a la empresa familiar ni bonificaciones autonómicas. La primera vivienda queda excluida. Ninguna herencia podrá superar los 10 millones de euros: tipo del 100 % sobre lo que supere los 10 millones de euros por heredero, contando las donaciones en vida. La recaudación doblará el gasto en políticas sociales de vivienda.",
+      "a": "Fiscalidad justa",
+      "e": true,
+      "s": false
+    },
+    "5": {
+      "t": "Pensión mínima igual al SMI",
+      "r": "Blindaremos en la Constitución el carácter público de las pensiones, su revalorización automática con el IPC y que ninguna pensión sea inferior al salario mínimo.",
+      "a": "Trabajo y pensiones",
+      "e": true,
+      "s": false
+    },
+    "6": {
+      "t": "Educación de 0 a 3 años universal y gratuita",
+      "r": "Integraremos el primer ciclo de infantil en el sistema educativo, con plaza pública gratuita garantizada para toda familia que la solicite y comedor gratuito en la red pública de Infantil y Primaria.",
+      "a": "Derechos sociales",
+      "e": true,
+      "s": false
+    },
+    "7": {
+      "t": "Tus gafas, tu dentista y tu audífono, en la pública",
+      "r": "Gafas y lentillas gratuitas para todas las edades, cobertura bucodental para al menos la mitad de la población al final de la legislatura y audífonos en la cartera pública para quien los necesite, empezando por mayores de 65 años y personas con discapacidad.",
+      "a": "Derechos sociales",
+      "e": true,
+      "s": false
+    },
+    "8": {
+      "t": "Autónomos y pequeño comercio: menos papeleo, más protección",
+      "r": "Quien facture menos de 85.000 euros al año podrá presentar una sola declaración anual de IVA en lugar de las trimestrales, y la tarifa plana de 88 euros se mantendrá mientras se ingrese menos del SMI, no solo dos años. Protegeremos el alquiler del pequeño comercio con contratos de al menos 5 años, tope a las subidas anuales, indemnización si te echan para especular y precio de referencia para grandes propietarios en zonas tensionadas. Las pymes tendrán ventanilla única, ayudas unificadas con plazos breves y un Kit Digital para la economía social basado en software libre.",
+      "a": "Autónomos y pymes",
+      "e": true,
+      "s": false
+    },
+    "9": {
+      "t": "Energía renovable y pública",
+      "r": "Crearemos un Fondo Generacional de la Energía público que tendrá el 30 % de las nuevas instalaciones renovables y de almacenamiento pequeñas y medianas, y destinará sus beneficios a vivienda pública, rehabilitación y pensiones. Las redes de distribución de electricidad y gas pasarán a titularidad pública, y el sector público asumirá la gestión de los saltos de agua según venzan sus concesiones. Aceleraremos la expansión renovable, con almacenamiento y redes, para dejar de depender de los combustibles fósiles.",
+      "a": "Energía y clima",
+      "e": true,
+      "s": false
+    },
+    "10": {
+      "t": "Familias escogidas y personas no binarias",
+      "r": "Cada persona podrá designar libremente a sus personas de referencia, sin necesidad de parentesco ni convivencia, a efectos de permisos retribuidos por enfermedad, hospitalización, fallecimiento y cuidados, y para la crianza de menores; será voluntario y no impondrá obligaciones de cuidado. Reconoceremos legalmente a las personas no binarias y desplegaremos de forma efectiva la Ley Trans.",
+      "a": "Feminismo y LGTBI",
+      "e": true,
+      "s": false
+    },
+    "11": {
+      "t": "1,5 millones de viviendas públicas",
+      "r": "Dedicaremos de forma permanente el 1 % del PIB (unos 17.000 M€ al año) a crear 1,5 millones de viviendas públicas en 12 años (125.000 al año), hasta alcanzar el 20 % del parque en 2035. El alquiler público tendrá un máximo de 600 € al mes para un piso tipo de 80 m² y no superará el 25 % de la renta.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "12": {
+      "t": "Ni un desahucio sin alternativa",
+      "r": "Prohibiremos por ley desahuciar a personas y familias vulnerables sin que la administración les haya dado antes una alternativa habitacional digna, adecuada y estable; si el propietario es un pequeño tenedor, la administración le pagará el alquiler a precio de índice. Los grandes tenedores deberán ofrecer un alquiler social de al menos 7 años ajustado a los ingresos antes de demandar.",
+      "a": "Vivienda",
+      "e": false,
+      "s": true
+    },
+    "13": {
+      "t": "Nadie perderá su casa por no poder pagar la hipoteca",
+      "r": "Si una familia no puede pagar la hipoteca de su primera vivienda, el Estado se hará cargo de la vivienda y de la hipoteca, la incorporará al parque público y la familia podrá seguir viviendo en ella con un alquiler social ligado a sus ingresos.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "14": {
+      "t": "Escudo hipotecario de hasta 300 € al mes",
+      "r": "Las familias con ingresos inferiores a 3 IPREM (21.600 € al año) cuya cuota hipotecaria supere el 40 % de sus ingresos netos recibirán una deducción en el IRPF, en forma de impuesto negativo, de hasta 300 € al mes.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "15": {
+      "t": "Dación en pago e hipoteca pública a tipo fijo",
+      "r": "Regularemos la dación en pago para que perder la vivienda no signifique quedarse con una deuda de por vida. Todos los bancos estarán obligados a ofrecer una Hipoteca Pública a Tipo Fijo y habrá una portabilidad real de las hipotecas entre entidades.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "16": {
+      "t": "La vivienda, derecho fundamental",
+      "r": "Reformaremos la Constitución para que la vivienda digna, adecuada y asequible sea un derecho fundamental exigible ante los tribunales, con prevalencia de la función social de la propiedad y prohibición de desahuciar a personas vulnerables sin alternativa. Mientras tanto, lo reconoceremos por ley empezando por las personas sin hogar, las familias con menores y las víctimas de violencia machista.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "17": {
+      "t": "Casas para vivir, no para especular",
+      "r": "Prohibiremos por ley comprar vivienda para cualquier fin que no sea vivir en ella o alquilarla a precio asequible regulado, y de forma absoluta a fondos buitre, SOCIMIs, inmobiliarias, bancos y fondos de inversión. La empresa pública Casa 47 tendrá derecho preferente a comprar edificios completos y carteras inmobiliarias antes de su venta privada.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "18": {
+      "t": "Los pisos turísticos pagarán lo que les toca",
+      "r": "Los pisos turísticos tributarán al 21 % de IVA, perderán todas sus deducciones en Sociedades e IRPF y tendrán un recargo en el IBI de hasta el 150 %. Las plataformas digitales tendrán que retirar de inmediato cualquier anuncio no registrado, bajo multas de elevada cuantía.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "19": {
+      "t": "Se acabó el fraude del alquiler de temporada",
+      "r": "Los alquileres de 30 días o menos se considerarán turísticos, y el alquiler de temporada y el de habitaciones tendrán las mismas reglas de contención de precios que el de vivienda habitual. Crearemos un Registro Estatal de Arrendamientos en tiempo real donde habrá que inscribir todo contrato antes de anunciarlo o firmarlo.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "20": {
+      "t": "Inquilinas con derechos: sindicatos y huelga de alquileres",
+      "r": "Reconoceremos legalmente a los Sindicatos de Inquilinas para negociar convenios colectivos de alquiler y regularemos la huelga de alquileres ante abusos sistémicos o falta de habitabilidad, depositando la renta en el juzgado sin que pueda ser causa de desahucio. Aprobaremos una Carta Estatal de Derechos de las Personas Inquilinas.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "21": {
+      "t": "Una Agencia Estatal de la Vivienda que haga cumplir la ley",
+      "r": "Crearemos la Agencia Estatal de la Vivienda, con inspectores propios y capacidad para multar con hasta 1.000.000 € las infracciones graves. Daremos fondos a ayuntamientos y comunidades autónomas para reforzar la inspección y la sanción, y para expropiar a precio justo los terrenos de especuladores que no construyan en plazo y destinarlos a vivienda pública asequible.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "22": {
+      "t": "Zonas tensionadas automáticas",
+      "r": "La declaración de zona tensionada será obligatoria y automática cuando se cumplan los criterios de la Ley de Vivienda (carga de vivienda superior al 30 % de la renta media o subida acumulada mayor que el IPC + 3 puntos). Si la comunidad autónoma se niega, el Ministerio de Vivienda la activará de oficio o a petición del ayuntamiento.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "23": {
+      "t": "Prohibido que los algoritmos suban el alquiler",
+      "r": "Prohibiremos el software y los algoritmos de inteligencia artificial que fijan, recomiendan o coordinan los precios del alquiler, con multas de hasta el 10 % de la facturación global anual. La CNMC auditará los algoritmos de los portales inmobiliarios para detectar sesgos discriminatorios y manipulación de precios.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "24": {
+      "t": "Comprar para especular costará más",
+      "r": "Eximiremos del Impuesto de Transmisiones Patrimoniales la compra de la primera vivienda habitual, con límites de ingresos y de precio, y aplicaremos un recargo del 200 % a la segunda propiedad y del 1.000 % a partir de la tercera. Las compras de vivienda que no sea para uso habitual pagarán el doble de impuestos.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "25": {
+      "t": "Fin de los privilegios fiscales de las SOCIMI",
+      "r": "Derogaremos el régimen fiscal especial de las SOCIMI y de las EDAV: pagarán el tipo general del Impuesto sobre Sociedades, con un mínimo real del 20 %, y perderán sus bonificaciones en el IVA. Convertiremos el IBI en un impuesto muy progresivo que penalice las fincas de alto valor, a los grandes tenedores y las viviendas vacías sin justificación.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "26": {
+      "t": "Las grandes empresas también construyen vivienda",
+      "r": "Las empresas privadas con 50 o más asalariados aportarán el 0,45 % de su masa salarial bruta para financiar vivienda pública en alquiler asequible, siguiendo el modelo francés. Recaudará unos 1.000 millones al año y permitirá promover unas 10.000 viviendas asequibles cada año.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "27": {
+      "t": "Suelo para vivir, no para especular",
+      "r": "Reformaremos la Ley del Suelo para reservar al menos el 90 % de la edificabilidad residencial a vivienda habitual (100 % en zonas tensionadas) y un mínimo del 40 % a vivienda protegida. El suelo para vivienda sin ejecutar durante 2 años se expropiará o dejará de ser urbanizable, y ninguna vivienda protegida pasará al mercado libre.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "28": {
+      "t": "Rehabilitar 2,5 millones de viviendas",
+      "r": "Mejoraremos la eficiencia energética de 2,5 millones de viviendas de familias vulnerables en 10 años (250.000 al año), con una subvención pública de entre el 80 % y el 95 % del coste de las obras. Abriremos Oficinas de Proximidad como ventanilla única y un Monedero de rehabilitación para una Vivienda Digna que reúna toda la financiación.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "29": {
+      "t": "Impulso a la vivienda cooperativa",
+      "r": "Apoyaremos la vivienda cooperativa en cesión de uso con una línea del ICO, avales, cesión de suelo y edificios públicos, ayudas para los hogares con menos recursos y reconocimiento legal, también de la covivienda rural. Tendrá IVA superreducido del 4 % para construir y rehabilitar y tipo cero en Sociedades para las cooperativas sin ánimo de lucro.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "30": {
+      "t": "Alquila tu piso con garantía pública",
+      "r": "Ofreceremos a los pequeños propietarios un servicio público para alquilar su vivienda que se encargará de todo: buscar inquilinos, garantizar el cobro de la renta, arreglar desperfectos y hacer los trámites. A cambio, la administración alquilará el piso a un precio regulado.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "31": {
+      "t": "Investigar la SAREB",
+      "r": "Pondremos en marcha de inmediato una Comisión de Investigación Parlamentaria sobre la gestión de la SAREB desde 2012, que analizará las ventas a fondos buitre a precio de saldo y depurará responsabilidades por los más de 15.000 millones de euros de dinero público perdidos y los 35.000 millones de deuda absorbidos por el Estado.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "32": {
+      "t": "Barrios de 15 minutos",
+      "r": "No se aprobarán nuevas promociones de vivienda sin centros de salud, escuelas infantiles y colegios, zonas verdes de calidad y transporte colectivo a menos de 15 minutos a pie o en transporte público.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "33": {
+      "t": "Transporte gratis y edificios accesibles",
+      "r": "El abono de transporte público será totalmente gratuito para quienes vivan en el parque público estatal de vivienda. Auditaremos la accesibilidad de todos los edificios residenciales colectivos para financiar ascensores y rampas donde vivan personas mayores o con movilidad reducida.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "34": {
+      "t": "Viviendas eficientes y sin gas",
+      "r": "Recuperaremos por ley unas normas mínimas de eficiencia energética en la compraventa y el alquiler, o un plan obligatorio de mejora. Desde 2027 los nuevos desarrollos urbanísticos excluirán calderas fósiles y nuevas redes y acometidas de gas, y unificaremos el Registro Digital del Edificio y el Pasaporte de Rehabilitación.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "35": {
+      "t": "Viviendas a salvo de inundaciones e incendios",
+      "r": "Prohibiremos por ley edificar en áreas con riesgo potencial significativo de inundación y en los primeros 500 metros del litoral, y aseguraremos planes de emergencia local con financiación en las zonas de alto riesgo de incendio.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "36": {
+      "t": "Alquiler asequible para servicios sociales",
+      "r": "Crearemos en la Ley de Arrendamientos Urbanos una nueva figura contractual para el alquiler de viviendas destinadas a servicios sociales de alojamiento, siempre en condiciones de asequibilidad.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "37": {
+      "t": "Fuera las cláusulas abusivas",
+      "r": "Eliminaremos de oficio de todas las escrituras hipotecarias las cláusulas abusivas: IRPH, REDAL, divisas y cláusulas suelo residuales.",
+      "a": "Vivienda",
+      "e": false,
+      "s": false
+    },
+    "38": {
+      "t": "200 € al mes por cada menor",
+      "r": "Aprobaremos la Ley de Prestación Universal por Crianza: 200 € al mes por cada menor de 18 años a cargo, como derecho propio del menor, inembargable y sin depender de los ingresos de la familia. Se abonará de forma automática cada mes desde el nacimiento y se implantará en 3 fases durante la legislatura.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "39": {
+      "t": "Un Ingreso Mínimo Vital automático y suficiente",
+      "r": "Concederemos el IMV de oficio, cruzando datos fiscales y de la Seguridad Social, para acabar con el laberinto burocrático, y teniendo en cuenta los ingresos recientes para responder a la pobreza sobrevenida. Avanzaremos hacia que alcance el 60 % de la renta mediana de cada comunidad autónoma.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "40": {
+      "t": "Escudo social: ni cortes de luz, agua ni gas",
+      "r": "Prohibiremos por ley los cortes de luz, agua y gas en hogares vulnerables, asignaremos el bono social eléctrico y térmico de oficio según renta y extenderemos tarifas sociales de agua e internet asequible.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "41": {
+      "t": "8 % del PIB para la sanidad pública",
+      "r": "Comprometeremos el 8 % del PIB para la sanidad pública y seguiremos aumentando los fondos de Atención Primaria hasta destinarle el 25 % del presupuesto sanitario, como recomienda la OMS. Ampliaremos especialidades médicas en los hospitales rurales y renovaremos la tecnología diagnóstica.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "42": {
+      "t": "Listas de espera claras y sin trampas",
+      "r": "Aprobaremos el Real Decreto de listas de espera: el cómputo empezará con la indicación médica, se prohibirán las listas paralelas y se medirán por primera vez los tiempos de Atención Primaria y Salud Mental. Los pacientes derivados a la concertada seguirán en el registro oficial hasta ser atendidos.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "43": {
+      "t": "Sanidad pública, gestionada por lo público",
+      "r": "Aprobaremos una Ley de Gestión Pública del SNS y derogaremos la Ley 15/1997, que abrió la puerta a la gestión privada, que pasará a ser estrictamente excepcional. Revisaremos los contratos de servicios privatizados y elaboraremos planes de internalización paulatina.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "44": {
+      "t": "Salud mental comunitaria con más profesionales",
+      "r": "Crearemos un fondo específico para la Red de Salud Mental Comunitaria y aumentaremos los profesionales hasta un mínimo de 10 por cada 100.000 habitantes. Apostaremos por un modelo comunitario de proximidad y la estrategia «Cero Contenciones».",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": true
+    },
+    "45": {
+      "t": "7 % del PIB para la educación pública",
+      "r": "Aprobaremos una Ley de Financiación Educativa que llegue al 7 % del PIB en 2030. Crearemos plazas públicas en todas las etapas, prohibiremos las cuotas obligatorias en centros sostenidos con fondos públicos y lanzaremos un plan para reformar y climatizar las aulas, potenciando la escuela rural.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "46": {
+      "t": "Menos alumnos por aula",
+      "r": "Fijaremos por ley ratios máximas: 15 alumnos en Primaria y FP, 20 en Secundaria y 23 en Bachillerato, y en el primer ciclo de Infantil 4 entre 0 y 1 año, 6 entre 1 y 2 y 8 entre 2 y 3. El alumnado con necesidades específicas computará doble.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "47": {
+      "t": "Becas que llegan a tiempo y a más gente",
+      "r": "Elevaremos las becas postobligatorias hasta el 0,44 % del PIB, cobradas al inicio de curso y con becas-salario. Duplicaremos las becas en etapas obligatorias para familias vulnerables (500.000 estudiantes más), subiremos un 60 % las de alumnado NEAE y aseguraremos ayudas en comedor, transporte y material.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "48": {
+      "t": "Dependencia: del 0,8 % al 1,7 % del PIB",
+      "r": "Elevaremos la inversión pública en dependencia del 0,8 % al 1,7 % del PIB en 2030, con un plan con tiempos y objetivos concretos: más cobertura, menos listas de espera, eliminación de copagos y nuevos servicios como el asistente personal para poder vivir en casa hasta el final.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "49": {
+      "t": "Más ayuda a domicilio y derecho al respiro",
+      "r": "Duplicaremos las horas e intensidad mínima de ayuda a domicilio, incluidos fines de semana en gran dependencia, y reconoceremos por ley el «derecho al respiro» para familias cuidadoras: mínimo 1 mes al año en centros de día o estancias temporales.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "50": {
+      "t": "Más de 1 año de permisos para cuidar de tus hijos",
+      "r": "Ampliaremos los permisos por nacimiento a 20 semanas por progenitor, más hasta 10 semanas de permiso parental retribuido. En total, hasta 56 semanas pagadas entre los dos progenitores.",
+      "a": "Derechos sociales",
+      "e": true,
+      "s": false
+    },
+    "51": {
+      "t": "Tiempo para despedirse y acompañar",
+      "r": "Ampliaremos el permiso por fallecimiento de un familiar de dos a diez días hábiles y crearemos un permiso retribuido de hasta quince días para acompañar a un familiar en cuidados paliativos. También un permiso para acompañar a personas en riesgo de suicidio y más permisos para cuidar a familiares.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": true
+    },
+    "52": {
+      "t": "Conciliación gratuita para todas las familias",
+      "r": "Garantizaremos acceso gratuito y universal a servicios de conciliación para familias con menores, aumentando un 20 % la financiación del Plan Corresponsables, extraescolares y campamentos, y revirtiendo los recortes.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "53": {
+      "t": "Dignificar a quienes cuidan",
+      "r": "Reforzaremos las plantillas, subiremos los salarios y mejoraremos la formación y estabilidad de las profesionales de los cuidados. Daremos más protección social y descanso a las cuidadoras no profesionales, con acceso a prestaciones cuando fallece la persona a la que cuidaban.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "54": {
+      "t": "IPREM a 700 € y actualizado con el IPC",
+      "r": "Subiremos de inmediato el IPREM 100 € hasta un suelo de 700 € mensuales y lo actualizaremos por ley cada año con el IPC, para que las ayudas y subsidios no pierdan poder de compra.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "55": {
+      "t": "Ingreso Mínimo Vital para jóvenes",
+      "r": "Extenderemos plenamente el IMV a jóvenes de 18 a 30 años sin requisitos desproporcionados de emancipación previa, con un suelo de renta del 40 % de la mediana nacional, dentro de un Plan de Emancipación Juvenil con vivienda asequible y empleo estable.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "56": {
+      "t": "Sanidad universal para todas las personas residentes",
+      "r": "Blindaremos por ley la universalidad de la atención sanitaria para quien reside en España, sea cual sea su situación administrativa. Integraremos definitivamente las mutuas de funcionarios (MUFACE, MUGEJU, ISFAS) en el Sistema Nacional de Salud.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "57": {
+      "t": "Parto respetado y protección en el duelo perinatal",
+      "r": "Aprobaremos una Ley Integral de Salud Obstétrica que tipifique la violencia obstétrica y garantice acompañamiento, libre movimiento, alivio del dolor y 1 matrona por mujer en parto activo en máximo 5 años. Permitiremos inscribir en el Registro Civil la pérdida gestacional desde el sexto mes.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": true
+    },
+    "58": {
+      "t": "Menopausia, fertilidad y salud sexual en la pública",
+      "r": "Incluiremos la atención a la menopausia como derecho y la valoración de la fertilidad en el SNS, con más recursos para reproducción asistida y bancos públicos de óvulos. Preservativos gratis en farmacias para jóvenes y distribución gratuita de copas menstruales.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "59": {
+      "t": "Medicamentos públicos y a precio justo",
+      "r": "Crearemos una industria farmacéutica 100 % pública para reforzar la producción y evitar desabastecimientos. Reformaremos la Ley de Medicamentos para acelerar el acceso a fármacos innovadores a precios sostenibles y crearemos un fondo para medicamentos huérfanos.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "60": {
+      "t": "Mejores condiciones para los profesionales sanitarios",
+      "r": "Libranza la mañana del día de guardia de 24 horas, reclasificación profesional según formación, más plazas de formación sanitaria especializada y nuevas especialidades. Las altas y bajas médicas corresponderán en exclusiva a los médicos del SNS.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "61": {
+      "t": "Sin humo en terrazas y playas",
+      "r": "Prohibiremos fumar en terrazas y playas y los vapeadores desechables e implantaremos el empaquetado genérico. Crearemos impuestos a refrescos azucarados, bebidas energéticas, tabaco y ultraprocesados para invertir en salud, y regularemos con severidad su publicidad dirigida a menores.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "62": {
+      "t": "Cuidar a quien nos enseña",
+      "r": "Fijaremos por ley un máximo de 18 horas lectivas en Secundaria, Bachillerato y FP y de 23 en Infantil y Primaria. Aprobaremos el Estatuto del Docente, reduciremos la interinidad y un Plan de Desburocratización Docente.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "63": {
+      "t": "Escuela inclusiva y sin segregación",
+      "r": "Pondremos en marcha planes contra la segregación escolar, con reserva y tope de alumnado con necesidades específicas por centro, más fondos para profesionales de apoyo y un plan estatal para el alumnado con trastornos del neurodesarrollo.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "64": {
+      "t": "Salud mental y contra el acoso en las aulas",
+      "r": "Crearemos unidades de emergencia para la salud mental y la prevención del suicidio en los centros educativos, con planes integrales contra el bullying. Abriremos un estudio con la comunidad educativa para regular el uso de la IA y limitar los móviles en los colegios.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": true
+    },
+    "65": {
+      "t": "Universidad pública, más plazas y más barata",
+      "r": "Las comunidades autónomas destinarán al menos el 1 % de su PIB a sus universidades públicas. Ampliaremos plazas de grado y máster y reduciremos precios hacia la gratuidad, exigiremos a las privadas los mismos requisitos que a la pública y acabaremos con la precariedad del profesorado e investigadores.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "66": {
+      "t": "Proteger a la infancia frente a la violencia",
+      "r": "Elevaremos la inversión en infancia y familias del 1,5 % al 2,4 % del PIB. Financiaremos por completo la LOPIVI, implantaremos el modelo Barnahus en todo el Estado y extenderemos la prueba preconstituida hasta los 18 años.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": true
+    },
+    "67": {
+      "t": "Ningún desahucio de familias con menores sin alternativa",
+      "r": "Prohibiremos de forma absoluta los desahucios de familias con niños, niñas o adolescentes sin garantizar antes una alternativa habitacional adecuada.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": true
+    },
+    "68": {
+      "t": "Redes sociales seguras para menores",
+      "r": "Aprobaremos una ley que haga responder a las grandes plataformas que ignoren el contenido de abuso sexual infantil, y regularemos severamente las redes dirigidas a menores de 16 años, eliminando funciones adictivas como el scroll infinito. Incluiremos la alfabetización digital desde Primaria.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "69": {
+      "t": "Voto a los 16 y Ley de Juventud",
+      "r": "Reconoceremos por ley el derecho al voto a partir de los 16 años y aprobaremos la primera Ley estatal de Juventud, con cuatro pilares: vivienda y empleo, participación democrática, salud mental y justicia intergeneracional.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "70": {
+      "t": "Familias de acogida, no centros",
+      "r": "Priorizaremos por ley el acogimiento familiar frente al residencial, con ayudas para las familias acogedoras. Prohibiremos el acogimiento residencial para menores de 6 años y lo eliminaremos para menores de 10 en 2030.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "71": {
+      "t": "Salud mental para niñas, niños y adolescentes",
+      "r": "Pondremos en marcha un programa plurianual para contratar psicólogos clínicos, psiquiatras infantojuveniles y otros profesionales en escuelas y centros deportivos, culturales y comunitarios, priorizando los barrios vulnerables.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": true
+    },
+    "72": {
+      "t": "Servicios sociales más cercanos y mejor dotados",
+      "r": "Aprobaremos un Plan Estratégico Estatal de servicios sociales, aumentaremos su financiación y regularemos por ley las profesiones del sector mejorando sus condiciones. Impulsaremos redes comunitarias de acompañamiento psicosocial frente a la pobreza y el aislamiento.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "73": {
+      "t": "Derechos de las personas con discapacidad",
+      "r": "Desarrollaremos plenamente la Ley 4/2026 de derechos de las personas con discapacidad, garantizando el cumplimiento efectivo de los nuevos derechos en accesibilidad universal, vida independiente y autonomía personal.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "74": {
+      "t": "La cultura como derecho: 0,2 % del PIB",
+      "r": "Garantizaremos por ley una inversión mínima en cultura de al menos el 0,2 % del PIB y aprobaremos la Ley del Sistema Público de la Cultura. Ampliaremos el plan de equipamientos culturales para corregir desequilibrios territoriales y desarrollaremos el Estatuto del Artista.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "75": {
+      "t": "Bibliotecas, librerías y salas de música",
+      "r": "Obligaremos a tener biblioteca pública en los municipios de más de 2.000 personas (ahora 5.000). Fijaremos un coste mínimo de envío en la venta de libros a distancia para proteger a las librerías independientes y ampliaremos las ayudas a salas de música en vivo.",
+      "a": "Derechos sociales",
+      "e": false,
+      "s": false
+    },
+    "76": {
+      "t": "Semana laboral de 32 horas sin bajar el sueldo",
+      "r": "Reduciremos la jornada laboral de forma progresiva hasta las 32 horas semanales sin reducción salarial. Como primer paso, implantaremos de inmediato las 37,5 horas en 2026 y las 35 horas en el sector público, prohibiendo compensarlo con horas extraordinarias.",
+      "a": "Trabajo y pensiones",
+      "e": true,
+      "s": false
+    },
+    "77": {
+      "t": "Salario mínimo al 60 % del salario medio",
+      "r": "Garantizaremos por ley una subida progresiva del Salario Mínimo Interprofesional, con un suelo permanente del 60 % del salario medio neto. Además, prohibiremos expresamente que las empresas lo absorban o compensen con complementos o pluses salariales.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "78": {
+      "t": "Jubilación a los 65 años",
+      "r": "Devolveremos la edad de jubilación a los 65 años. La construcción, la limpieza, la ayuda a domicilio, las camareras de piso y la pesca podrán jubilarse a los 60 por su especial penosidad. Y eliminaremos los coeficientes reductores a quien haya cotizado más de 40 años y tenga que jubilarse anticipadamente de forma involuntaria.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "79": {
+      "t": "Si suben los beneficios, que suban los salarios",
+      "r": "Crearemos un gravamen del 30 % para las empresas que facturen más de 50 millones de euros y aumenten su beneficio mientras los salarios de su plantilla no suben al menos lo que marca la inflación o el AENC; la empresa que suba los salarios no pagará nada. Obligaremos a incluir en los convenios cláusulas de revisión salarial conforme al IPC.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "80": {
+      "t": "Cesta de la compra con precios máximos",
+      "r": "Fijaremos topes máximos de precio en los alimentos básicos de la cesta saludable ante situaciones de emergencia o abuso acreditado. Gravaremos los márgenes excesivos de las grandes empresas de producción y distribución alimentaria, prohibiremos la especulación financiera con alimentos y haremos cumplir que a los productores se les pague por encima de sus costes.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "81": {
+      "t": "Luz y carburantes: fin de los beneficios caídos del cielo",
+      "r": "Recuperaremos la excepción ibérica para el gas y limitaremos por ley los márgenes en la distribución de carburantes. Haremos una auditoría pública de los costes reales de generación eléctrica y sacaremos la nuclear y la hidroeléctrica del sistema marginalista de precios, con un precio máximo para ambas, para eliminar los beneficios caídos del cielo.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "82": {
+      "t": "Mejor prestación por desempleo",
+      "r": "Subiremos la prestación contributiva por desempleo del 70 % al 80 % de la base reguladora durante los primeros seis meses y elevaremos un 25 % los topes máximos. Ampliaremos la cobertura para carreras discontinuas, también para autónomos, y las prestaciones se pagarán el día 25 de cada mes, como las pensiones.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "83": {
+      "t": "Paro al nivel europeo y Plan de Empleo Garantizado",
+      "r": "Nuestro objetivo para la legislatura es bajar el paro hasta la media europea, el 7 %, y superar una tasa de empleo del 70 %. Pondremos en marcha un Plan de Empleo Garantizado, preferentemente para personas paradas de larga duración, para reforzar actividades como la educación y la sanidad públicas, el cuidado del medio natural o la prevención de incendios.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "84": {
+      "t": "Jornada continua y control real del horario",
+      "r": "Haremos de la jornada continua la forma habitual de trabajar y limitaremos las jornadas partidas, con compensación salarial obligatoria por las interrupciones. Implantaremos un registro horario digital de la jornada real, con acceso en tiempo real para la Inspección de Trabajo y sin datos biométricos ni geolocalización permanente.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "85": {
+      "t": "Hasta 3 días de ausencia por enfermedad leve sin parte médico",
+      "r": "Las personas trabajadoras podrán justificar con una declaración responsable la ausencia por un problema leve de salud que no necesite atención sanitaria, con un máximo de 3 días seguidos y 6 al año, como permiso remunerado. Prohibiremos los pluses de asistencia que penalicen las bajas, y las altas y bajas por contingencias comunes dependerán solo de la sanidad pública.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "86": {
+      "t": "Despidos que reparen el daño",
+      "r": "Reformaremos la indemnización por despido improcedente para que repare el daño real y disuada de los despidos injustificados. Recuperaremos la autorización administrativa previa para los despidos colectivos, las empresas que despidan por implantar IA o automatización cotizarán más a la Seguridad Social y limitaremos la duración del periodo de prueba.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "87": {
+      "t": "Derechos frente a plataformas y algoritmos",
+      "r": "Con una Ley Rider Universal, todo trabajo en plataformas digitales se presumirá por cuenta ajena y perseguiremos a los falsos autónomos. Habrá derecho a revisión humana de cualquier despido o sanción decidido por un algoritmo, auditorías independientes pagadas por la empresa, y la introducción de inteligencia artificial será materia de negociación obligatoria.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "88": {
+      "t": "Cerrar la brecha de género en las pensiones",
+      "r": "Subiremos las pensiones contributivas más bajas y las no contributivas por encima de la media, para evitar que la pobreza en la vejez tenga rostro de mujer. Reconoceremos los periodos dedicados a cuidados y corregiremos la penalización de las carreras interrumpidas o marcadas por la parcialidad involuntaria.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "89": {
+      "t": "Vigilancia de precios y fin de los precios personalizados",
+      "r": "La CNMC vigilará de forma pública y permanente precios y márgenes en energía, alimentación, transporte, comunicaciones y sector financiero, y podrá fijar precios máximos ante márgenes abusivos. Prohibiremos los precios dinámicos o personalizados según los datos personales del cliente y aplicaremos una moratoria de un año a las nuevas etiquetas electrónicas en los comercios.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "90": {
+      "t": "Que el banco pague por tus ahorros",
+      "r": "Obligaremos por ley a los bancos a remunerar los depósitos a la vista de los hogares en función del tipo de interés fijado por el Banco Central Europeo.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "91": {
+      "t": "Teletrabajo con derechos y prácticas no gratuitas",
+      "r": "Reconoceremos el derecho al teletrabajo voluntario y reversible en puestos compatibles, con gastos y equipos a cargo de la empresa y desconexión digital efectiva. Con un Estatuto de las personas en prácticas impediremos el trabajo gratuito: plan formativo obligatorio, tutoría, duración limitada, compensación de gastos y prohibición de sustituir puestos de trabajo.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "92": {
+      "t": "Protección frente al calor y salud en el trabajo",
+      "r": "Fijaremos estándares laborales obligatorios frente a las olas de calor: adecuación de horarios, hidratación, descanso y cese de actividad en alertas extremas, también para autónomos. Aprobaremos en un máximo de seis meses el reglamento de riesgos psicosociales y excluiremos de la contratación pública a las empresas condenadas por delitos contra la seguridad de los trabajadores.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "93": {
+      "t": "Mismo trabajo, mismo salario",
+      "r": "Igualaremos los salarios de quienes trabajan en contratas y subcontratas con los de la empresa principal en tareas similares y eliminaremos las dobles escalas salariales. Consolidaremos la ultraactividad indefinida de los convenios y protegeremos a las personas fijas discontinuas con llamamiento por orden y tiempo y el cómputo de toda su antigüedad.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "94": {
+      "t": "Delegado sindical para las microempresas",
+      "r": "Las plantillas de microempresas de 6 o menos trabajadores podrán elegir un delegado sindical compartido por cada grupo de 50 a 100 negocios del mismo sector y territorio. Los sindicatos tendrán derecho a comunicarse con la plantilla a través de los canales digitales de la empresa.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "95": {
+      "t": "Empleo público: salarios y fin de la temporalidad",
+      "r": "Acordaremos con los sindicatos subidas salariales para el personal público que, como mínimo, mantengan su poder de compra, con una cláusula de garantía salarial. Reduciremos la temporalidad en el sector público hasta el 8 %, bajándola 10 puntos en el primer año.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "96": {
+      "t": "Más inspectores y más personal en los servicios clave",
+      "r": "Ampliaremos la plantilla de la Inspección de Trabajo para acercarnos a la ratio de la OIT, aumentaremos un 30 % los recursos de las Oficinas de Extranjería, mejorando su cita previa, y duplicaremos la plantilla de la Agencia Tributaria en cuatro años.",
+      "a": "Trabajo y pensiones",
+      "e": false,
+      "s": false
+    },
+    "97": {
+      "t": "El aborto, un derecho en la Constitución",
+      "r": "Reformaremos el artículo 43 de la Constitución para incluir el derecho al aborto y garantizaremos la interrupción voluntaria del embarazo en centros públicos de todas las comunidades autónomas, incluidos los gastos de desplazamiento.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": true
+    },
+    "98": {
+      "t": "Solo sí es sí",
+      "r": "El consentimiento explícito de las mujeres será el eje de las leyes sobre agresión sexual, sin que tengan que demostrar que hubo violencia o intimidación, que serán agravantes y no requisitos del delito.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": true
+    },
+    "99": {
+      "t": "Igual salario por igual trabajo",
+      "r": "Completaremos la transposición de la directiva europea de transparencia retributiva: salario visible desde la oferta de empleo, derecho a conocer los salarios medios por sexo y evaluaciones cuando la brecha supere el 5 % sin justificación. Plan de choque contra la precariedad en limpieza, cuidados, comercio y hostelería.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": false
+    },
+    "100": {
+      "t": "Más dinero contra la violencia machista",
+      "r": "Destinaremos por ley al menos un 5 % del presupuesto no financiero del Estado a políticas de igualdad (hoy 4,4 %) y aumentaremos un 10 % adicional cada año la partida contra las violencias machistas, blindando el Pacto de Estado.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": true
+    },
+    "101": {
+      "t": "Proteger a hijas e hijos de la violencia vicaria",
+      "r": "Suspenderemos de forma cautelar y automática las visitas del progenitor investigado por violencia machista, vicaria, sexual o grave a menores. Ampliaremos la definición de violencia vicaria, reforzaremos VioGén con evaluación del riesgo de los hijos y haremos cumplir la prohibición del falso Síndrome de Alienación Parental.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": true
+    },
+    "102": {
+      "t": "Pacto de Estado por los Cuidados",
+      "r": "Aprobaremos un Pacto de Estado por los Cuidados que marque los mínimos exigibles en educación, sanidad, servicios sociales y vivienda, junto con la Ley de Cuidados y de Sostenibilidad de la Vida y la Ley de Familias, y mejoraremos los permisos de cuidados.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": false
+    },
+    "103": {
+      "t": "Más juzgados y centros de crisis 24 horas",
+      "r": "Crearemos más Juzgados de Violencia sobre la Mujer y dotaremos de personal y recursos suficientes a los Centros de Crisis 24 horas.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": true
+    },
+    "104": {
+      "t": "Vivienda para las víctimas de violencia machista",
+      "r": "Garantizaremos el acceso prioritario a vivienda pública y protegida para las mujeres víctimas de violencia machista.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": true
+    },
+    "105": {
+      "t": "Contra la LGTBIfobia, en la calle y en las redes",
+      "r": "Garantizaremos la plena aplicación de las leyes de protección de las personas trans y LGTBIQA+ contra la discriminación en empleo, educación, salud o vivienda. Crearemos un Observatorio Estatal contra la LGTBQAifobia y combatiremos las agresiones y los discursos de odio, también en las redes.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": false
+    },
+    "106": {
+      "t": "Sanidad respetuosa para personas trans e intersex",
+      "r": "Garantizaremos una atención sanitaria integral para las personas trans, despatologizada y basada en la autonomía y el consentimiento informado. Protegeremos a las personas intersexuales frente a intervenciones irreversibles no urgentes sin su consentimiento libre e informado.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": false
+    },
+    "107": {
+      "t": "Una ley integral contra la trata",
+      "r": "Desarrollaremos la Ley Integral contra la Trata con un plan de integración social y laboral para las víctimas, destinaremos al menos 250 millones de euros a su atención por servicios públicos y su protección no dependerá de colaborar con la policía.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": true
+    },
+    "108": {
+      "t": "Frenar la violencia digital machista y con IA",
+      "r": "Reformaremos el Código Penal, el Derecho Civil y las leyes de protección para sancionar y prevenir las nuevas formas de violencia digital machista generadas con tecnología e inteligencia artificial.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": false
+    },
+    "109": {
+      "t": "Coeducación y educación sexoafectiva",
+      "r": "Educaremos en igualdad con la coeducación y la educación sexoafectiva en las aulas, mediante una estrategia estatal con comunidades autónomas y ayuntamientos para prevenir todas las violencias desde edades tempranas.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": false
+    },
+    "110": {
+      "t": "Listas cremallera como mínimo",
+      "r": "Adaptaremos la normativa electoral para una paridad real: las listas cremallera serán la garantía mínima, permitiendo que haya mujeres en puestos elegibles consecutivos como acción positiva.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": false
+    },
+    "111": {
+      "t": "Derechos para quienes ejercen la prostitución",
+      "r": "Eliminaremos toda normativa que penalice a las personas que ejercen la prostitución y garantizaremos su acceso a la seguridad social, la salud, condiciones dignas y a organizarse, rechazando el estigma.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": false
+    },
+    "112": {
+      "t": "Familias diversas reconocidas",
+      "r": "Reconoceremos la diversidad de las familias en la normativa, las prestaciones, los formularios, los servicios públicos y los derechos de filiación y reproducción.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": false
+    },
+    "113": {
+      "t": "PrEP y PEP en un máximo de tres meses",
+      "r": "Garantizaremos el acceso equitativo e información sobre los tratamientos antirretrovirales PrEP y PEP para prevenir el VIH en un máximo de tres meses, en especial en zonas rurales.",
+      "a": "Feminismo y LGTBI",
+      "e": false,
+      "s": false
+    },
+    "114": {
+      "t": "Tres horas de luz gratis al día",
+      "r": "En las horas de mayor producción solar, la luz será gratis para todos los hogares, tengan o no placas solares. La comercializadora pública ofrecerá tres horas diarias gratuitas y las grandes comercializadoras estarán obligadas por ley a incluirlas; la CNMC sancionará cualquier subida que las compense en el resto del día.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "115": {
+      "t": "Placas solares en todas las comunidades de vecinos",
+      "r": "Antes de 2030, todas las comunidades de vecinos con un tejado o una azotea útiles tendrán una instalación solar de autoconsumo compartido. Será obligatoria y la financiará el Estado: adelantará el coste y la comunidad lo devolverá sin intereses con una parte de lo que ahorre en la luz.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "116": {
+      "t": "Comercializadora pública y tarifa social de la energía",
+      "r": "Crearemos una comercializadora pública de referencia que rompa el oligopolio, gestione el PVPC y ofrezca una tarifa social con un mínimo energético vital. Sustituiremos los bonos sociales por una tarifa social reconocida de oficio y haremos permanente la protección frente a los cortes por impago de los hogares vulnerables.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "117": {
+      "t": "Climatización para los hogares que más lo necesitan",
+      "r": "Aprobaremos un plan de climatización para los 1,7 millones de familias con bono social térmico, cubriendo entre el 85 % y el 95 % de la instalación de bombas de calor, aerotermia o bioclimatización. Daremos ayudas para comprar aparatos de refrigeración a personas vulnerables, como mayores de 65, personas con enfermedades crónicas o embarazadas.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "118": {
+      "t": "Renovables que dejan beneficio en los pueblos",
+      "r": "Ofreceremos al menos el 20 % del capital de las instalaciones renovables de más de 5 MW a vecinos, ayuntamientos o comunidades energéticas. Reconoceremos el derecho al autoconsumo compartido para los vecinos del municipio y de los limítrofes en un radio mínimo de 20 km, y aumentaremos las ayudas a las comunidades energéticas y al autoconsumo colectivo, incluidas las baterías.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "119": {
+      "t": "Cierre de Almaraz en plazo",
+      "r": "Cumpliremos el calendario de cierre de las centrales nucleares: Almaraz I y II cerrarán en los plazos previstos (2027-2028), sin beneficios fiscales, con la gestión de los residuos a cargo de las empresas y con recursos para sus trabajadores y la reactivación de las comarcas afectadas.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "120": {
+      "t": "Adiós a los combustibles fósiles",
+      "r": "Eliminaremos las subvenciones a los combustibles fósiles, planificaremos la retirada de los ciclos combinados hasta 2045 y prohibiremos importar gas obtenido con fracking. Prohibiremos la publicidad fósil, como se hizo con el tabaco, y retiraremos los logotipos de estas corporaciones de eventos deportivos, instituciones educativas y patrocinios culturales.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "121": {
+      "t": "Electricidad 100 % renovable en 2040",
+      "r": "Llegaremos al 81 % de generación eléctrica renovable en 2030, el 90 % en 2035 y el 100 % en 2040. Reduciremos las emisiones respecto a 1990 un 38 % en 2035 y un 85 % en 2040, y alcanzaremos la neutralidad climática en 2050. Destinaremos por ley el 3,5 % del PIB anual a la transición ecológica justa.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "122": {
+      "t": "Abono único de transporte en todo el país",
+      "r": "Crearemos un abono único mensual válido en todo el Estado: 20 €/mes para Cercanías (10 € para menores de 26 años y gratis para menores de 16), descuentos del 60-70 % en Media Distancia, del 50 % en Larga Distancia para viajes recurrentes y del 75-80 % en autobús y metro, o una tarifa plana combinada de 50 €/mes.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "123": {
+      "t": "Transporte público gratis en las islas, Ceuta y Melilla",
+      "r": "El transporte público urbano e interurbano, en autobús y en tren, será totalmente gratuito en Canarias, Illes Balears, Ceuta y Melilla.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "124": {
+      "t": "Cercanías que funcionen",
+      "r": "Al menos triplicaremos la inversión anual en Cercanías en los próximos cuatro años para solucionar los problemas de la infraestructura y mejorar las frecuencias. Unificaremos Adif y Renfe en un gran operador público, revirtiendo la externalización del mantenimiento, impulsaremos los trenes nocturnos y crearemos un sistema oficial de acreditación de retrasos para proteger los derechos laborales de los usuarios.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "125": {
+      "t": "Tren eléctrico y mercancías por ferrocarril",
+      "r": "Electrificaremos toda la red ferroviaria estatal antes de 2030 y eliminaremos las locomotoras diésel. Aumentaremos la cuota de mercancías por tren hasta el 80 % del total, con más terminales intermodales y mejores conexiones con los puertos y el Corredor Mediterráneo, y reduciremos drásticamente los cánones en las líneas convencionales.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "126": {
+      "t": "Coche eléctrico por 100 euros al mes",
+      "r": "Las familias de rentas bajas y medias, las microempresas y las personas vulnerables del medio rural podrán tener un coche eléctrico en alquiler con opción a compra por 100 €/mes (urbano) o 150 €/mes (familiar), con bono de recarga. Las ayudas a la compra serán mayores para quien menos tiene e instalaremos enchufes de carga en las farolas.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "127": {
+      "t": "Menos vuelos cortos y menos megacruceros",
+      "r": "Prohibiremos los vuelos domésticos que tengan una alternativa competitiva en tren de 2,5 horas, salvo los de conexión con vuelos internacionales. Crearemos una tasa progresiva a los viajeros frecuentes y un impuesto a los transportes de lujo, y limitaremos la llegada de cruceros, penalizando a los que usan combustibles más contaminantes.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "128": {
+      "t": "Más bici y movilidad eléctrica ligera",
+      "r": "Financiaremos el alquiler público de bicicletas con un 50 % de descuento (gratis en Canarias, Illes Balears, Ceuta y Melilla), carriles bici metropolitanos y una red ciclista estatal paralela a las carreteras nuevas. Daremos ayudas para comprar bicicletas, motos y patinetes eléctricos, y los autobuses estatales tendrán descuentos de entre el 60 % y el 70 %.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "129": {
+      "t": "Transporte en los pueblos y caminos escolares seguros",
+      "r": "Financiaremos transporte a demanda en el medio rural, con autobús y taxi compartido, priorizando a las personas vulnerables, mayores y con dificultades de movilidad. Protegeremos los entornos escolares del tráfico con caminos escolares seguros y una velocidad máxima de 20 km/h.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "130": {
+      "t": "Ciudades preparadas para el calor",
+      "r": "Pondremos en marcha un gran programa de adaptación climática urbana con renaturalización, un árbol por cada 3 vecinos, nuevos espacios verdes, peatonalización y refugios climáticos, priorizando los barrios más vulnerables. Crearemos una Agencia Estatal de Prevención y Adaptación Climática.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "131": {
+      "t": "Aulas a temperatura adecuada",
+      "r": "Fijaremos estándares mínimos de climatización, sombra, ventilación y acceso al agua en los centros educativos, con un plan de emergencia contra el calor en escuelas y centros de servicios sociales. Habrá ayudas plurianuales para los más de 28.000 centros educativos, para mantener las aulas entre 17 °C y 27 °C sin suspender las clases.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "132": {
+      "t": "Protección frente a inundaciones y DANA",
+      "r": "Prohibiremos nuevas construcciones en terrenos con riesgo de inundación y en los primeros 500 metros del litoral, y retiraremos progresivamente las infraestructuras críticas de las zonas de flujo preferente. Haremos mapas de vulnerabilidad climática, protocolizaremos las alertas de protección civil y reforzaremos los servicios de emergencias frente a los riesgos climáticos.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "133": {
+      "t": "Un cuerpo civil climático contra los incendios",
+      "r": "Crearemos un cuerpo público y estable para cuidar el territorio, prevenir incendios en invierno y extinguirlos en verano, y restaurar ríos y acuíferos. Aprobaremos una estrategia estatal contra los grandes incendios forestales y pagaremos a los agricultores por prácticas que protegen a todos, como la limpieza del monte o los paisajes mosaico que frenan el fuego.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "134": {
+      "t": "30 % de naturaleza protegida",
+      "r": "Alcanzaremos el 30 % de zonas terrestres como áreas protegidas con restauración efectiva y elevaremos al 30 % la protección del Mediterráneo en áreas estratégicas para la posidonia. Daremos protección especial al cachalote y al rorcual común.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "135": {
+      "t": "El agua, un derecho y 100 % pública",
+      "r": "Reconoceremos al más alto nivel el derecho humano al agua y al saneamiento, con un mínimo vital gratuito para los hogares vulnerables y la prohibición de cortes por motivos económicos. El ciclo del agua será 100 % de gestión pública directa y ampliaremos el acceso a fuentes de agua potable y aseos públicos.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "136": {
+      "t": "Que pague más quien derrocha agua",
+      "r": "Gravaremos el exceso de consumo de agua de las grandes corporaciones agroalimentarias y de usos suntuarios como piscinas o campos de golf, con un canon progresivo para el regadío industrial en acuíferos sobreexplotados. Crearemos un canon al agua de los grandes centros de datos, prohibiremos su refrigeración con agua en cuencas con sequía y cerraremos los pozos ilegales.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "137": {
+      "t": "Contra la obsolescencia programada y el plástico",
+      "r": "Promoveremos una ley que sancione la obsolescencia programada y los obstáculos a la reparación. Restringiremos hasta eliminar los plásticos de un solo uso, fijaremos objetivos vinculantes de reutilización de envases y embalajes y crearemos ayudas para las pequeñas empresas de reutilización y reparación de ropa.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "138": {
+      "t": "Turismo dentro de los límites del territorio",
+      "r": "Ordenaremos el turismo según la capacidad ecológica y social de cada territorio: limitaremos plazas en zonas tensionadas, controlaremos las viviendas turísticas y exigiremos registros y la retirada de anuncios sin licencia. Descarbonizaremos alojamientos y servicios turísticos, exigiendo cubrir el 100 % de su demanda con energías renovables.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "139": {
+      "t": "Sin dinero público para la tauromaquia",
+      "r": "Derogaremos la Ley 18/2013 de protección de la tauromaquia y suprimiremos todas las subvenciones estatales, directas e indirectas, a la tauromaquia: fondos por retransmisiones, cesiones de locales, ayudas de la PAC e incentivos fiscales, también a la cría de ganado de lidia.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "140": {
+      "t": "Abandono cero y veterinario más asequible",
+      "r": "Pondremos en marcha un Plan Estatal de Abandono Cero que fomente la adopción y subvencione la atención veterinaria básica a colectivos vulnerables. Bajaremos el IVA de los productos veterinarios al 10 % y declararemos nulas las cláusulas de alquiler que prohíban de forma genérica tener animales de compañía.",
+      "a": "Energía y clima",
+      "e": false,
+      "s": false
+    },
+    "141": {
+      "t": "Menos IRPF para quien cobra menos, más para las rentas altas",
+      "r": "Quien cobre el salario mínimo no pagará IRPF y bajaremos el impuesto, de forma decreciente, a los salarios de hasta 27.000 euros. Crearemos más tramos a partir de 120.000 euros, con un tipo máximo del 52 % desde los 300.000 euros, y acercaremos la tributación de las rentas del capital a la del trabajo.",
+      "a": "Fiscalidad justa",
+      "e": false,
+      "s": false
+    },
+    "142": {
+      "t": "Que las grandes empresas paguen lo que les corresponde",
+      "r": "Las grandes empresas pagarán un tipo mínimo efectivo del 20 % en el Impuesto sobre Sociedades, sin subir la carga fiscal de las pymes. Suprimiremos la consolidación fiscal, recortaremos deducciones y exenciones por dividendos y subiremos la «tasa Google» a las grandes tecnológicas hasta el 15 %.",
+      "a": "Fiscalidad justa",
+      "e": false,
+      "s": false
+    },
+    "143": {
+      "t": "Las energéticas pagan, los hogares vulnerables reciben 1.000 €",
+      "r": "Recuperaremos de forma estructural el gravamen del 1,2 % sobre la cifra de negocios de las grandes energéticas y destinaremos toda su recaudación a una ayuda directa de 1.000 euros por hogar durante dos años para 1,4 millones de familias vulnerables, con reconocimiento automático y prohibiendo que las energéticas trasladen el impuesto a los clientes.",
+      "a": "Fiscalidad justa",
+      "e": false,
+      "s": false
+    },
+    "144": {
+      "t": "Un IVA más justo, también en la luz",
+      "r": "Bajaremos el IVA de peluquerías y veterinarios al tipo reducido, de los pañales al superreducido y los productos sin gluten tendrán IVA cero. El IVA de la luz será progresivo: del 0 % para los consumos más bajos, las personas vulnerables y el autoconsumo, hasta el 21 % en los tramos altos. La enseñanza privada dejará de estar exenta de IVA.",
+      "a": "Fiscalidad justa",
+      "e": false,
+      "s": false
+    },
+    "145": {
+      "t": "Impuesto a las grandes herencias y propiedades",
+      "r": "Crearemos un impuesto estatal sobre las herencias y donaciones de más de un millón de euros por beneficiario, con un tipo marginal de hasta el 34 % y manteniendo las reducciones por parentesco, discapacidad y vivienda habitual. También un impuesto estatal progresivo sobre los inmuebles de más de un millón de euros.",
+      "a": "Fiscalidad justa",
+      "e": false,
+      "s": false
+    },
+    "146": {
+      "t": "La banca devuelve el rescate",
+      "r": "Subiremos el Impuesto sobre Depósitos Bancarios del 0,03 % al 1 % en un tramo estatal para recuperar los costes del rescate bancario y mantendremos de forma estructural el gravamen a la banca. Ampliaremos el impuesto sobre transacciones financieras a la renta fija privada (0,1 %), las acciones (0,2 %) y los derivados (0,3 %).",
+      "a": "Fiscalidad justa",
+      "e": false,
+      "s": false
+    },
+    "147": {
+      "t": "Que pague el lujo y quien más contamina",
+      "r": "Crearemos un gravamen de solidaridad ambiental sobre aviones privados, yates, coches de lujo y otros bienes suntuarios. Gravaremos el queroseno de los vuelos nacionales y equipararemos el diésel al resto de combustibles fósiles, con compensaciones y exenciones para las rentas bajas y colectivos vulnerables.",
+      "a": "Fiscalidad justa",
+      "e": false,
+      "s": false
+    },
+    "148": {
+      "t": "Ventajas fiscales solo para el alquiler asequible",
+      "r": "Las deducciones del IRPF por alquilar vivienda solo serán para quien ofrezca contratos indefinidos y precios al menos un 5 % por debajo del índice estatal. Eliminaremos la bonificación del 40 % en Sociedades al alquiler no asequible, recortaremos la bonificación del 95 % de las SOCIMI en el ITPyAJD y subiremos la fiscalidad de las viviendas que no son residencia permanente.",
+      "a": "Fiscalidad justa",
+      "e": false,
+      "s": false
+    },
+    "149": {
+      "t": "A por el gran fraude fiscal",
+      "r": "Duplicaremos en cuatro años la plantilla de la Agencia Tributaria y centraremos la lucha contra el fraude y el blanqueo en las grandes empresas y los grandes patrimonios, con una nueva Autoridad Nacional de Integridad Financiera. Cada contribuyente podrá saber a qué se destinan sus impuestos.",
+      "a": "Fiscalidad justa",
+      "e": false,
+      "s": false
+    },
+    "150": {
+      "t": "Crédito público barato para pequeñas empresas",
+      "r": "Abriremos una línea de crédito público del ICO de 3.000 millones de euros anuales para empresas de menos de 50 trabajadores, con tipos reducidos (euríbor + 1 %) y garantías basadas en la propia actividad. Destinaremos de forma preferente a las pymes los fondos europeos y los instrumentos financieros públicos.",
+      "a": "Autónomos y pymes",
+      "e": false,
+      "s": false
+    },
+    "151": {
+      "t": "Cobrar a tiempo y una segunda oportunidad",
+      "r": "Sancionaremos de forma efectiva los retrasos en los pagos de grandes empresas y administraciones a pymes y autónomos, y haremos plenamente operativo el IVA de caja. Reformaremos la Ley de Segunda Oportunidad para que nadie quede condenado a la ruina permanente tras el fracaso de un proyecto empresarial.",
+      "a": "Autónomos y pymes",
+      "e": false,
+      "s": false
+    },
+    "152": {
+      "t": "Cooperativas y empresas en manos de sus trabajadores",
+      "r": "Las plantillas tendrán derecho preferente a adquirir empresas viables en venta, sucesión o cierre para convertirlas en cooperativas o sociedades laborales, con financiación pública. Aumentaremos fondos, avales del ICO y ayudas a la economía social, crearemos un fondo estatal de economía social y solidaria y la impulsaremos en los municipios afectados por la despoblación.",
+      "a": "Autónomos y pymes",
+      "e": false,
+      "s": false
+    },
+    "153": {
+      "t": "Contratos públicos más justos para pymes y autónomos",
+      "r": "Los criterios sociales y ambientales pesarán al menos el 51 % en la adjudicación de contratos públicos, para que el precio deje de ser el criterio preferente. Los contratos públicos con autónomos se indexarán automáticamente al salario mínimo y a los costes salariales, y los autónomos dependientes tendrán las condiciones del convenio de la empresa cliente.",
+      "a": "Autónomos y pymes",
+      "e": false,
+      "s": false
+    },
+    "154": {
+      "t": "Un banco público en las oficinas de Correos",
+      "r": "Crearemos un Banco Postal Estatal a partir de Correos y de las acciones de CaixaBank en manos del FROB. Ofrecerá cuenta básica y pagos instantáneos gratuitos, cobrará a autónomos y pequeños comercios muy por debajo de lo que cobran las tarjetas y dará créditos ventajosos a pymes, llegando a todo el territorio con los 8.267 puntos de atención de Correos.",
+      "a": "Economía y empresas públicas",
+      "e": false,
+      "s": false
+    },
+    "155": {
+      "t": "Empresas públicas fuertes en sectores estratégicos",
+      "r": "Transformaremos la SEPI en una Agencia Industrial Pública con capacidad para crear empresas públicas y entrar en sectores estratégicos. Crearemos una empresa pública de materias primas estratégicas, convertiremos a Navantia en motor de la reindustrialización con plena ocupación en todos sus centros y reforzaremos la Agencia EFE.",
+      "a": "Economía y empresas públicas",
+      "e": false,
+      "s": false
+    },
+    "156": {
+      "t": "Reindustrialización verde con ayudas que se devuelven si se incumplen",
+      "r": "Crearemos un Banco Público de Inversión y un plan de reindustrialización aprovechando las renovables. Las ayudas públicas exigirán compromisos de empleo e inversión, con devolución ante incumplimientos. Una ley de transición justa obligará a poner en marcha planes al menos cinco años antes de cada potencial cierre en cada comarca afectada.",
+      "a": "Economía y empresas públicas",
+      "e": false,
+      "s": false
+    },
+    "157": {
+      "t": "Más inversión en ciencia: 3 % del PIB en 2030",
+      "r": "Alcanzaremos una inversión en I+D+i del 3 % del PIB en 2030 y del 4 % en la década siguiente, con un presupuesto plurianual de ciencia. Aumentaremos un 15 % los programas de la Agencia Estatal de Investigación y consolidaremos una carrera científica con empleo estable y programas de retorno del talento.",
+      "a": "Economía y empresas públicas",
+      "e": false,
+      "s": false
+    },
+    "158": {
+      "t": "Centros de datos sin gastar el agua que necesitamos",
+      "r": "Prohibiremos refrigerar con agua los centros de datos en cuencas en sequía y garantizaremos la prioridad absoluta del agua para la población. Su consumo eléctrico deberá estar respaldado por renovables adicionales y crearemos una «tasa nube» cuya recaudación irá en parte a los municipios y comarcas que los acogen.",
+      "a": "Economía y empresas públicas",
+      "e": false,
+      "s": false
+    },
+    "159": {
+      "t": "El 10 % de los beneficios para la plantilla",
+      "r": "Estableceremos por ley el reparto obligatorio del 10 % del beneficio entre la plantilla en empresas de 50 o más trabajadores, antes de cualquier dividendo. Las plantillas tendrán un tercio del consejo de administración en empresas de 50 a 1.000 trabajadores y el 50 % en las de más de 1.000.",
+      "a": "Economía y empresas públicas",
+      "e": false,
+      "s": false
+    },
+    "160": {
+      "t": "Menos comisiones y más protección frente a los bancos",
+      "r": "Limitaremos por ley las comisiones abusivas, garantizaremos atención presencial y haremos responsable a la banca de prevenir y reparar los fraudes digitales. Crearemos una Autoridad Independiente de Defensa del Cliente Financiero con un procedimiento de reclamación gratuito y resoluciones de obligado cumplimiento, y prohibiremos fusiones bancarias que aumenten el poder de mercado.",
+      "a": "Economía y empresas públicas",
+      "e": false,
+      "s": false
+    },
+    "161": {
+      "t": "Fondos de inversión fuera de hospitales, residencias y colegios",
+      "r": "Prohibiremos que entidades de capital riesgo y otros fondos de inversión colectiva compren hospitales, clínicas, residencias, centros de servicios sociales y centros educativos de todos los niveles, incluidas las universidades. Además, vetaremos las fusiones que eliminen opciones en el mercado.",
+      "a": "Economía y empresas públicas",
+      "e": false,
+      "s": false
+    },
+    "162": {
+      "t": "Precios justos para quien produce y comida sana asequible",
+      "r": "Garantizaremos la renta agraria y unos precios justos para los productores, con alimentos sanos a precio accesible para toda la población. Controlaremos y sancionaremos los incumplimientos de la Ley de la Cadena Alimentaria y aplicaremos IVA reducido o exenciones a los alimentos ecológicos, agroecológicos y de proximidad.",
+      "a": "Campo y mar",
+      "e": false,
+      "s": false
+    },
+    "163": {
+      "t": "Tierra para quien la trabaja y una PAC para las familias agricultoras",
+      "r": "Crearemos un banco público de tierras estatal contra la especulación, con prioridad para agricultores jóvenes y familiares y un techo de superficie por comprador. Reformaremos la PAC para orientar las ayudas a explotaciones familiares de pequeña y mediana escala y excluiremos de ellas a los fondos de inversión y las grandes sociedades mercantiles.",
+      "a": "Campo y mar",
+      "e": false,
+      "s": false
+    },
+    "164": {
+      "t": "Agricultura y ganadería ecológicas: 25 % en 2030",
+      "r": "Aprobaremos una Ley de Futuro de la Agricultura, la Ganadería y la Alimentación para la transición agroecológica, con el objetivo de al menos un 25 % de superficie en ecológico para 2030 y el 100 % para 2050. Fomentaremos la ganadería extensiva y el pastoreo e incrementaremos las indemnizaciones por daños de la fauna silvestre.",
+      "a": "Campo y mar",
+      "e": false,
+      "s": false
+    },
+    "165": {
+      "t": "Pesca artesanal y mares protegidos",
+      "r": "Priorizaremos la pesca artesanal y apoyaremos la incorporación de jóvenes y mujeres al sector. Protegeremos al menos el 30 % de los océanos para 2030 y redirigiremos el apoyo público a las grandes flotas industriales destructivas hacia la reconversión laboral, con el objetivo de poner fin a la pesca de arrastre.",
+      "a": "Campo y mar",
+      "e": false,
+      "s": false
+    },
+    "166": {
+      "t": "Alta velocidad 100 % pública y trenes de Cercanías que funcionen",
+      "r": "Restableceremos la alta velocidad como servicio público operado exclusivamente por Renfe y paralizaremos la segunda fase de liberalización. Auditaremos en seis meses toda la red, invertiremos prioritariamente en Cercanías y Media Distancia con un plan de choque de accesibilidad y proponemos destinar al tren los casi 13.000 millones previstos para ampliar aeropuertos.",
+      "a": "Territorio",
+      "e": false,
+      "s": false
+    },
+    "167": {
+      "t": "Servicios públicos a menos de 30 minutos de cada pueblo",
+      "r": "Fijaremos por ley que los servicios públicos básicos estén a menos de 30 minutos de todas las personas del medio rural. Adaptaremos la sanidad a las zonas de baja densidad, reforzaremos las escuelas rurales, defenderemos las líneas de autobús en los pueblos y llevaremos fibra y 5G real al medio rural.",
+      "a": "Territorio",
+      "e": false,
+      "s": false
+    },
+    "168": {
+      "t": "Vivienda y empleo para quedarse a vivir en el pueblo",
+      "r": "Construiremos viviendas en municipios despoblados solo para residencia permanente, nunca turística, y ayudaremos al alquiler y la rehabilitación para jóvenes y familias, empezando con un piloto en Aragón de 75 millones de euros. Impulsaremos empleo industrial con bonificaciones a las cotizaciones en territorios de baja densidad.",
+      "a": "Territorio",
+      "e": false,
+      "s": false
+    },
+    "169": {
+      "t": "Más recursos para los ayuntamientos",
+      "r": "Aumentaremos la participación de los ayuntamientos en los tributos del Estado hasta el 2,5 % del PIB, con un primer incremento de 6.000 millones de euros el primer año. Los ayuntamientos saneados podrán invertir sus remanentes en vivienda, cuidados y movilidad, y aprobaremos una condonación extraordinaria de deuda para los que estén en riesgo financiero.",
+      "a": "Territorio",
+      "e": false,
+      "s": false
+    },
+    "170": {
+      "t": "IBI más caro para viviendas vacías y pisos turísticos",
+      "r": "Estableceremos un recargo base del 50 % en el IBI de las viviendas vacías y de los pisos turísticos, que podrá llegar al 150 %. Haremos el IBI progresivo contra grandes tenedores y fondos buitre, prohibiremos que se repercuta al inquilino y proponemos una tasa turística municipal.",
+      "a": "Territorio",
+      "e": false,
+      "s": false
+    },
+    "171": {
+      "t": "Nueva financiación autonómica sin regalos fiscales a los ricos",
+      "r": "Reformaremos de inmediato la financiación autonómica, caducada desde 2014, con al menos un 2,3 % del PIB adicional al año, unos 38.000 millones. La condonación de deuda autonómica se condicionará a no hacer dumping fiscal y fijaremos por ley un mínimo común de tributación en Patrimonio y Sucesiones.",
+      "a": "Territorio",
+      "e": false,
+      "s": false
+    },
+    "172": {
+      "t": "Islas bien conectadas todo el año",
+      "r": "Garantizaremos conexiones mínimas todo el año entre las islas y con la península, en especial desde las islas no capitalinas. Mantendremos de forma indefinida el régimen especial de Illes Balears y las ayudas al transporte de Balears y Canarias, y reforzaremos el plus de residencia de los servicios estatales en las islas.",
+      "a": "Territorio",
+      "e": false,
+      "s": false
+    },
+    "173": {
+      "t": "Tú eliges el algoritmo, sin scroll infinito",
+      "r": "Reconoceremos tu derecho a configurar cómo se ordenan los contenidos en las grandes plataformas o a elegir sistemas de recomendación alternativos, sin dinámicas de scroll infinito. Las plataformas deberán explicar sus criterios y podrás llevarte tus publicaciones, contactos y seguidores a otra red.",
+      "a": "Derechos digitales",
+      "e": false,
+      "s": false
+    },
+    "174": {
+      "t": "Multas de hasta el 6 % a las grandes plataformas",
+      "r": "Facultaremos a la CNMC para supervisar a las grandes plataformas digitales con multas de hasta el 6 % de su facturación mundial. Castigaremos con hasta 4 años de prisión a los directivos que desobedezcan órdenes de retirada de contenidos ilícitos en contextos de riesgo para la vida democrática, como procesos electorales o emergencias.",
+      "a": "Derechos digitales",
+      "e": false,
+      "s": false
+    },
+    "175": {
+      "t": "Protección frente a deepfakes y chatbots manipuladores",
+      "r": "Consideraremos intromisión ilegítima difundir sin consentimiento imágenes o voces falsas hiperrealistas de una persona. Prohibiremos que los chatbots de compañía simulen vínculos sentimentales o usen dinámicas manipuladoras, y deberán recordar que no son humanos, con especial protección para menores y mayores.",
+      "a": "Derechos digitales",
+      "e": false,
+      "s": false
+    },
+    "176": {
+      "t": "Fuera las cajas de recompensa en los videojuegos",
+      "r": "Prohibiremos las cajas de recompensa (loot boxes) y otras mecánicas de azar encubiertas en videojuegos al alcance de menores. Sancionaremos las falsas rebajas, regularemos como juego los mercados de predicción disfrazados de productos financieros y obligaremos a los grandes influencers a rectificar cuando vulneren el honor o la intimidad.",
+      "a": "Derechos digitales",
+      "e": false,
+      "s": false
+    },
+    "177": {
+      "t": "Derecho a que una persona revise las decisiones de la IA",
+      "r": "Aprobaremos una ley para el buen uso de la IA en el sector público con un inventario público de los sistemas que se usan. Toda resolución administrativa asistida por IA lo indicará y podrás pedir que la revise un empleado público. Exigiremos auditorías independientes de las decisiones automatizadas en empleo, crédito y seguros.",
+      "a": "Derechos digitales",
+      "e": false,
+      "s": false
+    },
+    "178": {
+      "t": "Regularización estable y fin de las trabas",
+      "r": "Culminaremos la regularización extraordinaria de 2026 y reformaremos la Ley de Extranjería para crear un procedimiento estable y permanente de regularización. Facilitaremos el empadronamiento, garantizaremos el acceso a una cuenta bancaria básica y agilizaremos la homologación de títulos.",
+      "a": "Migraciones y antirracismo",
+      "e": false,
+      "s": false
+    },
+    "179": {
+      "t": "Cita en extranjería en una semana",
+      "r": "Estableceremos un plazo máximo de siete días naturales para obtener cita en las Oficinas de Extranjería, con un sistema público y gratuito que acabe con la compraventa de citas. Las solicitudes de reagrupación familiar se resolverán en un máximo de tres meses o se entenderán aprobadas.",
+      "a": "Migraciones y antirracismo",
+      "e": false,
+      "s": false
+    },
+    "180": {
+      "t": "Ley integral contra el racismo",
+      "r": "Aprobaremos una Ley integral contra el racismo y un Pacto social y político contra los discursos de odio hacia las personas migrantes y refugiadas. Impulsaremos el Estatuto del Pueblo Gitano contra el antigitanismo y una comisión parlamentaria sobre el racismo estructural.",
+      "a": "Migraciones y antirracismo",
+      "e": false,
+      "s": false
+    },
+    "181": {
+      "t": "Cierre de los CIE y fin del rechazo en frontera",
+      "r": "Cerraremos los Centros de Internamiento de Extranjeros (CIE) y derogaremos el «rechazo en frontera» de la Ley de Extranjería, con un mecanismo independiente de control de derechos humanos en la Frontera Sur. Permitiremos pedir asilo en embajadas y consulados.",
+      "a": "Migraciones y antirracismo",
+      "e": false,
+      "s": true
+    },
+    "182": {
+      "t": "Derecho a voto de las personas migrantes en las municipales",
+      "r": "Ampliaremos el derecho a votar y ser elegidas de las personas migrantes en las elecciones municipales. Crearemos una circunscripción propia para la ciudadanía en el exterior y devolveremos la nacionalidad española a las y los saharauis nacidos bajo administración española antes de septiembre de 1977 y a sus descendientes en primer grado.",
+      "a": "Migraciones y antirracismo",
+      "e": false,
+      "s": false
+    },
+    "183": {
+      "t": "No al 5 % del PIB en gasto militar",
+      "r": "Rechazaremos de forma explícita el compromiso de destinar el 5 % del PIB a gasto militar en el marco de la OTAN e impulsaremos una reducción efectiva del gasto militar, reorientando los recursos hacia protección civil, emergencias climáticas, sanidad y educación.",
+      "a": "Paz y Europa",
+      "e": false,
+      "s": false
+    },
+    "184": {
+      "t": "Embargo total de armas a Israel",
+      "r": "Aprobaremos una ley de embargo integral, total y permanente de armas a Israel, sin excepciones y cerrando el tránsito militar por puertos, aeropuertos y bases. Impulsaremos la suspensión del Acuerdo de Asociación UE-Israel y que todos los Estados miembros reconozcan al Estado de Palestina.",
+      "a": "Paz y Europa",
+      "e": false,
+      "s": true
+    },
+    "185": {
+      "t": "España contra las armas nucleares",
+      "r": "Firmaremos y ratificaremos el Tratado sobre la Prohibición de las Armas Nucleares y blindaremos por ley el compromiso del referéndum de 1986 de no instalar, almacenar ni introducir armas nucleares en España. Reformaremos la ley de comercio de armas para embargar automáticamente a Estados investigados por genocidio o crímenes de guerra.",
+      "a": "Paz y Europa",
+      "e": false,
+      "s": false
+    },
+    "186": {
+      "t": "Cooperación al desarrollo: hasta el 0,7 %",
+      "r": "Haremos de la cooperación al desarrollo una política de Estado, elevando sus recursos del 0,27 % hasta el 0,7 % de la Renta Nacional Bruta. Al menos el 10 % irá a acción humanitaria y reforzaremos la AECID y las ONGD, sin buscar retornos financieros o comerciales.",
+      "a": "Paz y Europa",
+      "e": false,
+      "s": false
+    },
+    "187": {
+      "t": "Autodeterminación del pueblo saharaui",
+      "r": "Retiraremos el apoyo al plan de autonomía marroquí y defenderemos un referéndum libre supervisado por Naciones Unidas que incluya la opción de la independencia. Cumpliremos las sentencias del TJUE: ningún acuerdo UE-Marruecos se aplicará al Sáhara Occidental sin el consentimiento de su pueblo.",
+      "a": "Paz y Europa",
+      "e": false,
+      "s": true
+    },
+    "188": {
+      "t": "Una Europa sin austeridad y con justicia fiscal",
+      "r": "Superaremos el Pacto de Estabilidad y Crecimiento y las políticas de recortes. Ampliaremos el mandato del BCE al pleno empleo y la transición ecológica, permitiéndole financiar directamente a los Estados, e impulsaremos medidas estrictas para acabar con los paraísos fiscales en la UE. Defenderemos un impuesto global sobre las grandes riquezas.",
+      "a": "Paz y Europa",
+      "e": false,
+      "s": false
+    },
+    "189": {
+      "t": "Derogación total de la Ley Mordaza",
+      "r": "Derogaremos por completo la Ley Mordaza y reduciremos las multas excesivas, ajustándolas a los ingresos de las personas sancionadas. Derogaremos los delitos contra los sentimientos religiosos, las injurias a la Corona y los ultrajes a España y sus símbolos, entre otros.",
+      "a": "Democracia",
+      "e": false,
+      "s": false
+    },
+    "190": {
+      "t": "Quien corrompe, veinte años sin contratos públicos",
+      "r": "Crearemos una Oficina Independiente contra la Corrupción con capacidad para investigar y sancionar. Las empresas y personas condenadas por corrupción no podrán contratar con el sector público durante veinte años y eliminaremos la atenuante de dilaciones indebidas en estos casos. Permitiremos incautar bienes vinculados a delitos sin condena previa.",
+      "a": "Democracia",
+      "e": false,
+      "s": false
+    },
+    "191": {
+      "t": "Saber quién manda: lobbies y propietarios a la luz",
+      "r": "Aprobaremos una ley de grupos de interés y obligaremos a cargos electos y altos cargos a publicar su agenda de reuniones con lobbies. Con una Ley de Integridad Pública, el Registro Mercantil identificará a los dueños reales de las sociedades. Endureceremos las incompatibilidades con un estatuto especial para expresidentes del Gobierno.",
+      "a": "Democracia",
+      "e": false,
+      "s": false
+    },
+    "192": {
+      "t": "Verdad, justicia y reparación para las víctimas del franquismo",
+      "r": "Reconoceremos la reparación integral de las víctimas de la dictadura como derecho, con resarcimiento de los bienes incautados y acceso a los archivos reformando la Ley de Secretos Oficiales. Continuaremos el proceso para cerrar la Fundación Francisco Franco y otras fundaciones franquistas y transformaremos Cuelgamuros en un espacio de memoria democrática.",
+      "a": "Democracia",
+      "e": false,
+      "s": true
+    },
+    "193": {
+      "t": "Más jueces y justicia gratuita para más gente",
+      "r": "Alcanzaremos en dos legislaturas la media europea de jueces y fiscales: hoy tenemos menos de 12 por cada 100.000 habitantes frente a más de 17. Subiremos los umbrales de renta de la justicia gratuita y la extenderemos a personas amenazadas de desahucio, víctimas de violencia sexual y vicaria y personas migrantes. Acabaremos con el papel en los juzgados.",
+      "a": "Democracia",
+      "e": false,
+      "s": false
+    },
+    "194": {
+      "t": "Fin de las pelotas de goma y de los controles por perfil racial",
+      "r": "Prohibiremos las pelotas de goma y otros materiales antidisturbios muy lesivos, garantizaremos la identificación visible de los agentes y prohibiremos los controles de identidad por perfil racial. Un organismo independiente investigará las denuncias de malos tratos y desmilitarizaremos la Guardia Civil.",
+      "a": "Democracia",
+      "e": false,
+      "s": false
+    },
+    "195": {
+      "t": "Hacia una República Federal",
+      "r": "Nuestro horizonte es una República Federal en la que también elijamos la Jefatura del Estado. Blindaremos en la Constitución la revalorización de las pensiones y los derechos a la vivienda, la salud y el aborto, y modificaremos el artículo 135 que prioriza el pago de la deuda.",
+      "a": "Democracia",
+      "e": false,
+      "s": false
+    },
+    "196": {
+      "t": "Un Estado laico de verdad",
+      "r": "Revisaremos los Acuerdos de 1979 con la Santa Sede, eliminaremos la financiación pública a las confesiones religiosas y sus exenciones fiscales, como la del IBI en bienes no destinados al culto. Retrotraeremos los bienes inmatriculados por la Iglesia católica y retiraremos los conciertos a escuelas que segreguen por sexo o religión.",
+      "a": "Democracia",
+      "e": false,
+      "s": false
+    },
+    "197": {
+      "t": "Más voz para la ciudadanía: ILP con la mitad de firmas",
+      "r": "Rebajaremos a la mitad las firmas para la iniciativa legislativa popular, de 500.000 a 250.000, y sus promotores podrán retirarla si el Congreso la desvirtúa. Reformaremos el sistema electoral para lograr la proporcionalidad directa a nivel nacional y crearemos una plataforma electrónica de participación ciudadana.",
+      "a": "Democracia",
+      "e": false,
+      "s": false
+    },
+    "198": {
+      "t": "Ley de Bebés Robados",
+      "r": "Aprobaremos una ley específica sobre bebés robados que recoja las reivindicaciones de las asociaciones de víctimas y garantice la investigación de las sustracciones de menores, también las posteriores a la dictadura, el acceso a los archivos, la identificación genética y la asistencia a las familias.",
+      "a": "Democracia",
+      "e": false,
+      "s": true
+    },
+    "199": {
+      "t": "Desbloqueo del CGPJ y jueces sin otros sueldos",
+      "r": "Reformaremos la ley para que ningún partido pueda volver a bloquear la renovación del Consejo General del Poder Judicial. Estableceremos la incompatibilidad total de jueces y magistrados con cualquier actividad remunerada ajena a la carrera judicial y sustituiremos el acceso memorístico por un acceso becado según renta.",
+      "a": "Democracia",
+      "e": false,
+      "s": false
+    },
+    "200": {
+      "t": "Lugares de memoria: Carabanchel y la búsqueda de Lorca",
+      "r": "Protegeremos y señalizaremos los lugares de memoria democrática, con un Centro de Memoria en la antigua cárcel de Carabanchel. Financiaremos la investigación para localizar los restos de Federico García Lorca y las demás víctimas asesinadas en Granada en agosto de 1936, e impulsaremos la memoria de las mujeres represaliadas.",
+      "a": "Democracia",
+      "e": false,
+      "s": true
+    }
+  },
+  "signos": {
+    "aries": {
+      "nombre": "Aries",
+      "fechas": "21 mar – 19 abr",
+      "elemento": "Fuego",
+      "glifo": "♈",
+      "perfil": "Fuego puro: te lanzas antes de que nadie termine la frase y no dejas pasar ni una injusticia.",
+      "intros": [
+        "Aries, tú que cruzas en ámbar porque esperar al verde te parece una pérdida de tiempo y casi un insulto a tu ascendente…",
+        "Tú, que ya has contestado al grupo de WhatsApp antes de que nadie termine de escribir la pregunta, y encima con un plan completo…",
+        "Aries, con Marte en tu carta y café en vena, tienes un don para empezar diez proyectos antes del desayuno…",
+        "Tú, que en las reuniones de la comunidad de vecinos acabas llevando la voz cantante aunque solo hubieras bajado a por el correo…",
+        "Aries, a ti te pierde una buena causa: la ves, te arremangas y vas por la mitad del camino cuando el resto se está atando las zapatillas…",
+        "Tú, que te lanzas a la piscina antes de comprobar si tiene agua, porque para ti la duda es un trámite sin importancia…",
+        "Aries, este mes Marte entra en tu casa de la acción y, sinceramente, no notamos la diferencia: ya ibas a tope…",
+        "Tú, que no soportas una injusticia ni cinco minutos y eres de las personas que siempre levantan la mano antes que nadie…"
+      ],
+      "cierres": [
+        "Marte te da el empujón. El resto lo pones tú.",
+        "Los astros no votan. Tú sí, y con ganas.",
+        "Compártelo antes de que alguien se te adelante. Sabemos que lo odias.",
+        "Ascendente en lucha, Luna en las urnas.",
+        "Tu energía, bien dirigida, cambia leyes. Las estrellas lo confirman.",
+        "Lánzate, Aries: esta vez el salto tiene red."
+      ],
+      "ganchos": {
+        "1": "…tú, que vas de frente, lo tienes clarísimo: una casa para cada persona antes que colecciones de pisos para unas pocas. Así que esta es para ti:",
+        "2": "…a ti no te tiembla el pulso ante los gigantes: si un fondo buitre va a por tu barrio, eres la primera persona en plantarle cara. Por eso los astros te traen esto:",
+        "3": "…tú quieres hacer planes de vida a lo grande, y eso es imposible con un contrato que caduca y una subida en cada renovación. Así que las estrellas te reservan esta:",
+        "4": "…tu sentido de la justicia arde cuando ves que quien más tiene es quien menos aporta. Marte lo tiene claro y tú también, por eso tu propuesta es:",
+        "5": "…tú no dejas atrás a nadie, y menos a quien se ha pasado la vida trabajando. Una pensión digna es de justicia, así que esta es para ti:",
+        "6": "…con tu energía entiendes como nadie lo que es seguirle el ritmo a una criatura pequeña, y sabes que las familias necesitan apoyo desde el principio. Por eso el cosmos te trae esto:",
+        "7": "…tú, que te lanzas a todo sin mirar, mereces al menos ver bien adónde saltas, oír a quien te avisa y sonreír al llegar. Así que las estrellas te reservan esta:",
+        "8": "…tienes alma emprendedora y cero paciencia para el papeleo: tú quieres hacer, no rellenar formularios. Por eso tu propuesta es esta:",
+        "9": "…tu fuego interior es la energía más renovable que existe, y te gusta que lo que nos mueve sea de todo el mundo. Así que los astros te traen esto:",
+        "10": "…tú defiendes a tu gente con uñas y dientes, sea de sangre o elegida, y respetas cómo se define cada cual. Por eso esta propuesta es para ti:",
+        "12": "…tu valentía brilla cuando toca defender a quien lo está pasando mal, y sabes que nadie debería quedarse sin un techo. Por eso esta propuesta es para ti:",
+        "17": "…tú te lanzas a por lo que quieres, pero hay cosas que no deberían ser una carrera de especuladores, y tu casa es una de ellas. Por eso tu propuesta es:",
+        "20": "…tú no te quedas en la queja: organizas, tiras del grupo y vas de frente, también cuando el problema es el alquiler. Por eso las estrellas te traen esto:",
+        "50": "…tú eres de lanzarte a todo, también a la crianza, y sabes que los primeros meses piden estar presente de verdad. Así que las estrellas te traen esto:",
+        "76": "…tú tienes mil planes a medio empezar y energía para todos, pero la jornada se te come el día entero. Por eso las estrellas te traen esto:",
+        "86": "…si algo te enciende es una injusticia en el curro, y un despido sin motivo te hace echar chispas. Así que los astros te han guardado esta:",
+        "94": "…en cualquier trabajo acabas hablando por todo el equipo, aunque la empresa quepa en un ascensor. Por eso tu propuesta es:",
+        "98": "…tu forma de ir de frente se resume en algo muy claro: el consentimiento no se supone, se pregunta. Por eso esta propuesta es para ti:",
+        "100": "…tú no aguantas una injusticia, y la violencia machista es de las que más te remueven. Tu energía está del lado de quien la sufre, por eso tu propuesta es:",
+        "103": "…sabes que cuando alguien necesita ayuda, la respuesta tiene que llegar ya, a cualquier hora y sin esperas. Por eso las estrellas te traen esta:",
+        "119": "…cuando dices que algo se hace en una fecha, se hace, y te desespera que los plazos se estiren como un chicle. Por eso el cosmos te reserva esto:",
+        "120": "…tu motor funciona con energía propia: ganas, impulso y cero humos. Ya va siendo hora de que el país haga lo mismo, así que las estrellas te traen esta:",
+        "133": "…tú, signo de fuego, sabes mejor que nadie que con el fuego no se juega: para plantarle cara hace falta gente valiente y preparada todo el año. Así que esta es para ti:",
+        "183": "…tu energía es inagotable, pero sabes muy bien en qué gastarla, y la carrera armamentística no está en tu lista. Así que las estrellas te traen esto:",
+        "184": "…tú no miras hacia otro lado ante una injusticia; tu valentía consiste en decir basta, también cuando cuesta. Por eso tu propuesta es esta:",
+        "185": "…tu fuego es de entusiasmo, no de destrucción, y hay botones que prefieres que nadie pueda pulsar jamás. Así que el cosmos te asigna esto:",
+        "189": "…tú, que dices lo que piensas a la cara y en voz alta, no llevas nada bien que nadie te ponga una mordaza. Por eso los astros te han reservado esta:",
+        "194": "…tu sentido de la justicia no admite excepciones: nadie debería recibir un trato distinto por su aspecto ni salir con heridas por ejercer sus derechos. Por eso esta es para ti:"
+      },
+      "medidas": [
+        189,
+        194,
+        183,
+        184,
+        185,
+        12,
+        20,
+        94,
+        86,
+        98,
+        100,
+        103,
+        133,
+        119,
+        120,
+        17
+      ],
+      "primera": 76,
+      "lema": "Trabajar para vivir, no vivir para trabajar."
+    },
+    "tauro": {
+      "nombre": "Tauro",
+      "fechas": "20 abr – 20 may",
+      "elemento": "Tierra",
+      "glifo": "♉",
+      "perfil": "Signo de tierra, sofá y buena mesa: lo tuyo es construir un hogar estable y no soltarlo.",
+      "intros": [
+        "Tauro, tú que tienes una manta favorita, un sillón favorito y un bar favorito desde hace quince años, y no piensas cambiar…",
+        "Tú, que planificas la semana alrededor de lo que vas a comer el domingo, y no te parece en absoluto una exageración…",
+        "Tauro, con Venus en tu carta y la despensa siempre llena, tienes un don para convertir cualquier piso en un hogar…",
+        "Tú, que cuando dices que no es que no, aunque luego lo pienses tres días y acabes teniendo más razón que nadie…",
+        "Tauro, a ti te pierden las cosas bien hechas, el pan del día y saber que a final de mes las cuentas cuadran…",
+        "Tú, que llevas años con la misma hucha, el mismo dentista y la misma receta de croquetas, porque lo que funciona no se toca…",
+        "Tauro, la Luna entra en tu casa segunda, la del dinero y las posesiones, y por fin tu terquedad se siente comprendida…",
+        "Tú, que eres de las personas que riegan las plantas, guardan los táperes y se acuerdan de cada cumpleaños sin calendario…"
+      ],
+      "cierres": [
+        "Venus lo aprueba. Y tú, con calma, también.",
+        "Despacio y con buena letra: así se cambian las cosas.",
+        "Los astros no votan. Tú sí, sin prisa pero sin falta.",
+        "Compártelo en la sobremesa. Es tu momento.",
+        "Tu terquedad, por fin, al servicio de una buena causa.",
+        "Tierra firme bajo los pies y un futuro que se puede planificar."
+      ],
+      "ganchos": {
+        "1": "…para ti una casa es un hogar y no una ficha de Monopoly, y te parece lógico que todo el mundo pueda tener el suyo. Por eso las estrellas te traen esta:",
+        "2": "…tu barrio es tu sitio de siempre, y ver cómo se llena de maletas con ruedas y propietarios sin cara te revuelve el estómago. Así que tu propuesta es:",
+        "3": "…tú quieres echar raíces, colgar cuadros y no tener que hacer la mudanza cada poco. La estabilidad es lo tuyo, por eso el cosmos te reserva esta:",
+        "4": "…tú cuidas cada euro con mimo, así que te chirría que las mayores fortunas sean las que menos arriman el hombro. Por eso las estrellas te traen esto:",
+        "5": "…tú planificas el futuro con calma y constancia, y sabes que después de toda una vida trabajando toca vivir con tranquilidad. Así que esta es para ti:",
+        "6": "…para ti la seguridad empieza desde la cuna: un sitio cálido, buena comida y gente que cuida. Por eso los astros te reservan esta propuesta:",
+        "7": "…no sueltas a tu dentista de toda la vida ni a tiros, pero te gustaría que no te costara un riñón. Así que las estrellas te traen esto:",
+        "8": "…tú valoras la tienda de toda la vida, el bar de la esquina y a quien levanta la persiana cada mañana. Por eso tu propuesta es:",
+        "9": "…tú, signo de tierra, quieres una factura estable y una energía que salga de aquí y beneficie a todo el mundo. Así que el cosmos te reserva esta:",
+        "10": "…para ti la familia es quien se sienta a tu mesa los domingos, compartáis apellido o no. Por eso las estrellas te traen esta:",
+        "11": "…para ti el hogar es sagrado, y te parece de cajón que lo público ayude a que todo el mundo pueda tener uno estable. Por eso las estrellas te reservan esta:",
+        "13": "…tu casa es tu refugio y tu raíz, y sabes que perderla por una mala racha es de lo peor que le puede pasar a una familia. Por eso tu propuesta es:",
+        "14": "…tú vigilas la cuota de la hipoteca como quien vigila un guiso al fuego, y cada vez que sube se te indigesta. Así que los astros te traen esto:",
+        "15": "…a ti te gusta saber lo que vas a pagar sin sustos ni sobresaltos, y que una mala racha no se convierta en una deuda eterna. Por eso el cosmos te trae esta:",
+        "16": "…para ti tener un techo no es un capricho: es la base de todo lo demás, como una buena despensa. Así que las estrellas lo dejan claro con esta:",
+        "27": "…tú, signo de tierra, sabes que el suelo está para echar raíces y levantar hogares, no para especular con él. Por eso tu propuesta es:",
+        "28": "…tu casa es tu nido, y te gusta que sea cálida en invierno, fresca en verano y que no se coma la factura. Por eso las estrellas te reservan esta:",
+        "30": "…si tienes un piso, lo que quieres es tranquilidad: cobrar a tiempo, que lo cuiden y no pelearte con el papeleo. Por eso los astros te reservan esta:",
+        "34": "…a ti te gusta una casa que gaste poco y abrigue mucho, y sabes que el hogar del futuro deja atrás el gas. Así que tu propuesta es:",
+        "37": "…tú lees la letra pequeña con gafas y lupa, y aun así hay cláusulas que se cuelan donde no deben. Por eso las estrellas te traen esto:",
+        "50": "…para ti no hay nada como el hogar, y los primeros meses de una criatura se viven ahí, sin prisas y sin reloj. Por eso esta es para ti:",
+        "76": "…a ti nadie te quita la sobremesa ni la siesta del domingo, y sueñas con que el fin de semana empiece un poco antes. Así que esta es para ti:",
+        "80": "…la cesta de la compra es casi un templo para ti, y ver cómo se dispara lo básico te quita el apetito, que ya es decir. Así que esta propuesta es para ti:",
+        "90": "…tú eres de las personas que ahorran con constancia, y te parece muy raro que el banco gane con tu dinero y tú no. Así que tu propuesta es esta:",
+        "160": "…cada comisión que aparece en tu cuenta te sienta como si te quitaran el postre. Tu tranquilidad económica merece respeto, por eso los astros te traen esto:",
+        "162": "…tú sabes apreciar un buen tomate, y sabes también que detrás hay alguien que lo ha cultivado y merece cobrar lo justo. Por eso tu propuesta es:",
+        "163": "…eres signo de tierra en el sentido más literal: te gusta que el campo esté en manos de quien lo cuida cada día. Así que el cosmos te trae esto:",
+        "164": "…para ti comer bien empieza en la tierra: sin prisas, de temporada y con respeto por el campo. Por eso las estrellas te reservan esta:"
+      },
+      "medidas": [
+        11,
+        13,
+        14,
+        15,
+        16,
+        27,
+        30,
+        37,
+        80,
+        162,
+        163,
+        164,
+        90,
+        160,
+        28,
+        34
+      ],
+      "primera": 3,
+      "lema": "Si se te mete algo en la cabeza, no hay quien te mueva."
+    },
+    "geminis": {
+      "nombre": "Géminis",
+      "fechas": "21 may – 20 jun",
+      "elemento": "Aire",
+      "glifo": "♊",
+      "perfil": "Mil pestañas abiertas, tres conversaciones a la vez y una curiosidad que no se apaga nunca.",
+      "intros": [
+        "Géminis, tú que tienes cuarenta pestañas abiertas en el navegador y te acuerdas exactamente de qué hay en cada una…",
+        "Tú, que empiezas hablando del tiempo con alguien en la parada del bus y acabas conociendo su vida entera…",
+        "Géminis, con Mercurio como planeta regente, tienes un don para leer tres libros a la vez y recomendar los tres…",
+        "Tú, que contestas audios con audios, audios con memes y memes con un hilo larguísimo y muy bien argumentado…",
+        "Géminis, a ti te pierde una buena conversación, un plan improvisado y un billete de tren a cualquier parte…",
+        "Tú, que tienes un grupo de WhatsApp para cada faceta de tu vida y en todos eres quien mantiene viva la conversación…",
+        "Géminis, Mercurio vuelve a estar retrógrado y tú, como siempre, ya lo habías comentado en tres chats distintos…",
+        "Tú, que eres de las personas que pueden cocinar, escuchar un pódcast y responder correos sin perder el hilo de nada…"
+      ],
+      "cierres": [
+        "Mercurio aprueba este mensaje. Compártelo, que lo estás deseando.",
+        "Los astros no votan. Tú sí, y luego lo cuentas.",
+        "Tu superpoder es contarlo. Hoy, más que nunca.",
+        "Haz captura y mándalo a todos tus grupos. Los astros lo permiten.",
+        "Habla, pregunta, comparte… y el día de las urnas, vota.",
+        "Tu otra mitad también está de acuerdo. Por una vez."
+      ],
+      "ganchos": {
+        "1": "…tú hablas con todo el mundo y sabes que la vivienda sale en todas las conversaciones, porque a demasiada gente le falta una. Así que las estrellas te traen esto:",
+        "2": "…tú te mueves por toda la ciudad y has visto cómo los barrios se llenan de cajetines de llaves y se vacían de vecindario. Por eso tu propuesta es:",
+        "3": "…para ti cambiar de aires es un placer, pero solo cuando lo eliges tú y no porque te suban el alquiler. Así que el cosmos te reserva esta:",
+        "4": "…tú lo lees todo, también las noticias económicas, y te haces preguntas incómodas sobre quién aporta y quién se escaquea. Por eso esta es para ti:",
+        "5": "…tú tienes conversación con todas las generaciones, y sabes que tus mayores merecen vivir con dignidad. Por eso las estrellas te traen esto:",
+        "6": "…tu curiosidad empezó muy pronto, preguntándolo todo, y sabes que aprender desde la cuna es un derecho. Así que tu propuesta es:",
+        "7": "…tú lees sin parar, escuchas a todo el mundo y hablas por los codos: unas buenas gafas, buen oído y una boca sana son imprescindibles. Por eso esta es para ti:",
+        "8": "…tú haces muchas cosas a la vez y lo último que quieres es perder la tarde peleándote con el papeleo de tu negocio. Así que los astros te reservan esta:",
+        "9": "…tú, signo de aire, sabes que el viento y el sol pueden mover el país si lo que producen es de todo el mundo. Por eso tu propuesta es:",
+        "10": "…tú tienes amistades en todas partes, y para ti la familia es también esa gente que elegiste por el camino. Así que las estrellas te traen esta:",
+        "23": "…tú, que lo investigas todo, sabes que detrás de muchas subidas del alquiler hay una máquina haciendo cuentas y no una persona razonable. Así que el cosmos te reserva esta:",
+        "50": "…tú quieres contárselo todo a tu peque desde el primer día, y para eso hace falta estar en casa, no en la oficina. Por eso los astros te reservan esto:",
+        "68": "…tú conoces las redes por dentro y sabes lo fácil que es perder la noción del tiempo, así que quieres que la gente más joven navegue con seguridad. Por eso tu propuesta es:",
+        "75": "…tú lees de todo y a todas horas, y una biblioteca, una librería de barrio o un concierto pequeño te parecen el mejor plan del mundo. Por eso las estrellas te traen esta:",
+        "76": "…tú quieres apuntarte a todo: un curso, un grupo de teatro, tres libros a la vez… y para eso hace falta tiempo, no solo ganas. Por eso los astros te reservan esto:",
+        "87": "…tú te mueves de un lado a otro con el móvil siempre en la mano, y sabes que un algoritmo no puede mandar sin rendir cuentas. Por eso las estrellas te traen esto:",
+        "89": "…tú comparas precios en todas las webs antes de comprar, y te mosquea que el precio cambie según quién esté mirando. Por eso los astros te traen esto:",
+        "91": "…tú puedes trabajar desde el sofá, el tren o una cafetería, pero eso no significa estar siempre de guardia, y aprender nunca debería ser trabajar gratis. Así que tu propuesta es:",
+        "108": "…tú conoces bien las redes y sabes que también pueden usarse para hacer daño. La violencia contra las mujeres no puede encontrar refugio en lo digital, por eso tu propuesta es:",
+        "122": "…tú vas de un sitio a otro todo el rato, y te encantaría hacerlo con una sola tarjeta y sin pensar en zonas ni tarifas. Por eso esta es para ti:",
+        "124": "…tú vives en movimiento, y nada te desespera más que un tren que no llega cuando tienes varios planes encadenados. Así que las estrellas te traen esto:",
+        "128": "…tú eres puro aire: te gusta moverte con ligereza, con el viento en la cara y sin atascos de por medio. Por eso los astros te reservan esta:",
+        "166": "…para ti viajar es casi un estado de ánimo, y quieres trenes que funcionen tanto para la escapada larga como para ir al curro. Así que tu propuesta es:",
+        "173": "…tú pasas media vida en las redes, pero te gusta decidir qué lees y no que una máquina decida por ti y te tenga haciendo scroll sin fin. Por eso las estrellas te traen esta:",
+        "174": "…tú hablas con todo el mundo en las redes, y te parece justo que las grandes plataformas también tengan que rendir cuentas. Así que tu propuesta es:",
+        "175": "…para ti la comunicación es sagrada: quieres saber si hablas con una persona o con un robot, y que nadie se invente tu cara ni tu voz. Por eso esta es para ti:",
+        "176": "…tu curiosidad te lleva a probarlo todo, videojuegos incluidos, pero una cosa es jugar y otra que te vacíen el bolsillo a golpe de sorpresa. Así que los astros te traen esto:",
+        "197": "…tú hablas con todo el mundo y tienes opinión sobre todo, así que te parece justo que la gente pueda llevar sus propuestas al Congreso con más facilidad. El cosmos te reserva esta:"
+      },
+      "medidas": [
+        173,
+        174,
+        175,
+        176,
+        68,
+        23,
+        87,
+        91,
+        122,
+        124,
+        128,
+        166,
+        75,
+        108,
+        197,
+        89
+      ],
+      "primera": 10,
+      "lema": "¿Dos caras? Tú lo llamas tener muchas facetas."
+    },
+    "cancer": {
+      "nombre": "Cáncer",
+      "fechas": "21 jun – 22 jul",
+      "elemento": "Agua",
+      "glifo": "♋",
+      "perfil": "Cuidas de tu gente como quien riega plantas: a diario, sin hacer ruido y con todo el corazón.",
+      "intros": [
+        "Cáncer, tú que tienes un táper con el nombre de cada persona de la familia y otro de reserva por si viene alguien más…",
+        "Tú, que guardas las entradas de todos los conciertos, las fotos de la abuela y hasta el tique de aquella primera cena…",
+        "Cáncer, con la Luna como regente y el sofá como cuartel general, tienes un radar infalible para saber quién necesita un abrazo…",
+        "Tú, que preguntas «¿has llegado bien?» cada vez que alguien sale de tu casa, aunque viva en el portal de enfrente…",
+        "Cáncer, signo de agua y de caldo calentito, tú que conoces por su nombre a la panadera, al del quiosco y a la vecina del tercero…",
+        "Tú, que llevas en la mochila tiritas, pañuelos, un cargador y caramelos para cualquier emergencia ajena, porque cuidar es tu manera de querer…",
+        "Cáncer, con Luna llena te emocionas con los anuncios de Navidad y con Luna nueva también, porque a ti te pierde la ternura…",
+        "Tú, que tienes un caparazón duro por fuera, un corazón de mantequilla por dentro y un don para defender a tu gente como nadie…"
+      ],
+      "cierres": [
+        "La Luna te cuida a ti. Ahora te toca cuidar tu voto.",
+        "Los astros no votan. Tú sí, y por los tuyos.",
+        "Compártelo con tu familia, la de sangre y la escogida.",
+        "Tu ascendente dice hogar. Tu horóscopo dice urna.",
+        "Mercurio retrógrado pasa. Los derechos, cuando se ganan, se quedan.",
+        "Mándalo al grupo de la familia antes de que alguien mande otro meme."
+      ],
+      "ganchos": {
+        "1": "Para ti, una casa no es una inversión: es el nido, el refugio y el lugar donde se reúne tu gente. Por eso los astros te reservan esto:",
+        "2": "Proteges tu nido con uñas y caparazón, y no soportas que el hogar de tus vecinos acabe convertido en negocio ajeno. Así que la Luna te trae esto:",
+        "3": "Sueñas con colgar cuadros sin miedo a que te suban el alquiler o te pidan el piso cuando acabe el contrato. Por eso tu propuesta es esta:",
+        "4": "Para ti, lo que se hereda de verdad son las recetas y los recuerdos, y crees que lo de todo el mundo debe repartirse con justicia. Así que las estrellas te traen esto:",
+        "5": "Piensas en tus mayores a diario y quieres que quienes te criaron vivan su jubilación con dignidad y sin apuros. Por eso esta es para ti:",
+        "6": "Sabes que los primeros años lo son todo, y que cada peque merece una escuela cercana y cariñosa desde el principio. Por eso tu propuesta es:",
+        "7": "Eres la persona que acompaña a la abuela al oculista y le recuerda la revisión del dentista. Por eso los astros te traen esto:",
+        "8": "Compras el pan en la panadería de siempre y defiendes las tiendas de tu barrio como si fueran familia. Por eso esta propuesta es para ti:",
+        "9": "Te gusta que en casa haya calorcito sin sustos en la factura, y que la energía sea de todo el mundo. Así que la Luna te trae esto:",
+        "10": "Para ti, familia también es esa amistad que te lleva sopa cuando tienes fiebre, y merece estar a tu lado cuando más falta hace. Por eso tu propuesta es:",
+        "32": "Eres de las personas que conocen su barrio como la palma de la mano, y quieres que el centro de salud, el cole y el parque queden siempre cerca. Por eso tu propuesta es:",
+        "38": "Sabes que criar cuesta y que cada peque merece su apoyo desde el primer día, sin letra pequeña. Por eso la Luna te trae esto:",
+        "48": "Para ti, que nadie se quede en casa sin la ayuda que necesita es cuestión de corazón, no de cálculo. Así que las estrellas te reservan esto:",
+        "49": "Sabes mejor que nadie que quien cuida también necesita que le cuiden, y que un rato de descanso no es un capricho. Por eso esta es para ti:",
+        "50": "Para ti, los primeros meses de una criatura son sagrados y se viven en casa, en pijama y en tribu, no mirando el reloj. Por eso tu propuesta es:",
+        "51": "Sabes que estar al lado de quien quieres en los momentos más difíciles no debería depender de un calendario laboral. Por eso tu propuesta es esta:",
+        "52": "Haces malabares entre el trabajo, la salida del cole y la cena, y sabes que conciliar no debería ser un deporte de riesgo. Las estrellas te traen esto:",
+        "53": "Nadie valora tanto como tú a quienes dedican su vida a cuidar, y crees que ese trabajo merece respeto y buenas condiciones. Así que tu propuesta es:",
+        "57": "Tu sensibilidad te dice que traer una vida al mundo, o despedirla demasiado pronto, merece respeto, compañía y cuidado. Por eso esta propuesta es para ti:",
+        "66": "Tu instinto protector se activa ante cualquier peque en peligro, y sabes que la infancia merece estar a salvo siempre. Por eso esta propuesta es para ti:",
+        "67": "Para ti, el hogar es refugio, y ninguna familia con menores debería perderlo sin tener otro lugar al que ir. Por eso tu propuesta es:",
+        "70": "Crees que cada criatura merece crecer en una casa con cariño, rutinas y alguien que le espere por la tarde. Por eso los astros te traen esto:",
+        "76": "…para ti, el mejor plan es llegar a casa con luz y estar con tu gente, no verla solo a la hora del desayuno. Por eso tu propuesta es:",
+        "101": "Tu sentido de la protección es firme: sabes que hijas e hijos tienen que estar a salvo de cualquier violencia, sin excepciones. Por eso esta es tu propuesta:",
+        "102": "Para ti, los cuidados son lo que sostiene la vida entera, y ya va siendo hora de que el país lo reconozca por escrito. Por eso la Luna te señala esto:",
+        "104": "Tu instinto de protección sabe que, para empezar de nuevo y a salvo, lo primero es tener un hogar propio. Por eso esta es tu propuesta:",
+        "112": "Sabes que una familia es quien te quiere y te cuida, tenga la forma que tenga, y que todas merecen el mismo reconocimiento. Por eso tu propuesta es:"
+      },
+      "medidas": [
+        38,
+        48,
+        49,
+        51,
+        52,
+        53,
+        102,
+        66,
+        67,
+        70,
+        101,
+        112,
+        57,
+        104,
+        32
+      ],
+      "primera": 50,
+      "lema": "Tu apego emocional debería estar regulado por ley."
+    },
+    "leo": {
+      "nombre": "Leo",
+      "fechas": "23 jul – 22 ago",
+      "elemento": "Fuego",
+      "glifo": "♌",
+      "perfil": "Brillas sin pedir permiso, repartes calor a tu alrededor y sabes perfectamente lo que vales.",
+      "intros": [
+        "Leo, tú que entras en una habitación y hasta las plantas se giran para mirarte, como si llevaras el Sol en el bolsillo…",
+        "Tú, que tienes un don para convertir cualquier cena de cumpleaños en tu propio concierto de estadio…",
+        "Leo, con el Sol como regente y una melena de anuncio de champú, tienes la generosidad de quien invita a la siguiente ronda sin que nadie lo pida…",
+        "Tú, que ensayas discursos en la ducha por si algún día te dan un premio, y que ya sabes a quién darías las gracias…",
+        "Leo, signo de fuego y de selfis con buena luz, tú que sabes que el mundo es un escenario y que te toca brillar…",
+        "Tú, que repartes cumplidos, abrazos y aplausos con la misma generosidad con la que esperas que te los devuelvan…",
+        "Leo, cuando el Sol entra en tu casa astral se nota en todo el barrio, porque tu calor no hay quien lo contenga…",
+        "Tú, que sabes lo que vales y no aceptas menos, ni en el trabajo, ni en el amor, ni en el reparto de la tortilla…"
+      ],
+      "cierres": [
+        "El Sol brilla para todo el mundo. Que tu voto también.",
+        "Los astros no votan. Tú sí, y con estilo.",
+        "Compártelo, que tu público lleva un rato esperando.",
+        "Tu ascendente pide foco. Tu país, una papeleta.",
+        "Ruge, comparte y vota. En ese orden o en el que quieras.",
+        "Brillar a solas está bien. Brillar en equipo, mucho mejor."
+      ],
+      "ganchos": {
+        "1": "Sabes lo que vale un buen hogar, y crees que todo el mundo merece su propio rincón donde brillar, sin que nadie acapare. Por eso tu propuesta es:",
+        "2": "Te gusta que tu ciudad brille por sus vecinos y sus fiestas, no por las maletas con ruedas y los fondos sin cara. Así que las estrellas te traen esto:",
+        "3": "Tu casa es tu escenario, y no quieres tener que desmontarlo cada vez que se acaba un contrato. Por eso los astros te reservan esto:",
+        "4": "Te encanta la generosidad, sobre todo la de quien más tiene, porque brillar acumulando no tiene ningún mérito. Por eso esta es para ti:",
+        "5": "Para ti, quien ha trabajado toda la vida merece una jubilación de alfombra roja, no una de pasar apuros. Por eso tu propuesta es:",
+        "6": "Sabes que el talento se riega desde la cuna, y que cada peque merece su sitio en la escuela desde el primer momento. Por eso las estrellas te traen esto:",
+        "7": "Tu sonrisa es tu carta de presentación y tu mirada no se pierde un detalle, así que quieres cuidarlas como se merecen. Por eso esta es para ti:",
+        "8": "Admiras a quien monta su propio negocio y lo saca adelante con orgullo, y sabes que el papeleo apaga cualquier brillo. Por eso tu propuesta es:",
+        "9": "El Sol es tu astro y crees que su energía debería ser de todo el mundo, no de unos pocos. Por eso los astros te traen esto:",
+        "10": "Tu corazón es enorme y en él cabe una familia que no siempre es de sangre, pero que merece estar en primera fila. Así que tu propuesta es:",
+        "50": "…tú tienes un corazón enorme y quieres estar en primera fila para ver crecer a quien más quieres. Así que el Sol te trae esto:",
+        "69": "Sabes que cada voz merece su momento en el escenario, también la de la gente joven que ya tiene mucho que decir. Por eso tu propuesta es:",
+        "74": "Llevas el escenario en la sangre y sabes que la cultura no es un lujo, sino algo que todo el mundo merece disfrutar. Por eso los astros te traen esto:",
+        "76": "…tú naciste para brillar, y eso no se consigue bajo un fluorescente de sol a sol: necesitas tiempo para tu escenario. Así que el Sol te trae esto:",
+        "77": "Sabes lo que vales y no aceptas migajas, y quieres que el sueldo más bajo de este país también esté a la altura. Por eso tu propuesta es:",
+        "79": "Tu generosidad no entiende que alguien celebre los éxitos sin invitar a quienes los han hecho posibles. Así que las estrellas te reservan esto:",
+        "92": "Nadie conoce el calor como tú, y sabes que una cosa es brillar y otra muy distinta es asarse trabajando. Por eso los astros te traen esto:",
+        "93": "Si haces el mismo número que el resto del elenco, quieres el mismo aplauso y el mismo caché, faltaría más. Por eso esta es para ti:",
+        "105": "Tu orgullo se lleva con la cabeza alta, y defiendes que todo el mundo pueda brillar siendo quien es, sin miedo. Por eso esta es para ti:",
+        "110": "Sabes que el escenario de la política luce mejor cuando las mujeres tienen el mismo foco y el mismo protagonismo. Por eso los astros te traen esto:",
+        "114": "Tu regente es el Sol, así que nada más justo que su luz llegue gratis a tu casa cuando más brilla. Por eso tu propuesta es:",
+        "115": "Sabes que el Sol es generoso y da para todo el mundo, así que lo suyo es que el tejado de tu bloque lo aproveche. Las estrellas te traen esto:",
+        "117": "Tu generosidad sabe que el calor se disfruta en la playa, no en una casa donde no hay manera de respirar, y que se empieza por quien más lo necesita. Por eso las estrellas te traen esto:",
+        "118": "Crees que quien pone el escenario merece su parte del aplauso, y que los pueblos que dan su sol y su viento también deben ganar. Por eso esta es para ti:",
+        "130": "Adoras el sol, pero también una buena sombra, y quieres que tu ciudad esté lista para los veranos que vienen. Así que tu propuesta es:",
+        "131": "Sabes que nadie brilla en clase con el termómetro por las nubes, y que el talento de cada peque necesita un aula agradable. Por eso esta es para ti:",
+        "147": "Te encanta el glamour, pero tienes claro que el lujo que más presume y más contamina es el que más debe aportar. Por eso tu propuesta es:",
+        "159": "Tu generosidad te dice que, cuando a una empresa le va bien, quienes la levantan cada día merecen su parte del éxito. Por eso tu propuesta es:"
+      },
+      "medidas": [
+        114,
+        115,
+        118,
+        74,
+        77,
+        79,
+        93,
+        147,
+        92,
+        130,
+        131,
+        117,
+        69,
+        105,
+        110,
+        159
+      ],
+      "primera": 4,
+      "lema": "Brillar es lo tuyo. Acumular, no tanto."
+    },
+    "virgo": {
+      "nombre": "Virgo",
+      "fechas": "23 ago – 22 sep",
+      "elemento": "Tierra",
+      "glifo": "♍",
+      "perfil": "Tienes una lista para cada cosa, un plan B para cada lista y un don para que todo funcione.",
+      "intros": [
+        "Virgo, tú que ordenas el cajón de los cubiertos por tamaños y tienes etiquetadas hasta las especias que nunca usas…",
+        "Tú, que lees la letra pequeña de todos los contratos, incluidas las condiciones de la tarjeta del súper…",
+        "Virgo, con Mercurio como regente y un bolígrafo de cada color en el estuche, tienes un don para detectar una errata a diez metros…",
+        "Tú, que tienes una lista de tareas, una lista de listas y una aplicación para revisar ambas cada mañana…",
+        "Virgo, signo de tierra y de agenda impecable, tú que llegas cinco minutos antes a todas partes, también a tu propia fiesta sorpresa…",
+        "Tú, que sabes de memoria el horario del centro de salud y qué ventanilla toca para cada trámite…",
+        "Virgo, cuando Mercurio se pone retrógrado tú ya tienes copia de seguridad de todo, por si acaso, y otra de la copia…",
+        "Tú, que te ofreces a organizar la mudanza de tus amistades porque, sinceramente, nadie lo hace tan bien como tú…"
+      ],
+      "cierres": [
+        "Apúntalo en tu agenda: el día de las elecciones, a votar.",
+        "Los astros no votan. Tú sí, y sin faltas de ortografía.",
+        "Compártelo con tus contactos, por orden alfabético, por favor.",
+        "Tu ascendente dice orden. Tu lista de tareas dice votar.",
+        "Mercurio retrógrado no tiene la culpa de todo. Las políticas, a veces, sí.",
+        "Revisado, subrayado y archivado en la carpeta de «cosas que importan»."
+      ],
+      "ganchos": {
+        "1": "Has hecho cuentas y no salen: que unos acumulen pisos mientras otros no tienen ninguno es un desorden que pide solución. Por eso tu propuesta es:",
+        "2": "Te gusta un barrio ordenado, con vecinos de verdad en cada portal y no maletas que entran y salen. Así que las estrellas te traen esto:",
+        "3": "Tienes en una hoja de cálculo lo que se te va en el alquiler, y esa casilla te quita el sueño. Por eso los astros te traen esto:",
+        "4": "Cuadras tus cuentas al céntimo y te gusta que cada cual aporte según lo que tiene, empezando por arriba. Por eso esta es para ti:",
+        "5": "Lo planificas todo con antelación, también la jubilación, y quieres que ninguna pensión se quede corta. Por eso tu propuesta es:",
+        "6": "Sabes que una buena rutina empieza desde la cuna y que cada peque merece una plaza bien organizada cerca de casa. Así que los astros te traen esto:",
+        "7": "Te fijas en cada detalle, así que lo justo es que tu vista, tus dientes y tu oído estén igual de bien cuidados. Por eso esta es para ti:",
+        "8": "Pocas cosas te sacan tanto de quicio como un formulario repetido, y sabes lo que sufre quien lleva un negocio pequeño. Por eso tu propuesta es:",
+        "9": "Apagas las luces al salir de cada habitación y quieres que la energía sea limpia, eficiente y de todo el mundo. Por eso las estrellas te traen esto:",
+        "10": "Tu lista de contactos de emergencia está al día, y crees que quien te cuida debería poder figurar en ella oficialmente. Por eso esta es para ti:",
+        "21": "Te pierde ver que las leyes se cumplen de verdad, y en vivienda hace falta alguien que revise, compruebe y ponga orden. Por eso las estrellas te traen esto:",
+        "22": "No soportas los trámites que dependen de que alguien se acuerde de hacerlos, y prefieres que lo justo ocurra de forma automática. Por eso esta es para ti:",
+        "41": "Cuidas tu salud con la constancia de un reloj suizo y sabes que la sanidad pública merece recursos a la altura. Por eso tu propuesta es:",
+        "42": "Te encantan las listas, pero solo las que están bien hechas, y las de espera sanitaria piden a gritos orden y transparencia. Por eso tu propuesta es:",
+        "43": "Te gusta saber quién hace cada cosa y cómo, y para ti lo de todo el mundo se gestiona mejor sin intermediarios. Así que las estrellas te traen esto:",
+        "50": "…tú lo tienes todo planificado, también la crianza, y sabes que cuidar bien necesita tiempo y no malabares de horarios. Por eso tu propuesta es:",
+        "56": "Tu sentido del servicio lo tiene claro: la salud no entiende de papeles, y cuidar a cada persona que vive aquí nos protege como sociedad. Por eso esta es para ti:",
+        "59": "Tienes el botiquín ordenado por fechas de caducidad y sabes que un buen tratamiento no debería depender del bolsillo. Por eso tu propuesta es:",
+        "60": "Valoras como nadie el trabajo bien hecho, y sabes que quien te atiende en consulta necesita descanso y buenas condiciones. Por eso los astros te reservan esto:",
+        "61": "Tus pulmones y tu toalla de playa lo agradecen: lo tuyo es el aire limpio y la terraza sin humo ajeno. Así que esta es para ti:",
+        "72": "Tu vocación de servicio sabe que la ayuda funciona mejor cuando está cerca, bien organizada y con medios suficientes. Por eso tu propuesta es:",
+        "76": "…tú sabes que una jornada bien organizada rinde más que una eterna, y que descansar también es eficiencia. Por eso esta propuesta es para ti:",
+        "95": "Valoras el servicio público bien hecho y sabes que quien lo sostiene merece estabilidad y un sueldo que no pierda valor. Por eso las estrellas te traen esto:",
+        "96": "Sabes que una norma sin nadie que la revise es como una lista sin casillas, y quieres servicios con el personal que necesitan. Por eso tu propuesta es:",
+        "137": "Reparas, reutilizas y guardas los tornillos sobrantes en botes etiquetados, así que te indigna que las cosas se fabriquen para romperse. Por eso esta es para ti:",
+        "151": "Pagas tus facturas el día que toca y esperas lo mismo del resto, y además crees que equivocarse no debería ser para siempre. Por eso los astros te traen esto:",
+        "153": "Lees los pliegos con lupa y sabes que el precio no lo es todo: un contrato bien hecho también mira quién lo cumple y cómo. Por eso tu propuesta es:",
+        "179": "Tu amor por la eficiencia no entiende que conseguir una cita sea una odisea, y crees que todo el mundo merece una administración que funcione. Por eso tu propuesta es:"
+      },
+      "medidas": [
+        41,
+        42,
+        43,
+        56,
+        59,
+        60,
+        61,
+        96,
+        21,
+        22,
+        179,
+        151,
+        153,
+        137,
+        95,
+        72
+      ],
+      "primera": 8,
+      "lema": "Si algo se puede organizar en un Excel, mejor."
+    },
+    "libra": {
+      "nombre": "Libra",
+      "fechas": "23 sep – 22 oct",
+      "elemento": "Aire",
+      "glifo": "♎",
+      "perfil": "Libra: tu balanza interior no descansa hasta que cada cual aporta lo que le toca.",
+      "intros": [
+        "Libra, tú que tardas media hora en elegir postre para no ofender a ningún plato de la carta…",
+        "Tú, que repartes la cuenta del restaurante al céntimo y aun así preguntas si a alguien le parece mal…",
+        "Libra, con Venus en tu ascendente y una balanza en el corazón, llevas toda la vida poniendo paz en los grupos de WhatsApp familiares…",
+        "Tú, que en cada discusión ves los dos lados, los apuntas en una libreta y luego buscas un punto intermedio todavía más equilibrado…",
+        "Libra, la Luna entra en tu casa de la armonía y tú, como siempre, ya estabas colocando simétricos los cojines del sofá…",
+        "Tú, que no puedes dormir tranquilamente si en la cena alguien se ha llevado más croquetas que el resto de la mesa…",
+        "Libra, tu diplomacia es legendaria: has conseguido que toda la familia comparta bandeja de turrón en Nochebuena sin un solo drama…",
+        "Tú, que llevas una balanza en el alma y un sentido de la justicia que ni Mercurio retrógrado consigue desequilibrar…"
+      ],
+      "cierres": [
+        "Venus te guiña un ojo. La balanza, por fin, se inclina bien.",
+        "Los astros equilibran el cielo. Tu voto equilibra la tierra.",
+        "Compártelo: la justicia, como la tarta, sabe mejor bien repartida.",
+        "Tu ascendente dice armonía. Tu papeleta puede decir lo mismo.",
+        "Equilibrio cósmico desbloqueado. Ahora falta el de aquí abajo.",
+        "Mercurio aprueba esta propuesta. Pero la última palabra es tuya."
+      ],
+      "ganchos": {
+        "1": "Tu balanza no entiende que unas personas acumulen casas mientras otras no encuentran ni una. Repartir bien es tu superpoder, así que tu propuesta es:",
+        "2": "Cuando unos pocos fondos se quedan con barrios enteros, tu armonía interior salta por los aires. Venus pide reequilibrar el tablero, por eso esta es para ti:",
+        "3": "Para ti, un alquiler justo es el que te deja vivir y no se come la nómina entera. Tu sentido del equilibrio pide estabilidad, así que las estrellas te traen esto:",
+        "4": "Tu balanza tiene un platillo que lleva siglos pesando demasiado. Ya va siendo hora de equilibrar desde arriba, y por eso tu propuesta es:",
+        "5": "Crees que quien ha trabajado toda una vida merece una vejez digna, sin cuentas imposibles a fin de mes. Los astros coinciden contigo y te traen esto:",
+        "6": "Para ti, la igualdad empieza en la cuna: que cada criatura tenga las mismas oportunidades desde el primer día. Por eso las estrellas han elegido esta para ti:",
+        "7": "Te parece fatal que ver bien, oír bien o sonreír sin complejos dependa del bolsillo. Tu balanza pide salud para todo el mundo, así que tu propuesta es:",
+        "8": "Sabes que no es lo mismo una tienda de barrio que una multinacional, y que tratarlas igual sería injusto. Cada cual con su peso, por eso esta es para ti:",
+        "9": "Te gusta que lo de todo el mundo se reparta entre todo el mundo, también el sol y el viento. Venus sopla a favor de la armonía, así que los astros te traen esto:",
+        "10": "Para ti, la familia es quien está cuando hace falta, tenga o no tu apellido. Y todas las formas de ser merecen el mismo reconocimiento, por eso tu propuesta es:",
+        "24": "Tu instinto distingue enseguida entre comprar un hogar y acumular pisos como quien colecciona cromos. Para que la balanza se incline del lado justo, esta es para ti:",
+        "50": "…tú crees en repartir los cuidados a partes iguales, y eso empieza por que cada progenitor tenga su propio tiempo. Por eso las estrellas te traen esto:",
+        "63": "Sabes que la armonía se aprende desde la infancia, en un aula donde cabe todo el mundo y nadie se queda en un rincón. Por eso las estrellas te traen esto:",
+        "73": "Para ti, la igualdad no es una palabra bonita: es que cada persona pueda moverse, decidir y vivir con autonomía. Tu balanza lo tiene claro, por eso tu propuesta es:",
+        "76": "…tú buscas el equilibrio en todo, y no hay balanza que aguante tanto trabajo y tan poca vida. Por eso las estrellas te traen esto:",
+        "88": "Sabes que los años dedicados a cuidar también son trabajo, aunque nadie los haya apuntado. Tu sentido de la justicia pide que la vejez no castigue a quien cuidó; por eso tu propuesta es:",
+        "99": "Para ti no hay nada más desequilibrado que cobrar distinto por hacer el mismo trabajo. Tu balanza lo detecta a kilómetros, así que las estrellas te traen esto:",
+        "106": "Tu empatía te dice que cada persona merece ser atendida con respeto y decidir sobre su propio cuerpo. Desde esa convicción, las estrellas te reservan esto:",
+        "141": "Tu lema vital es que cada cual aporte según lo que tiene, ni un gramo más ni un gramo menos. Venus lo llama equilibrio fiscal, y por eso esta es para ti:",
+        "142": "Si en el bote común todo el mundo pone su parte, no entiendes por qué los más grandes iban a escaquearse. Tu balanza tampoco, así que los astros te reservan esto:",
+        "144": "A ti te chirría que un pañal y un capricho paguen lo mismo. Tu don es afinar cada platillo de la balanza hasta que todo cuadre, por eso tu propuesta es:",
+        "145": "Crees en que todo el mundo salga desde la misma casilla, y no unos con el tablero ya ganado de serie. Saturno, que entiende de herencias, te trae esto:",
+        "148": "Para ti, un premio tiene que ganarse: si alguien recibe una ventaja, que sea por poner algo justo encima de la mesa. Por eso las estrellas han elegido para ti:",
+        "170": "Una casa vacía mientras hay gente buscando hogar desequilibra tu balanza más que un cuadro torcido. Para restablecer la armonía, los astros te traen esto:",
+        "171": "Tu talento mediador sueña con que cada territorio reciba lo que necesita y nadie juegue a regalar rebajas a quien más tiene a costa del resto. Así que esta es para ti:",
+        "180": "Tu sentido de la igualdad no admite excepciones: nadie vale menos por su origen ni por su color de piel. Con esa convicción por bandera, esta es para ti:",
+        "193": "La justicia es casi tu planeta regente, y para ti no es justa si llega tarde o solo para quien puede pagarla. Por eso tu propuesta es:",
+        "199": "No soportas los bloqueos ni los conflictos de intereses: una balanza con el pulgar de alguien encima no es una balanza. Los astros te traen esto:"
+      },
+      "medidas": [
+        99,
+        88,
+        141,
+        142,
+        144,
+        145,
+        148,
+        171,
+        193,
+        199,
+        180,
+        63,
+        73,
+        106,
+        170,
+        24
+      ],
+      "primera": 7,
+      "lema": "Tu mayor conflicto es tener que elegir."
+    },
+    "escorpio": {
+      "nombre": "Escorpio",
+      "fechas": "23 oct – 21 nov",
+      "elemento": "Agua",
+      "glifo": "♏",
+      "perfil": "Escorpio: intensidad, memoria de elefante y un radar infalible para destapar lo que otros esconden.",
+      "intros": [
+        "Escorpio, tú que te lees enteros los términos y condiciones, letra pequeña incluida, por si alguien esconde algo turbio…",
+        "Tú, que con una sola mirada sabes quién se ha comido el último yogur de la nevera compartida…",
+        "Escorpio, con Plutón en tu casa de los secretos, tu radar de misterios lleva encendido desde que aprendiste a hablar…",
+        "Tú, que no olvidas nada: ni una fecha, ni una promesa, ni quién te debe un táper desde hace años…",
+        "Escorpio, tu intensidad es tal que hasta Marte te pide que bajes un poco el tono. Pero tú, como siempre, vas a fondo…",
+        "Tú, que conviertes cualquier sobremesa en una investigación de las buenas y siempre encuentras el hilo del que tirar…",
+        "Escorpio, la Luna nueva activa tu lado más detectivesco y tú ya tenías un montón de pestañas abiertas investigando…",
+        "Tú, que te transformas cada cierto tiempo como quien cambia de piel y sales con más fuerza de cada mudanza vital…"
+      ],
+      "cierres": [
+        "Plutón ha hablado. Y no suele equivocarse.",
+        "Tú no olvidas nada. Que no se te olvide votar.",
+        "Transparencia total: así brilla tu cielo. Compártelo.",
+        "Marte en tu signo, la verdad en tu agenda.",
+        "Lo que se destapa no se vuelve a tapar. Palabra de Escorpio.",
+        "Los astros investigan. Tú decides con tu voto."
+      ],
+      "ganchos": {
+        "1": "Te gusta ir al fondo de las cosas, y el fondo de este asunto está claro: un techo es un derecho, no una colección. Plutón lo suscribe, por eso tu propuesta es:",
+        "2": "Hueles a los fondos buitre desde lejos y no les perdonas que conviertan barrios enteros en negocio. Tu intensidad pide transformarlo todo, así que esta es para ti:",
+        "3": "Detectas cada cláusula abusiva escondida en un contrato y quieres alquileres sin sorpresas que caduquen a traición. Por eso las estrellas te traen esto:",
+        "4": "Siempre te ha intrigado dónde se esconden las grandes fortunas. Tu pasión por un poder bien repartido pide que también arrimen el hombro, por eso tu propuesta es:",
+        "5": "Tu memoria no olvida a quienes levantaron este país con su trabajo. Que su vejez sea digna es para ti una cuestión de lealtad, así que esta es para ti:",
+        "6": "Sabes que lo que vivimos en los primeros años nos transforma para siempre. Quieres que cada criatura empiece con buen pie, y por eso los astros te traen esto:",
+        "7": "Tu mirada penetrante merece verlo todo con nitidez, y tu sonrisa enigmática también necesita cuidados. Plutón lo tiene claro, por eso tu propuesta es:",
+        "8": "Admiras a quien se transforma y se atreve a montar algo propio, y detestas el papeleo que lo ahoga. Tu intensidad pide aliviarle la carga, así que esta es para ti:",
+        "9": "El poder te fascina, sobre todo cuando pasa de pocas manos a muchas. Que la energía sea de todo el mundo es tu tipo de transformación, por eso las estrellas te traen esto:",
+        "10": "Tus vínculos son intensos y profundos, y no necesitas papeles para saber quién es tu gente. Que la ley lo reconozca te parece de justicia, así que tu propuesta es:",
+        "19": "A ti no te la cuelan: reconoces un contrato disfrazado aunque venga con todas las excusas del mundo. Tu radar antitrampas está a pleno rendimiento, así que los astros te traen esto:",
+        "25": "Tu olfato detecta los privilegios aunque vengan escondidos tras unas siglas raras. A ti las trampas con nombre técnico no te engañan, por eso tu propuesta es:",
+        "31": "Para ti, una pregunta sin respuesta es una invitación a investigar, sobre todo si hay dinero de todo el mundo de por medio. Así que esta es para ti:",
+        "50": "…tú vives los vínculos con una intensidad que poca gente entiende, y los primeros meses con tu criatura no se negocian. Por eso esta propuesta es para ti:",
+        "58": "Hablas de sexualidad y de cuerpos sin tabúes ni vergüenza, en todas las etapas de la vida. Tu intensidad pide cuidados a la altura, por eso tu propuesta es:",
+        "76": "…tú lo vives todo con intensidad, y una vida intensa no cabe en los ratos que te deja el trabajo. Por eso los astros te reservan esta:",
+        "97": "Defiendes con firmeza que cada persona decida sobre su propio cuerpo, sin tabúes ni obstáculos. Que ese derecho quede blindado tiene todo el sentido para ti, así que esta es tu propuesta:",
+        "107": "No apartas la mirada de lo que otras personas prefieren no ver. Proteger de verdad a las víctimas de la trata es una causa que sientes muy adentro, por eso esta es para ti:",
+        "111": "Tu mirada no juzga: ves personas donde hay quien solo ve estigma. Sabes que los derechos no dependen de lo que nadie opine sobre el trabajo de cada cual, y por eso esta es para ti:",
+        "113": "Hablas de salud sexual sin rodeos ni tabúes, y sabes que prevenir es cuidarse. Que la prevención del VIH llegue a tiempo y a todas partes va contigo, así que tu propuesta es:",
+        "146": "Tú no olvidas una deuda, y esta la recuerda mucha gente. Plutón cree que lo que se presta se devuelve, así que los astros te reservan esto:",
+        "149": "Tu instinto investigador sigue el rastro del dinero escondido como nadie. Cuanto más grande es el fraude, más ganas tienes de destaparlo, por eso las estrellas te traen esto:",
+        "161": "Detectas a la legua cuando alguien quiere hacer negocio con lo que más importa: la salud, los cuidados, la educación. Tu aguijón sabe dónde poner el límite, por eso tu propuesta es:",
+        "190": "Tu radar detecta un chanchullo antes de que nadie lo huela, y tu memoria no perdona. Que quien corrompe se quede fuera de los contratos públicos tiene todo tu sentido, así que esta es para ti:",
+        "191": "Te obsesiona saber quién mueve los hilos detrás del telón. Plutón, maestro de lo oculto, quiere encender todas las luces, así que tu propuesta es:",
+        "192": "Tu memoria no se rinde ante el silencio. Sabes que una sociedad sana necesita mirar su pasado con verdad y reconocer a quienes sufrieron. Por eso esta propuesta es para ti:",
+        "198": "Tu empeño en no dejar ninguna pregunta sin respuesta encuentra aquí su sentido más profundo: hay familias que llevan muchísimo tiempo buscando la verdad. Por eso tu propuesta es:",
+        "200": "Para ti, la memoria también vive en los lugares. Recordar dónde ocurrió y seguir buscando a quienes aún faltan es una forma de justicia, por eso las estrellas te traen esto:"
+      },
+      "medidas": [
+        190,
+        191,
+        149,
+        31,
+        25,
+        146,
+        192,
+        198,
+        200,
+        97,
+        58,
+        111,
+        113,
+        107,
+        161,
+        19
+      ],
+      "primera": 2,
+      "lema": "No eres vengativo. Simplemente tienes muy buena memoria."
+    },
+    "sagitario": {
+      "nombre": "Sagitario",
+      "fechas": "22 nov – 21 dic",
+      "elemento": "Fuego",
+      "glifo": "♐",
+      "perfil": "Sagitario: mochila al hombro, optimismo a prueba de bombas y un mapamundi en lugar de fronteras.",
+      "intros": [
+        "Sagitario, tú que siempre tienes la maleta medio hecha, por si acaso surge un plan improvisado de última hora…",
+        "Tú, que conviertes cualquier conversación en un debate filosófico sobre el sentido de la vida a las tantas de la madrugada…",
+        "Sagitario, con Júpiter en tu ascendente, tu optimismo es tan grande que ni un lunes lluvioso consigue apagarlo…",
+        "Tú, que tienes más apps de idiomas que de mensajería y una lista de países pendientes que no cabe en un pósit…",
+        "Sagitario, tu flecha apunta siempre lejos: a otro país, a otra idea, a otra manera de ver el mundo…",
+        "Tú, que te apuntas a un curso nuevo cada septiembre y crees de verdad que aprender es la mejor aventura posible…",
+        "Sagitario, Júpiter expande tu horizonte y tú, como siempre, ya estabas mirando billetes de tren con el mapa abierto…",
+        "Tú, que no entiendes de muros ni de fronteras y sueñas a lo grande, con un mundo donde quepa todo el mundo…"
+      ],
+      "cierres": [
+        "Júpiter lo expande todo. Empieza por compartir esto.",
+        "Los astros apuntan lejos. Tu voto, también.",
+        "Optimismo sagitariano activado: el futuro también se vota.",
+        "Tu flecha ya ha salido. Ahora toca que dé en la diana.",
+        "Mochila lista, ideas grandes y Júpiter a favor. Buen viaje.",
+        "El universo no tiene fronteras. Tu horizonte, tampoco."
+      ],
+      "ganchos": {
+        "1": "Has dormido en sofás, albergues y tiendas de campaña, pero sabes que todo el mundo necesita un hogar al que volver. Por eso tu propuesta es:",
+        "2": "Te encanta conocer ciudades, pero no cuando sus barrios se convierten en parques temáticos de maletas con ruedas. Júpiter quiere ciudades vivas, así que esta es para ti:",
+        "3": "Tu espíritu libre necesita un hogar estable desde el que lanzar flechas al mundo, sin miedo a la próxima subida. Por eso las estrellas te traen esto:",
+        "4": "Tu optimismo cree que hay riqueza de sobra para todo el mundo; solo hace falta repartirla mejor. Júpiter, planeta de la abundancia, opina igual, por eso esta es para ti:",
+        "5": "Sueñas con una jubilación de viajes, libros y nuevas aventuras. Para que ese horizonte esté al alcance de todo el mundo, tu propuesta es:",
+        "6": "Para ti, aprender es la mayor aventura, y empieza mucho antes de lo que se cree: desde la cuna. Por eso los astros te traen esto:",
+        "7": "Para leer mapas, entender acentos nuevos y sonreír en todas las fotos de viaje hacen falta ojos, oídos y dientes a punto. Júpiter lo sabe, así que esta es para ti:",
+        "8": "Admiras a quien persigue una gran idea y se lanza con su propio proyecto. Tu optimismo pide que el papeleo no le corte las alas, así que tu propuesta es:",
+        "9": "Tu flecha apunta al futuro, y el futuro sopla y brilla: viento y sol para todo el mundo. Con ese optimismo energético, las estrellas te traen esto:",
+        "10": "Tu idea de familia es tan amplia como tu mapamundi: amistades, gente con la que compartes piso y almas encontradas por el camino. Que la ley lo reconozca es de justicia, por eso esta es para ti:",
+        "18": "Te encanta descubrir ciudades, pero quieres encontrar barrios con vecindario, no solo maletas. Tu sentido viajero pide que cada cual pague lo suyo, así que esta es para ti:",
+        "47": "Sabes que estudiar abre fronteras, y que una ayuda que llega tarde es una puerta que se cierra. Tu optimismo pide que llegue a tiempo, así que esta es para ti:",
+        "50": "…para ti, la mayor aventura es ver crecer a una criatura, y esa aventura merece tiempo, no un permiso a la carrera. Así que los astros te traen esto:",
+        "65": "Eres de las personas que se matricularían en todas las carreras si pudieran. Que el saber esté al alcance de todo el mundo es tu sueño, por eso tu propuesta es:",
+        "76": "…tú quieres ver mundo, aprender y perderte por ahí, y para eso hace falta algo más que unas vacaciones al año. Así que esta es para ti:",
+        "109": "Crees en el poder de aprender para cambiar el mundo, también en cómo nos queremos y nos respetamos. Tu optimismo empieza en el aula, por eso las estrellas te traen esto:",
+        "123": "Tu espíritu explorador quiere recorrer cada rincón sin que el billete sea un obstáculo, también en las islas, Ceuta y Melilla. Júpiter abre caminos, así que tu propuesta es:",
+        "125": "Para ti, el mejor viaje es el que se disfruta por la ventanilla. Tu alma viajera sueña con raíles que lleguen a todas partes, y por eso las estrellas te traen esto:",
+        "127": "Te encanta viajar, pero también cuidar el planeta que quieres recorrer. Tu filosofía viajera apuesta por llegar lejos sin quemar el mundo, por eso tu propuesta es:",
+        "138": "Has visto muchos sitios y sabes que un lugar se disfruta más cuando sigue vivo para quien lo habita. Viajar con respeto es tu filosofía, así que esta es para ti:",
+        "172": "Para ti, ninguna isla debería sentirse lejos. Tu deseo de unir mundos pide conexiones que no dependan de la temporada, y por eso las estrellas te traen esto:",
+        "178": "Sabes lo que es llegar a un lugar nuevo con una maleta y muchas ganas, y entiendes que nadie debería vivir sin papeles ni derechos. Por eso tu propuesta es:",
+        "181": "Para ti, migrar no es un delito sino parte de la historia humana. Tu espíritu libre pide que se trate a cada persona con dignidad, así que esta es para ti:",
+        "182": "Crees que quien vive en un barrio, trabaja en él y lo cuida debería poder decidir sobre él. Tu idea de ciudadanía no mira el pasaporte, por eso las estrellas te traen esto:",
+        "186": "Tu mirada abarca todo el planeta y tu optimismo cree que otro mundo es posible si cada país arrima el hombro. Por eso tu propuesta es:",
+        "187": "Tu amor por la libertad no conoce fronteras, y defiendes que cada pueblo pueda decidir su propio futuro. Con ese sentido de la justicia, esta es para ti:",
+        "188": "Para ti, Europa es un proyecto de horizontes amplios, no una calculadora de recortes. Júpiter, planeta de la abundancia, te trae esto:",
+        "196": "Te apasionan la filosofía y las grandes preguntas, y defiendes que cada persona busque sus respuestas con total libertad. Un Estado que no toma partido encaja contigo, por eso tu propuesta es:"
+      },
+      "medidas": [
+        178,
+        181,
+        182,
+        186,
+        187,
+        188,
+        65,
+        47,
+        125,
+        127,
+        138,
+        123,
+        172,
+        18,
+        196,
+        109
+      ],
+      "primera": 1,
+      "lema": "Lo tuyo es viajar ligero. Y sin demasiadas propiedades."
+    },
+    "capricornio": {
+      "nombre": "Capricornio",
+      "fechas": "22 dic – 19 ene",
+      "elemento": "Tierra",
+      "glifo": "♑",
+      "perfil": "Saturno te dio constancia, paciencia y una agenda: tú no sueñas el futuro, lo construyes ladrillo a ladrillo.",
+      "intros": [
+        "Capricornio, tú que tienes un plan a cinco años, otro a diez y uno de emergencia por si Saturno se pone tonto…",
+        "Tú, que subes la montaña sin prisa pero sin pausa mientras el resto todavía busca aparcamiento…",
+        "Capricornio, tu ascendente es la responsabilidad y tu luna, una lista de tareas tachadas con regla…",
+        "Tú, que naciste con alma de persona mayor y cada año pareces más joven, cosa que Saturno nunca ha sabido explicar…",
+        "Capricornio, a ti te pierde una buena hoja de cálculo, un madrugón productivo y un pueblo con campanario…",
+        "Tú, que cuando alguien dice «ya lo haré» sientes un temblor en la carta astral…",
+        "Capricornio, cabra de montaña, signo de tierra y guardián oficial del «esto se hace bien o no se hace»,",
+        "Tú, que has llevado el peso del grupo de trabajo desde el instituto y aún te queda energía para regar las macetas…"
+      ],
+      "cierres": [
+        "Saturno aprueba esta propuesta. Y Saturno no aprueba casi nada.",
+        "Los astros no votan. Tú sí, y con la puntualidad de siempre.",
+        "Paso a paso se sube la montaña. Y se cambia un país.",
+        "Tu carta astral dice «largo plazo». Las urnas, también.",
+        "Compártelo con tu familia del pueblo: Saturno lo agradecerá.",
+        "Constancia de cabra, paciencia de roca, papeleta en mano."
+      ],
+      "ganchos": {
+        "1": "…tú sabes que una casa se gana con esfuerzo y que acumularlas no es construir nada. Saturno opina igual, así que los astros te traen esto:",
+        "2": "…tú quieres un barrio con vecindario de toda la vida, no con maletas de ruedas sonando de madrugada. Por eso esta es para ti:",
+        "3": "…tú planificas a largo plazo, pero ¿cómo hacerlo si el alquiler cambia cada año? Las estrellas te han reservado esto:",
+        "4": "…tú crees en el mérito del trabajo constante, no en fortunas que crecen solas mientras el resto madruga. Por eso tu propuesta es:",
+        "5": "…tú llevas toda la vida cotizando con disciplina de cabra montesa y sabes que la jubilación debe ser una cima digna. Así que te toca esta:",
+        "6": "…tú sabes que lo que se construye bien empieza por los cimientos, y no hay cimientos más importantes que los primeros años. Por eso esta es tuya:",
+        "7": "…tú revisas todo con lupa, literalmente, y sabes que cuidarse no debería depender del bolsillo. Los astros te han guardado esto:",
+        "8": "…tú conoces el valor de levantar un negocio con tus manos y odias perder la mañana en trámites. Saturno te manda esta:",
+        "9": "…tú piensas en lo que dejamos a quienes vienen detrás, y la energía también es herencia. Así que las estrellas te traen esto:",
+        "10": "…tú sabes que la familia es quien está cuando hace falta, la que viene de sangre y la que se elige con los años. Por eso tu propuesta es:",
+        "26": "…tú crees que quien más tiene también debe poner sus ladrillos en la obra común. Por eso tu propuesta es:",
+        "39": "…tú odias el papeleo inútil y sabes que la ayuda que llega tarde no ayuda. Así que los astros te han guardado esto:",
+        "50": "…tú construyes a largo plazo, y sabes que lo que se siembra en los primeros meses de vida dura para siempre. Por eso esta es para ti:",
+        "54": "…tú llevas las cuentas de casa al céntimo y sabes que lo que no sube con los precios, en realidad baja. Por eso esta es para ti:",
+        "76": "…tú das el máximo en el trabajo, pero hasta Saturno sabe que la vida no cabe en una oficina. Por eso los astros te traen esto:",
+        "78": "…tú llevas desde joven cumpliendo y te has ganado llegar a la cima con tiempo para disfrutar del paisaje. Así que esta es para ti:",
+        "82": "…tú sabes que hasta la cabra más firme puede resbalar, y que una buena red es parte de cualquier plan serio. Por eso tu propuesta es:",
+        "83": "…para ti el trabajo no es solo un sueldo, es dignidad y un lugar en el mundo. Las estrellas te han reservado esto:",
+        "84": "…tú sabes que una jornada bien organizada rinde más, y que cada hora trabajada debe contar. Saturno te manda esta:",
+        "85": "…tú eres de las personas que van a trabajar con fiebre por responsabilidad, y ya toca que te cuiden también. Así que esta es tuya:",
+        "150": "…tú sabes que los proyectos sólidos empiezan pequeños y necesitan que alguien confíe en ellos. Por eso los astros te traen esto:",
+        "154": "…tú confías en lo de siempre, en la oficina de tu pueblo y en quien te atiende por tu nombre. Las estrellas te traen esto:",
+        "155": "…tú piensas en décadas, no en trimestres, y sabes que lo estratégico no se deja al azar. Así que tu propuesta es:",
+        "156": "…tú valoras los compromisos de verdad: quien recibe confianza tiene que cumplir lo pactado. Por eso Saturno te ha reservado esta:",
+        "167": "…tú tienes el corazón en la montaña y en el pueblo, donde la distancia no puede ser una excusa. Las estrellas te traen esto:",
+        "168": "…tú sueñas con volver al pueblo, o con no tener que irte nunca de él. Saturno te ha reservado esta:",
+        "169": "…tú sabes que lo cercano es lo que más se nota, y que tu ayuntamiento es la primera piedra de todo. Así que esta es tuya:"
+      },
+      "medidas": [
+        78,
+        82,
+        83,
+        84,
+        85,
+        150,
+        155,
+        156,
+        154,
+        54,
+        39,
+        26,
+        167,
+        168,
+        169
+      ],
+      "primera": 5,
+      "lema": "Tienes 25 años y ya estás pensando en la jubilación."
+    },
+    "acuario": {
+      "nombre": "Acuario",
+      "fechas": "20 ene – 18 feb",
+      "elemento": "Aire",
+      "glifo": "♒",
+      "perfil": "Vives dos décadas por delante: ciencia, tecnología, ideas rebeldes y lo colectivo por bandera.",
+      "intros": [
+        "Acuario, tú que ya tenías opinión sobre la inteligencia artificial mucho antes de que existiera en tu móvil…",
+        "Tú, que llevas el futuro en el bolsillo y una idea revolucionaria por cada café…",
+        "Acuario, Urano te dio rebeldía, Saturno te dio método y tú lo mezclaste todo en un grupo de debate a las tres de la madrugada…",
+        "Tú, que cuando alguien dice «siempre se ha hecho así» sientes que se te desalinean los planetas…",
+        "Acuario, signo de aire, de ideas que vuelan y de proyectos colectivos con nombre en clave,",
+        "Tú, que has leído los términos y condiciones, has encontrado tres fallos y has propuesto una alternativa…",
+        "Acuario, a ti te pierden los inventos, las asambleas y cualquier cosa que suene a «todavía no se ha probado»…",
+        "Tú, que miras las estrellas pensando a la vez en horóscopos y en telescopios espaciales…"
+      ],
+      "cierres": [
+        "Urano lo vio venir. Tú, también.",
+        "El futuro no se predice: se vota.",
+        "Compártelo: lo colectivo es tu superpoder astral.",
+        "Los astros no votan. Tú sí, y con argumentos.",
+        "Tu era de Acuario empieza en las urnas.",
+        "Rebeldía con datos: el combo favorito de Urano."
+      ],
+      "ganchos": {
+        "1": "…tú piensas en un futuro donde la vivienda sea un derecho y no un juego de acaparar casillas. Por eso los astros te traen esto:",
+        "2": "…tú defiendes que las ciudades son para quien las vive, no para algoritmos que convierten portales en hoteles. Así que tu propuesta es:",
+        "3": "…tú imaginas una sociedad avanzada, y ninguna sociedad avanza si pagar el techo ahoga todo lo demás. Urano te ha reservado esta:",
+        "4": "…tú crees en lo colectivo y sabes que el futuro no puede depender de que unos pocos acumulen sin límite. Por eso esta es para ti:",
+        "5": "…tú piensas en el mañana de todo el mundo, también en el de quienes ya lo dieron todo. Las estrellas te han reservado esto:",
+        "6": "…tú sabes que la innovación empieza en las primeras aulas y que la igualdad no puede esperar a primaria. Por eso tu propuesta es:",
+        "7": "…tú confías en la ciencia y quieres que sus avances lleguen a todo el mundo, no solo a quien puede pagarlos. Así que te toca esta:",
+        "8": "…tú adoras a quien se atreve con un proyecto propio, y el futuro no puede ser una montaña de formularios. Los astros te traen esto:",
+        "9": "…tú ya vives en el año en que el sol y el viento son de todas las personas. Urano dice que es hora de alcanzarte. Por eso esta es tuya:",
+        "10": "…tú siempre has ido por delante en cómo entender los vínculos y las identidades, y la ley por fin te alcanza. Por eso tu propuesta es:",
+        "29": "…tú imaginas formas nuevas de vivir, compartidas y con espacios comunes, y no te conformas con lo de siempre. Así que esta es tuya:",
+        "40": "…tú piensas que el progreso se mide por cómo vive quien lo tiene más difícil, y en el futuro nadie se queda a oscuras. Los astros te traen esto:",
+        "45": "…tú sabes que la educación es la mejor tecnología jamás inventada y que merece la inversión que le toca. Urano te ha reservado esto:",
+        "46": "…tú sabes que las buenas ideas nacen cuando alguien tiene tiempo de escucharte, y eso empieza en el aula. Por eso esta es tuya:",
+        "50": "…tú piensas en el futuro, y el futuro empieza por cuidar bien a quien acaba de llegar al mundo. Por eso el cosmos te reserva esto:",
+        "62": "…tú recuerdas a quien te abrió la mente en clase, y sabes que quien enseña necesita tiempo para seguir haciéndolo. Así que tu propuesta es:",
+        "76": "…tú siempre vas por delante, y sabes que el futuro es trabajar menos y vivir mejor sin perder sueldo. Por eso el cosmos te trae esto:",
+        "81": "…tú analizas la factura de la luz como si fuera un enigma científico y siempre encuentras algo que no cuadra. Así que tu propuesta es:",
+        "116": "…tú quieres una energía que se gestione con cabeza y pensando en las personas, no en el oligopolio de turno. Las estrellas te traen esto:",
+        "121": "…tú ya diseñaste en una servilleta un país que funciona con sol y viento. Urano te dice que vas por buen camino, así que te toca esta:",
+        "126": "…tú sueñas con calles silenciosas y aire limpio, y el futuro no puede ser solo para quien llega primero al concesionario. Los astros te traen esto:",
+        "143": "…tú tienes un radar para lo injusto, y sabes que quien más gana con la energía también debe arrimar el hombro. Por eso esta es para ti:",
+        "152": "…tú crees en lo colectivo hasta en la oficina, y te encanta la idea de empresas donde decide quien trabaja. Por eso tu propuesta es:",
+        "157": "…tú eres de las personas que se emocionan con un experimento bien hecho y sueñan con laboratorios llenos. Las estrellas te traen esto:",
+        "158": "…tú amas la tecnología, pero no a costa del agua que necesitan tu barrio y tu planeta. Así que tu propuesta es:",
+        "177": "…tú sabes que la tecnología debe servir a las personas y que ninguna máquina debería tener la última palabra. Por eso esta es para ti:",
+        "195": "…tú eres de ideas avanzadas y te gusta poder elegir. Urano, planeta de la rebeldía, lleva tiempo esperándote con esto:"
+      },
+      "medidas": [
+        157,
+        158,
+        177,
+        121,
+        126,
+        152,
+        29,
+        195,
+        116,
+        143,
+        81,
+        40,
+        46,
+        45,
+        62
+      ],
+      "primera": 9,
+      "lema": "Si todo el mundo piensa igual, tú piensas lo contrario."
+    },
+    "piscis": {
+      "nombre": "Piscis",
+      "fechas": "19 feb – 20 mar",
+      "elemento": "Agua",
+      "glifo": "♓",
+      "perfil": "Sientes el mar, a los animales y a las personas como nadie: tu empatía es tu brújula y tu superpoder.",
+      "intros": [
+        "Piscis, tú que lloras con los documentales de ballenas y con los anuncios de Navidad, y a mucha honra…",
+        "Tú, que sabes cómo se siente alguien antes de que abra la boca, como si Neptuno te pasara apuntes…",
+        "Piscis, signo de agua, de sueños largos y de conversaciones profundas a la orilla del mar,",
+        "Tú, que has rescatado al menos un gato, una planta mustia y a alguna amistad en apuros…",
+        "Piscis, Neptuno te dio imaginación, la luna te dio intuición y tú lo usas para cuidar de todo el mundo…",
+        "Tú, que tienes una lista de canciones para cada estado de ánimo y otra para acompañar los de los demás…",
+        "Piscis, a ti te pierden el olor a sal, los animales que te miran con ojos tiernos y un buen abrazo…",
+        "Tú, que nadas entre la realidad y los sueños con una soltura que ya quisieran los delfines…"
+      ],
+      "cierres": [
+        "Neptuno te abraza. Y esta propuesta, también.",
+        "Los astros no votan. Tú sí, con el corazón.",
+        "Compártelo con quien necesite un poco de cuidado hoy.",
+        "Soñar está bien. Votar hace que los sueños lleguen.",
+        "Tu empatía es contagiosa: pásala a quien más quieras.",
+        "Marea alta de buenas noticias. Y de papeletas."
+      ],
+      "ganchos": {
+        "1": "…tú sientes que cada persona merece un refugio donde descansar, y que una casa es un hogar, no una ficha de inversión. Por eso los astros te traen esto:",
+        "2": "…tú cuidas de tu barrio como de un ecosistema, y sabes que sin vecindario no hay vida. Así que tu propuesta es:",
+        "3": "…tú sabes lo que pesa la angustia de no saber si podrás quedarte en tu casa, y nadie debería vivir así. Neptuno te ha reservado esta:",
+        "4": "…tú sueñas con un mundo más justo, donde nadie acumule mientras otras personas apenas llegan. Por eso esta es para ti:",
+        "5": "…tú tienes un sexto sentido para cuidar de las personas mayores, y sabes que merecen tranquilidad. Las estrellas te traen esto:",
+        "6": "…tú sabes que los primeros años son puro asombro y que cada peque merece un lugar seguro donde crecer. Así que tu propuesta es:",
+        "7": "…tú te fijas en todo lo que otras personas no ven, y quieres que todo el mundo pueda ver, oír y sonreír. Por eso esta es tuya:",
+        "8": "…tú eres de las personas que compran en la tienda de la esquina porque conoces a quien la lleva. Los astros te traen esto:",
+        "9": "…tú sueñas con un planeta que respire y con una energía que cuide de él y de la gente. Neptuno te manda esta:",
+        "10": "…tú sabes que la familia es quien te sostiene, y que cada persona tiene derecho a ser quien es. Por eso tu propuesta es:",
+        "33": "…tú te fijas en quien no puede subir unas escaleras, y sabes que una casa debe estar abierta a todas las personas. Neptuno te ha reservado esta:",
+        "35": "…tú sientes como nadie la necesidad de un hogar seguro, a salvo del agua y del fuego. Así que los astros te traen esto:",
+        "36": "…tú sabes que cuidar de las personas también es asegurar que haya un techo donde poder hacerlo. Los astros te traen esto:",
+        "44": "…tú sabes escuchar y acompañar, y sabes también que cuidar la salud mental necesita profesionales cerca. Por eso las estrellas te traen esto:",
+        "50": "…tú tienes una empatía infinita y sabes que una criatura necesita cariño, calma y a su gente cerca desde el primer día. Por eso la Luna te trae esto:",
+        "55": "…tú comprendes la inquietud de empezar a volar sin red, y sabes que la juventud necesita un suelo firme para soñar. Así que esta es tuya:",
+        "64": "…tú tienes una sensibilidad especial para notar cuando alguien lo está pasando mal, y crees que en las aulas nadie debe sentirse solo. Por eso esta es para ti:",
+        "71": "…tú comprendes lo importante que es que la infancia y la adolescencia tengan apoyo y alguien a quien acudir. Así que tu propuesta es:",
+        "76": "…tú necesitas tiempo para soñar, pasear junto al mar y cuidar tu salud emocional, no solo para recuperarte del trabajo. Por eso la Luna te trae esto:",
+        "129": "…tú piensas en quien tiene más difícil moverse y en cada peque que va al cole andando. Por eso tu propuesta es:",
+        "132": "…tú conoces la fuerza del agua y la respetas, y sabes que proteger a la gente es lo primero. Por eso esta es para ti:",
+        "134": "…tú sueñas con bosques, praderas marinas y ballenas a salvo, y sabes que la naturaleza necesita espacio. Por eso tu propuesta es:",
+        "135": "…tú, signo de agua, sabes que el agua es vida y que no puede faltar en ninguna casa. Las estrellas te traen esto:",
+        "136": "…tú tratas cada gota como un tesoro y te duele ver ríos y acuíferos agotándose. Así que tu propuesta es:",
+        "139": "…tú sientes una empatía enorme por los animales y crees que el dinero de todas las personas debe ir a otras prioridades. Neptuno te trae esto:",
+        "140": "…tú has dado cariño a más de un animal que lo necesitaba, y sabes que nadie debería tener que dejarlo atrás. Así que esta es tuya:",
+        "165": "…tú sientes el mar como tu casa y quieres que siga lleno de vida para quienes lo cuidan. Neptuno te ha reservado esta:"
+      },
+      "medidas": [
+        135,
+        136,
+        165,
+        132,
+        35,
+        134,
+        139,
+        140,
+        44,
+        71,
+        64,
+        36,
+        129,
+        33,
+        55
+      ],
+      "primera": 6,
+      "lema": "Demasiado sensible para este mundo. Por eso te inventas uno propio."
+    }
+  }
+}

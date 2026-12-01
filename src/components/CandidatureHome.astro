@@ -1,0 +1,230 @@
+---
+import { aboutPath } from '../lib/i18n';
+
+interface Props {
+  lang: 'es' | 'ca' | 'gl' | 'eu';
+}
+
+const { lang } = Astro.props;
+const copy = {
+  es: {
+    subtitle: 'Candidatura',
+    title: 'Un equipo para hacerlo posible',
+    link: 'Ver la candidatura en tu provincia',
+    roles: ['Candidata a la presidencia', 'Cabeza de lista por Madrid', 'Candidato tercero por Madrid', 'Candidata cuarta por Madrid'],
+  },
+  ca: {
+    subtitle: 'Candidatura',
+    title: 'Un equip per fer-ho possible',
+    link: 'Veure la candidatura a la teva província',
+    roles: ['Candidata a la presidència', 'Cap de llista per Madrid', 'Candidat tercer per Madrid', 'Candidata quarta per Madrid'],
+  },
+  gl: {
+    subtitle: 'Candidatura',
+    title: 'Un equipo para facelo posible',
+    link: 'Ver a candidatura na túa provincia',
+    roles: ['Candidata á presidencia', 'Cabeza de lista por Madrid', 'Candidato terceiro por Madrid', 'Candidata cuarta por Madrid'],
+  },
+  eu: {
+    subtitle: 'Hautagaitza',
+    title: 'Hori posible egiteko talde bat',
+    link: 'Ikusi zure probintziako hautagaitza',
+    roles: ['Presidentetzarako hautagaia', 'Madrilgo zerrendaburua', 'Madrilgo hirugarren hautagaia', 'Madrilgo laugarren hautagaia'],
+  },
+}[lang];
+const candidates = [
+  { name: 'Ada', surname: 'Colau', role: copy.roles[0], image: '/img/candidates/ada.webp' },
+  { name: 'Emilio', surname: 'Delgado', role: copy.roles[1], image: '/img/candidates/emilio.webp' },
+  { name: 'Toni', surname: 'Valero', role: copy.roles[2], image: '/img/candidates/toni.webp' },
+  { name: 'Verónica', surname: 'Barbero', role: copy.roles[3], image: '/img/candidates/veronica.webp' },
+];
+---
+
+<section class="candidature-home" aria-labelledby="candidature-home-title">
+  <div class="candidature-home-content">
+    <p class="candidature-home-subtitle">{copy.subtitle}</p>
+    <h2 id="candidature-home-title">{copy.title}</h2>
+    <div class="candidature-grid">
+      {candidates.map((c, index) => (
+        <article class={`candidature-card${index === 0 ? ' is-default' : ''}`} style={`background-image: url('${c.image}')`} tabindex="0">
+          <div class="candidature-card-texts">
+            <h3>
+              <span>{c.name}</span>
+              {' '}
+              {c.surname.split(' ').map((part) => <span>{part}</span>)}
+            </h3>
+            <h4>{c.role}</h4>
+          </div>
+        </article>
+      ))}
+    </div>
+    <a class="btn candidature-home-link" href={`${aboutPath(lang)}#en-tu-provincia`}>{copy.link}</a>
+  </div>
+</section>
+
+<style>
+  .candidature-home {
+    padding: 64px 20px;
+    text-align: center;
+  }
+
+  .candidature-home-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .candidature-home-subtitle {
+    margin: 0 0 8px;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: min(24px, 6vw);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  .candidature-home h2 {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: min(100px, 14vw);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-red);
+  }
+
+  .candidature-home-link {
+    margin-top: 32px;
+  }
+
+  .candidature-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 16px;
+    transition: grid-template-columns 300ms ease;
+  }
+
+  .candidature-grid:has(.candidature-card:not(.is-default):hover),
+  .candidature-grid:has(.candidature-card:not(.is-default):focus) {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+
+  .candidature-grid:has(.candidature-card:nth-child(2):hover),
+  .candidature-grid:has(.candidature-card:nth-child(2):focus) {
+    grid-template-columns: 1fr 2fr 1fr 1fr;
+  }
+
+  .candidature-grid:has(.candidature-card:nth-child(3):hover),
+  .candidature-grid:has(.candidature-card:nth-child(3):focus) {
+    grid-template-columns: 1fr 1fr 2fr 1fr;
+  }
+
+  .candidature-grid:has(.candidature-card:nth-child(4):hover),
+  .candidature-grid:has(.candidature-card:nth-child(4):focus) {
+    grid-template-columns: 1fr 1fr 1fr 2fr;
+  }
+
+  .candidature-card {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    min-width: 0;
+    height: 400px;
+    padding: 20px;
+    overflow: hidden;
+    border-radius: 16px;
+    background-color: var(--color-red);
+    background-repeat: no-repeat;
+    background-position: center;
+    color: var(--color-green);
+    text-align: left;
+    outline: none;
+  }
+
+  /* Las fotos tienen ropa clara: un degradado oscuro abajo para que se lea el nombre. La de Ada ya tiene fondo rojo. */
+  .candidature-card:not(:first-child)::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgb(0 0 0 / 0.6), rgb(0 0 0 / 0) 55%);
+    pointer-events: none;
+  }
+
+  .candidature-card-texts {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .candidature-card h3 {
+    margin: 0;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 0.95;
+  }
+
+  .candidature-card h3 span {
+    display: block;
+    white-space: nowrap;
+  }
+
+  .candidature-card h4 {
+    flex: 0 0 200px;
+    margin: 0;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.1;
+    opacity: 0;
+    transition: opacity 300ms ease ;
+    text-align: right;
+  }
+
+  .candidature-card *::selection {
+    background: var(--color-purple);
+  }
+  .candidature-card *::-moz-selection {
+    background: var(--color-purple);
+  }
+  .candidature-card *::-webkit-selection {
+    background: var(--color-purple);
+  }
+
+  .candidature-card.is-default h4 {
+    opacity: 1;
+  }
+
+  .candidature-card:hover h4,
+  .candidature-card:focus h4 {
+    opacity: 1;
+  }
+
+  .candidature-grid:has(.candidature-card:not(.is-default):hover) .is-default h4,
+  .candidature-grid:has(.candidature-card:not(.is-default):focus) .is-default h4 {
+    opacity: 0;
+  }
+
+  @media (max-width: 800px) {
+    .candidature-grid {
+      grid-template-columns: repeat(2, 1fr) !important;
+      gap: 12px;
+    }
+
+    .candidature-card {
+      height: auto;
+      aspect-ratio: 1;
+      padding: 12px;
+      background-size: cover;
+    }
+
+    .candidature-card h3 {
+      font-size: clamp(28px, 9vw, 56px);
+    }
+
+    .candidature-card h4 {
+      display: none;
+    }
+  }
+</style>

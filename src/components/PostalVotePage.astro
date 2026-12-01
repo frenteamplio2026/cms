@@ -1,0 +1,443 @@
+---
+import Base from '../layouts/Base.astro';
+import ShareButtons from './ShareButtons.astro';
+import { HOME_NAME, LANGS, homePath, postalVotePath, type Lang } from '../lib/i18n';
+import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
+
+interface Props {
+  lang: Lang;
+}
+
+// Contenido de la hoja «Voto por correo» (PDF de campaña). Fechas comprobadas el 2026-11-11 con Correos y el INE.
+// Los pasos y las notas llevan <strong>: se pintan con set:html.
+const CORREOS_URL = 'https://www.correos.es/es/es/particulares/para-el-ciudadano/voto-por-correo';
+const OCE_URL = 'https://www.ine.es/dyngs/CEL/index.htm?cid=1702';
+const DATES = ['2026-11-19', '2026-11-09', '2026-11-25'];
+
+const { lang } = Astro.props;
+const copy = {
+  es: {
+    title: 'Voto por correo para el 29N',
+    name: 'Voto por correo',
+    description: 'Cómo votar por correo en las elecciones generales del 29 de noviembre: pídelo hasta el 19 de noviembre, recíbelo a partir del 9 y envíalo hasta el 25.',
+    eyebrow: 'Elecciones generales · 29 de noviembre de 2026',
+    heading: ['Si no estás en casa,', 'vota por correo.'],
+    intro: 'Tres pasos y tres fechas para que tu voto a Frente Amplio llegue el 29N.',
+    steps: [
+      { title: 'Pídelo', when: 'Hasta el jueves 19 de noviembre', items: [
+        'En cualquier oficina de Correos, en persona y con tu DNI original.',
+        'O en correos.es, con DNI electrónico o certificado digital.',
+        'Indica la dirección donde quieres recibir la documentación.',
+        '¿Una enfermedad o discapacidad te impide ir? Otra persona puede pedirlo por ti con certificado médico y poder notarial o consular.',
+      ] },
+      { title: 'Recíbelo', when: 'A partir del lunes 9 de noviembre', items: [
+        'La Oficina del Censo Electoral te envía por correo certificado las papeletas y sobres del Congreso y del Senado, tu certificado de inscripción en el censo y el sobre dirigido a tu mesa.',
+        'Se entrega en mano: tendrás que identificarte.',
+        'Si no estás en casa, te dejarán un aviso para recogerlo en tu oficina de Correos.',
+      ] },
+      { title: 'Vota y envíalo', when: 'Hasta el miércoles 25 de noviembre', items: [
+        '<strong>Congreso:</strong> mete la papeleta de Frente Amplio en su sobre de votación.',
+        '<strong>Senado:</strong> marca con una cruz a las candidatas y candidatos de Frente Amplio y mete la papeleta en su sobre.',
+        'Mete los dos sobres de votación y el certificado en el sobre dirigido a la mesa, y ciérralo.',
+        'Llévalo a Correos y envíalo por certificado. Es gratis.',
+      ] },
+    ],
+    noteTitle: 'Antes de pedirlo y de enviarlo, ten en cuenta',
+    notes: [
+      '<strong>Si lo pides, ya no podrás votar en tu mesa</strong> el 29 de noviembre, aunque luego cambies de planes.',
+      '<strong>No metas el DNI</strong> ni ningún otro documento en el sobre de votación: el voto sería nulo.',
+      '<strong>¿No puedes ir tú a Correos a enviarlo?</strong> Autoriza a otra persona con el modelo de Correos. Llevará la autorización, una fotocopia de tu DNI y su propio documento.',
+    ],
+    closing: 'El 29N, vota Frente Amplio.',
+    sources: ['Plazos oficiales. Más información en ', ' y en la ', '.'],
+    oce: 'Oficina del Censo Electoral',
+    logo: 'Frente Amplio',
+    share: 'Compartir',
+    shareOn: (network: string) => `Compartir en ${network}`,
+  },
+  ca: {
+    title: 'Vot per correu per al 29N',
+    name: 'Vot per correu',
+    description: 'Com votar per correu a les eleccions generals del 29 de novembre: demana’l fins al 19 de novembre, rep-lo a partir del 9 i envia’l fins al 25.',
+    eyebrow: 'Eleccions generals · 29 de novembre de 2026',
+    heading: ['Si no ets a casa,', 'vota per correu.'],
+    intro: 'Tres passos i tres dates perquè el teu vot al Front Ampli arribi el 29N.',
+    steps: [
+      { title: 'Demana’l', when: 'Fins al dijous 19 de novembre', items: [
+        'A qualsevol oficina de Correus, en persona i amb el teu DNI original.',
+        'O a correos.es, amb DNI electrònic o certificat digital.',
+        'Indica l’adreça on vols rebre la documentació.',
+        'Una malaltia o discapacitat t’impedeix anar-hi? Una altra persona el pot demanar per tu amb certificat mèdic i poder notarial o consular.',
+      ] },
+      { title: 'Rep-lo', when: 'A partir del dilluns 9 de novembre', items: [
+        'L’Oficina del Cens Electoral t’envia per correu certificat les paperetes i els sobres del Congrés i del Senat, el teu certificat d’inscripció en el cens i el sobre adreçat a la teva mesa.',
+        'Es lliura en mà: t’hauràs d’identificar.',
+        'Si no ets a casa, et deixaran un avís per recollir-lo a la teva oficina de Correus.',
+      ] },
+      { title: 'Vota i envia’l', when: 'Fins al dimecres 25 de novembre', items: [
+        '<strong>Congrés:</strong> posa la papereta del Front Ampli al seu sobre de votació.',
+        '<strong>Senat:</strong> marca amb una creu les candidates i candidats del Front Ampli i posa la papereta al seu sobre.',
+        'Posa els dos sobres de votació i el certificat al sobre adreçat a la mesa, i tanca’l.',
+        'Porta’l a Correus i envia’l per correu certificat. És gratuït.',
+      ] },
+    ],
+    noteTitle: 'Abans de demanar-lo i d’enviar-lo, tingues en compte',
+    notes: [
+      '<strong>Si el demanes, ja no podràs votar a la teva mesa</strong> el 29 de novembre, encara que després canviïs de plans.',
+      '<strong>No hi posis el DNI</strong> ni cap altre document al sobre de votació: el vot seria nul.',
+      '<strong>No pots anar tu a Correus a enviar-lo?</strong> Autoritza una altra persona amb el model de Correus. Portarà l’autorització, una fotocòpia del teu DNI i el seu propi document.',
+    ],
+    closing: 'El 29N, vota Front Ampli.',
+    sources: ['Terminis oficials. Més informació a ', ' i a l’', '.'],
+    oce: 'Oficina del Cens Electoral',
+    logo: 'Front Ampli',
+    share: 'Comparteix',
+    shareOn: (network: string) => `Comparteix a ${network}`,
+  },
+  gl: {
+    title: 'Voto por correo para o 29N',
+    name: 'Voto por correo',
+    description: 'Como votar por correo nas eleccións xerais do 29 de novembro: pídeo ata o 19 de novembro, recíbeo a partir do 9 e envíao ata o 25.',
+    eyebrow: 'Eleccións xerais · 29 de novembro de 2026',
+    heading: ['Se non estás na casa,', 'vota por correo.'],
+    intro: 'Tres pasos e tres datas para que o teu voto á Fronte Ampla chegue o 29N.',
+    steps: [
+      { title: 'Pídeo', when: 'Ata o xoves 19 de novembro', items: [
+        'En calquera oficina de Correos, en persoa e co teu DNI orixinal.',
+        'Ou en correos.es, con DNI electrónico ou certificado dixital.',
+        'Indica o enderezo onde queres recibir a documentación.',
+        'Unha enfermidade ou discapacidade impídeche ir? Outra persoa pode pedilo por ti con certificado médico e poder notarial ou consular.',
+      ] },
+      { title: 'Recíbeo', when: 'A partir do luns 9 de novembro', items: [
+        'A Oficina do Censo Electoral envíache por correo certificado as papeletas e os sobres do Congreso e do Senado, o teu certificado de inscrición no censo e o sobre dirixido á túa mesa.',
+        'Entrégase en man: terás que identificarte.',
+        'Se non estás na casa, deixaranche un aviso para recollelo na túa oficina de Correos.',
+      ] },
+      { title: 'Vota e envíao', when: 'Ata o mércores 25 de novembro', items: [
+        '<strong>Congreso:</strong> mete a papeleta da Fronte Ampla no seu sobre de votación.',
+        '<strong>Senado:</strong> marca cunha cruz as candidatas e candidatos da Fronte Ampla e mete a papeleta no seu sobre.',
+        'Mete os dous sobres de votación e o certificado no sobre dirixido á mesa, e péchao.',
+        'Lévao a Correos e envíao por correo certificado. É gratis.',
+      ] },
+    ],
+    noteTitle: 'Antes de pedilo e de envialo, ten en conta',
+    notes: [
+      '<strong>Se o pides, xa non poderás votar na túa mesa</strong> o 29 de novembro, aínda que despois cambies de plans.',
+      '<strong>Non metas o DNI</strong> nin ningún outro documento no sobre de votación: o voto sería nulo.',
+      '<strong>Non podes ir ti a Correos envialo?</strong> Autoriza outra persoa co modelo de Correos. Levará a autorización, unha fotocopia do teu DNI e o seu propio documento.',
+    ],
+    closing: 'O 29N, vota Fronte Ampla.',
+    sources: ['Prazos oficiais. Máis información en ', ' e na ', '.'],
+    oce: 'Oficina do Censo Electoral',
+    logo: 'Fronte Ampla',
+    share: 'Compartir',
+    shareOn: (network: string) => `Compartir en ${network}`,
+  },
+  eu: {
+    title: 'Posta bidezko botoa 29N',
+    name: 'Posta bidezko botoa',
+    description: 'Nola bozkatu posta bidez azaroaren 29ko hauteskunde orokorretan: eskatu azaroaren 19ra arte, jaso 9tik aurrera eta bidali 25era arte.',
+    eyebrow: 'Hauteskunde orokorrak · 2026ko azaroaren 29a',
+    heading: ['Etxean ez bazaude,', 'bozkatu posta bidez.'],
+    intro: 'Hiru urrats eta hiru data, Fronte Zabalari emandako botoa azaroaren 29an iritsi dadin.',
+    steps: [
+      { title: 'Eskatu', when: 'Azaroaren 19ra arte, osteguna', items: [
+        'Correosen edozein bulegotan, aurrez aurre eta zure NAN originalarekin.',
+        'Edo correos.es webgunean, NAN elektronikoarekin edo ziurtagiri digitalarekin.',
+        'Adierazi zein helbidetan jaso nahi duzun dokumentazioa.',
+        'Gaixotasun edo desgaitasun batek joatea eragozten dizu? Beste pertsona batek eska dezake zure izenean, ziurtagiri medikoarekin eta notario- edo kontsul-ahalordearekin.',
+      ] },
+      { title: 'Jaso', when: 'Azaroaren 9tik aurrera, astelehena', items: [
+        'Hautesle Erroldaren Bulegoak posta ziurtatuz bidaltzen dizkizu Kongresuko eta Senatuko txartelak eta gutunazalak, erroldan inskribatuta zaudela egiaztatzen duen ziurtagiria eta zure mahaira zuzendutako gutunazala.',
+        'Eskuz ematen da: zure burua identifikatu beharko duzu.',
+        'Etxean ez bazaude, abisu bat utziko dizute zure Correos bulegoan jasotzeko.',
+      ] },
+      { title: 'Bozkatu eta bidali', when: 'Azaroaren 25era arte, asteazkena', items: [
+        '<strong>Kongresua:</strong> sartu Fronte Zabalaren boto-txartela bere bozketa-gutunazalean.',
+        '<strong>Senatua:</strong> markatu gurutze batez Fronte Zabalaren hautagaiak eta sartu txartela bere gutunazalean.',
+        'Sartu bi bozketa-gutunazalak eta ziurtagiria mahaira zuzendutako gutunazalean, eta itxi.',
+        'Eraman Correosera eta bidali posta ziurtatuz. Doakoa da.',
+      ] },
+    ],
+    noteTitle: 'Eskatu eta bidali aurretik, kontuan izan',
+    notes: [
+      '<strong>Eskatzen baduzu, ezin izango duzu zure mahaian bozkatu</strong> azaroaren 29an, gero planak aldatu arren.',
+      '<strong>Ez sartu NANa</strong> ezta beste agiririk ere bozketa-gutunazalean: botoa baliogabea izango litzateke.',
+      '<strong>Ezin zara zu joan Correosera bidaltzera?</strong> Baimendu beste pertsona bat Correosen ereduarekin. Baimena, zure NANaren fotokopia eta bere agiria eramango ditu.',
+    ],
+    closing: 'Azaroaren 29an, bozkatu Fronte Zabala.',
+    sources: ['Epe ofizialak. Informazio gehiago: ', ' eta ', '.'],
+    oce: 'Hautesle Erroldaren Bulegoa',
+    logo: 'Fronte Zabala',
+    share: 'Partekatu',
+    shareOn: (network: string) => `Partekatu ${network} bidez`,
+  },
+}[lang];
+
+const translations = Object.fromEntries(LANGS.map((language) => [language, postalVotePath(language)]));
+const url = new URL(postalVotePath(lang), Astro.site).href;
+const stripTags = (html: string) => html.replace(/<[^>]+>/g, '');
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPage(postalVotePath(lang), { name: copy.title, description: copy.description }, lang),
+    breadcrumbs([[HOME_NAME[lang], homePath(lang)], [copy.name, postalVotePath(lang)]]),
+    {
+      '@type': 'HowTo',
+      '@id': `${url}#pasos`,
+      name: copy.title,
+      description: copy.intro,
+      inLanguage: lang,
+      step: copy.steps.map((step, index) => ({
+        '@type': 'HowToStep',
+        position: index + 1,
+        name: `${step.title}. ${step.when}`,
+        url: `${url}#paso-${index + 1}`,
+        text: step.items.map(stripTags).join(' '),
+      })),
+    },
+    WEBSITE,
+    ORGANIZATION,
+  ],
+};
+---
+<Base title={copy.title} description={copy.description} lang={lang} translations={translations} languageLinks={translations}>
+  <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
+  <div class="postal-vote">
+    <header class="postal-hero">
+      <div class="postal-wrap">
+        <p class="postal-eyebrow">{copy.eyebrow}</p>
+        <h1>{copy.heading.map((line) => <span>{line}</span>)}</h1>
+        <p class="postal-intro">{copy.intro}</p>
+      </div>
+    </header>
+
+    <div class="postal-wrap postal-body">
+      <ol class="postal-steps">
+        {copy.steps.map((step, index) => (
+          <li class="postal-step" id={`paso-${index + 1}`}>
+            <h2 class="postal-step-head">
+              <span class="postal-step-number">{index + 1}</span>
+              <span class="postal-step-title">{step.title}</span>
+              <time class="postal-step-when" datetime={DATES[index]}>{step.when}</time>
+            </h2>
+            <ul>
+              {step.items.map((item) => <li set:html={item} />)}
+            </ul>
+          </li>
+        ))}
+      </ol>
+
+      <section class="postal-notes" aria-labelledby="postal-notes-title">
+        <h2 id="postal-notes-title">{copy.noteTitle}</h2>
+        <div class="postal-notes-grid">
+          {copy.notes.map((note) => <p set:html={note} />)}
+        </div>
+      </section>
+
+      <ShareButtons url={url} title={copy.title} label={copy.share} labelFor={copy.shareOn} />
+    </div>
+
+    <footer class="postal-closing">
+      <div class="postal-wrap postal-closing-inner">
+        <div>
+          <p class="postal-closing-title">{copy.closing}</p>
+          <p class="postal-sources">
+            {copy.sources[0]}<a href={CORREOS_URL}>correos.es</a>{copy.sources[1]}<a href={OCE_URL}>{copy.oce}</a>{copy.sources[2]}
+          </p>
+        </div>
+        <img src="/img/logo.svg" alt={copy.logo} width="126" height="44" loading="lazy" decoding="async" />
+      </div>
+    </footer>
+  </div>
+</Base>
+
+<style>
+  .postal-wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .postal-hero {
+    padding: clamp(40px, 7vw, 72px) 0;
+    background: var(--color-red);
+    color: var(--color-text);
+  }
+
+  .postal-eyebrow {
+    margin: 0 0 20px;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  .postal-hero h1 {
+    margin: 0 0 20px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: clamp(48px, 9vw, 112px);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+  }
+
+  .postal-hero h1 span {
+    display: block;
+  }
+
+  .postal-intro {
+    max-width: 760px;
+    margin: 0;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: clamp(18px, 2.4vw, 24px);
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .postal-body {
+    padding-top: clamp(32px, 5vw, 56px);
+    padding-bottom: clamp(32px, 5vw, 56px);
+  }
+
+  .postal-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 0 0 48px;
+    padding: 0;
+    list-style: none;
+  }
+
+  .postal-step {
+    scroll-margin-top: calc(var(--header-height) + 16px);
+  }
+
+  .postal-step-head {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: baseline;
+    column-gap: 10px;
+    margin: 0 0 20px;
+    padding: 20px;
+    background: var(--color-green);
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  .postal-step-head *::selection {
+    background: var(--color-purple);
+  }
+  .postal-step-head *::-moz-selection {
+    background: var(--color-purple);
+  }
+  .postal-step-head *::-webkit-selection {
+    background: var(--color-purple);
+  }
+
+  .postal-step-number {
+    font-size: 56px;
+    line-height: 1;
+  }
+
+  .postal-step-title {
+    font-size: 30px;
+  }
+
+  .postal-step-when {
+    grid-column: 1 / -1;
+    margin-top: 8px;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: 17px;
+    line-height: 1.3;
+  }
+
+  .postal-step ul {
+    margin: 0;
+    padding-left: 20px;
+    list-style: disc;
+  }
+
+  .postal-step ul li,
+  .postal-notes p {
+    margin: 0 0 10px;
+    font-size: 17px;
+    line-height: 1.4;
+  }
+
+  .postal-notes {
+    margin: 0 0 40px;
+    padding: clamp(20px, 3vw, 32px);
+    border: 3px solid var(--color-text);
+  }
+
+  .postal-notes h2 {
+    margin: 0 0 20px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--color-red);
+  }
+
+  .postal-notes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 40px;
+  }
+
+  .postal-closing {
+    padding: 32px 0 0;
+  }
+
+  .postal-closing-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .postal-closing-title {
+    margin: 0 0 8px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: clamp(26px, 3vw, 34px);
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  .postal-sources {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .postal-sources a {
+    color: inherit;
+    font-weight: 700;
+  }
+
+  .postal-closing img {
+    flex: none;
+    width: 126px;
+    height: auto;
+  }
+
+  @media (max-width: 860px) {
+    .postal-steps {
+      grid-template-columns: 1fr;
+    }
+
+    .postal-notes-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .postal-closing-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>

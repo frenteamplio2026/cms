@@ -1,0 +1,162 @@
+backend:
+  name: turbo-github
+  turbo_site_id: 201e4743-66f2-40fb-9309-737352bbd266
+  branch: main
+  commit_messages:
+    create: '{{collection}}: crear "{{slug}}"'
+    update: '{{collection}}: editar "{{slug}}"'
+    delete: '{{collection}}: borrar "{{slug}}"'
+    uploadMedia: 'Imagen: subir "{{path}}"'
+    deleteMedia: 'Imagen: borrar "{{path}}"'
+
+publish_mode: simple
+i18n:
+  structure: multiple_folders
+  locales: [es, ca, gl, eu]
+  default_locale: es
+locale: es
+site_url: https://frenteamplio.info
+media_folder: src/assets/noticias
+public_folder: /uploads/noticias
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: noticias
+    label: Noticias
+    label_singular: Noticia
+    folder: src/content/noticias
+    extension: md
+    create: true
+    delete: true
+    slug: '{{fields.url}}'
+    summary: "{{draft | ternary('BORRADOR · ', '')}}{{title}} · {{date}} · editado por {{updated_by | default('—')}}"
+    sortable_fields: ['date', 'title']
+    view_filters:
+      - { label: Borradores, field: draft, pattern: true }
+    fields:
+      - { name: draft, label: Borrador, widget: boolean, default: false, required: false, hint: 'Mientras esté marcada, la noticia no se publica nunca, aunque tenga fecha futura y llegue esa hora. Al desmarcarla, si no has cambiado la fecha y ya ha pasado, se pone la de ese momento.' }
+      - { name: url, label: URL, widget: noticia-url, required: false, hint: 'Se fija al crear la noticia y no cambia aunque se edite el título.' }
+      - name: title
+        label: Título
+        widget: string
+        hint: 'Máximo 160 caracteres. Lo más importante, en los primeros 60: es lo que se ve en Google.'
+        pattern: ['^.{1,160}$', 'Máximo 160 caracteres']
+      - name: seo_title
+        label: Título para buscadores
+        widget: string
+        required: false
+        hint: 'Opcional. Unos 45 caracteres: Google muestra unos 60 y se le añade « – Frente Amplio». Si se deja vacío, se usa el título. En redes y en la página sale siempre el título.'
+        pattern: ['^.{0,70}$', 'Máximo 70 caracteres']
+      - { name: created_by, widget: hidden, required: false }
+      - { name: updated_by, widget: hidden, required: false }
+      - { name: was_draft, widget: hidden, required: false }
+      - { name: summary, label: Resumen, widget: text, hint: 'Se muestra bajo el titular y al compartir la noticia en redes.' }
+      - name: category
+        label: Categoría
+        widget: select
+        options:
+          - { label: Nota de prensa, value: press-release }
+          - { label: Comunicado, value: statement }
+      - { name: byline, label: Firma, widget: string, default: 'Prensa Frente Amplio' }
+      - { name: date, label: Fecha, widget: datetime, default: '', hint: 'Fecha y hora de publicación. Si es futura y no está en borrador, la noticia se publicará sola. No es instantáneo: aparece unos minutos después de la hora programada.' }
+      - { name: image, label: Imagen, widget: noticia-image, choose_url: false, hint: 'Mínimo 1600 px de ancho para que se vea nítida.' }
+      - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.' }
+      - { name: image_caption, label: Pie de foto, widget: string, hint: 'Se muestra bajo la foto. Puedes añadir el crédito: «… · Foto: Nombre Apellido».' }
+      - { name: hide_image, label: Ocultar imagen en detalle de la noticia, widget: boolean, default: false, required: false, hint: 'Si marcas este campo, la imagen no será visible dentro de la noticia' }
+      - { name: featured, label: Destacada, widget: boolean, default: false, required: false, hint: 'Si marcas esta casilla, la noticia se pondrá la primera independientemente de su fecha de publicación' }
+      - name: body
+        label: Contenido
+        widget: markdown
+        modes: [rich_text]
+        buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list]
+        editor_components: [html]
+
+  - name: medidas
+    label: Programa
+    label_singular: Medida
+    folder: src/content/medidas
+    extension: md
+    create: true
+    delete: true
+    slug: '{{fields.url}}'
+    i18n: true
+    media_folder: /src/assets/medidas
+    public_folder: /uploads/medidas
+    summary: "{{draft | ternary('BORRADOR · ', '')}}{{principal | ternary('★ ', '')}}{{title}} · {{category}} · editado por {{updated_by | default('—')}}"
+    sortable_fields: ['order', 'title']
+    view_groups:
+      - { label: Categoría, field: category }
+    view_filters:
+      - { label: Principales, field: principal, pattern: true }
+      - { label: Borradores, field: draft, pattern: true }
+    fields:
+      - { name: draft, label: Borrador, widget: boolean, default: false, required: false, hint: 'Mientras esté marcada, la medida no se publica.', i18n: duplicate }
+      - { name: url, label: URL, widget: noticia-url, required: false, hint: 'Se fija al guardar por primera vez la medida en este idioma y no cambia aunque se edite el título.', i18n: true }
+      - name: title
+        label: Título
+        i18n: true
+        widget: string
+        hint: 'El nombre de la medida, corto: sale en grande en la tarjeta.'
+        pattern: ['^.{1,160}$', 'Máximo 160 caracteres']
+      - { name: created_by, widget: hidden, required: false, i18n: duplicate }
+      - { name: updated_by, widget: hidden, required: false, i18n: duplicate }
+      - { name: summary, label: Resumen, widget: text, hint: 'Una o dos frases sobre de qué va la medida. Sale en la tarjeta, bajo el título y al compartir en redes.', i18n: true }
+      - { name: description, label: Descripción para buscadores, widget: text, required: false, hint: 'Opcional. Hasta 160 caracteres. Sale en Google y al compartir en redes en lugar del resumen.', i18n: true }
+      - name: category
+        label: Categoría
+        i18n: duplicate
+        widget: select
+        options:
+          - { label: Garantizar el derecho a la vivienda, value: vivienda }
+          - { label: Transición ecológica, value: cambio-climatico }
+          - { label: Servicios públicos de calidad, value: sanidad }
+          - { label: Reforma fiscal, value: impuestos }
+          - { label: 'Salarios y pensiones dignos, precios asequibles', value: trabajo }
+          - { label: 'Seguridad humana, paz, solidaridad y Europa', value: exterior }
+          - { label: Derechos sociales para una vida digna, value: derechos-sociales }
+          - { label: Estado emprendedor y política industrial, value: emprendimiento-industria }
+          - { label: 'Agricultura, ganadería y pesca sostenibles', value: agricultura }
+          - { label: Despoblación e insularidad, value: despoblacion }
+          - { label: Empleo público de calidad, value: empleo-publico }
+          - { label: Financiación autonómica y vertebración territorial, value: territorios }
+          - { label: Ayuntamientos con recursos y autonomía, value: municipalismo }
+          - { label: Democracia económica, value: economia }
+          - { label: Poder digital y pluralismo informativo, value: democracia-digital }
+          - { label: Igualdad y más derechos, value: igualdad }
+          - { label: Migraciones y antirracismo, value: migraciones }
+          - { label: Democracia avanzada, value: democracia }
+      - { name: principal, label: Medida principal, widget: boolean, default: false, required: false, hint: 'Si marcas este campo, la noticia aparecerá en las medidas principales de la página del programa', i18n: duplicate }
+      - { name: portada, label: En portada, widget: boolean, default: false, required: false, hint: 'Si marcas este campo, la medida aparecerá en la portada (Home).', i18n: duplicate }
+      - { name: order, label: Orden, widget: number, value_type: int, required: false, hint: 'Las medidas con número más bajo salen primero. Sin número, van al final, por orden alfabético.', i18n: duplicate }
+      - { name: image, label: Imagen, widget: noticia-image, choose_url: false, required: false, hint: 'Para la tarjeta y para compartir en redes. Mínimo 1200 px de ancho. Sin imagen, la tarjeta lleva un bloque naranja.', i18n: duplicate }
+      - { name: image_alt, label: Texto alternativo de la imagen, widget: string, required: false, hint: 'Qué se ve en la foto. Si lo dejas vacío, se usa el resumen.', i18n: true }
+      - name: key_data
+        label: Datos clave
+        i18n: true
+        widget: markdown
+        required: false
+        hint: 'Opcional. Se muestra antes del texto de la medida.'
+        modes: [rich_text]
+        buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list]
+        editor_components: []
+      - name: body
+        label: Texto
+        i18n: true
+        widget: markdown
+        modes: [rich_text]
+        buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list]
+        editor_components: []
+      - name: faq
+        label: Preguntas y respuestas
+        i18n: true
+        label_singular: pregunta
+        widget: list
+        required: false
+        summary: '{{fields.question}}'
+        hint: 'Salen al final de la medida, en desplegables. Buscadores y asistentes de IA citan cada respuesta suelta, fuera de la página: escríbelas para que se entiendan solas.'
+        fields:
+          - { name: question, label: Pregunta, widget: string, i18n: true, hint: 'Como la haría la gente, con sus palabras. Por ejemplo: «¿Cuánto pagaría una persona con un sueldo normal?»' }
+          - { name: answer, label: Respuesta, widget: text, i18n: true, hint: 'La primera frase responde directamente. Nombra al Frente Amplio y la medida en vez de «esta medida» y da datos concretos: cifras, plazos y a quién afecta. Texto sin formato; deja una línea en blanco entre párrafos.' }

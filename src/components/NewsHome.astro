@@ -1,0 +1,39 @@
+---
+// Sección de noticias de la Home. Si no hay noticias, no se muestra.
+import NewsCard from './NewsCard.vue';
+import { withBase } from '../lib/url';
+import { CATEGORIES, altOf, formatDate, getHomeNoticias, imagesOf, urlOf } from '../lib/news';
+import '../styles/news.css';
+
+const {
+  title = 'Últimas noticias',
+  moreLabel = 'Ver todas las noticias →',
+} = Astro.props;
+
+const noticias = await Promise.all(
+  (await getHomeNoticias()).map(async (n) => ({ n, images: await imagesOf(n) })),
+);
+---
+{noticias.length > 0 && (
+  <section class="news-home" aria-labelledby="news-home-title">
+    <div class="news-shell news-shell-wide">
+      <h2 id="news-home-title">{title}</h2>
+      <div class="news-grid">
+        {noticias.map(({ n, images }) => (
+          <NewsCard
+            title={n.data.title}
+            href={withBase(urlOf(n))}
+            date={n.data.date.toISOString()}
+            dateText={formatDate(n.data.date)}
+            category={n.data.category}
+            categoryLabel={n.data.category && CATEGORIES[n.data.category]}
+            thumb={images?.thumb}
+            alt={altOf(n)}
+            heading={3}
+          />
+        ))}
+      </div>
+      <p class="news-home-more"><a class="news-back link" href={withBase('/noticias/')}>{moreLabel}</a></p>
+    </div>
+  </section>
+)}

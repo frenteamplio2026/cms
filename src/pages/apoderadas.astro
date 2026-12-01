@@ -1,0 +1,16 @@
+---
+import ApoderadoPage from '../components/ApoderadoPage.astro';
+import GuiaApoderadoEs from '../components/GuiaApoderadoEs.astro';
+import { APODERADO_PATHS } from '../lib/i18n';
+
+const path = APODERADO_PATHS.es;
+---
+<ApoderadoPage
+  lang="es"
+  title="Guía de apoderado/a"
+  description="Guía para apoderadas e interventores de Frente Amplio durante la jornada electoral del 29 de noviembre."
+  canonical={path}
+  translations={APODERADO_PATHS}
+>
+  <GuiaApoderadoEs />
+</ApoderadoPage>

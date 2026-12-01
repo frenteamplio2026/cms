@@ -1,0 +1,68 @@
+---
+import JsonLd from '../../components/JsonLd.astro';
+import { homePage } from '../../lib/organization';
+import NewsHome from '../../components/NewsHome.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import Hero from '../../components/Hero.astro';
+import { participatePath } from '../../lib/i18n';
+import Banner from '../../components/Banner.astro';
+import ProgramHome from '../../components/ProgramHome.astro';
+import CalculatorHome from '../../components/CalculatorHome.astro';
+import CandidatureHome from '../../components/CandidatureHome.astro';
+import ParticipateHome from '../../components/ParticipateHome.astro';
+---
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Front Ampli – Eleccions generals 29N</title>
+  <meta name="description" content="Un vot com una casa. El Front Ampli, amb Ada Colau com a candidata, es presenta a les eleccions generals del 29 de novembre. Dona suport a la campanya.">
+  <meta property="og:locale" content="ca_ES">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Front Ampli">
+  <meta property="og:title" content="Front Ampli – Eleccions generals 29N">
+  <meta property="og:description" content="Un vot com una casa. El Front Ampli, amb Ada Colau com a candidata, es presenta a les eleccions generals del 29 de novembre. Dona suport a la campanya.">
+  <meta property="og:url" content="https://frenteamplio.info/cat/">
+  <meta property="og:image" content="https://frenteamplio.info/img/og-ca.jpg">
+  <meta property="og:image:alt" content="Front Ampli">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Frente_Amplio_">
+  <link rel="canonical" href="https://frenteamplio.info/cat/">
+  <link rel="alternate" hreflang="es" href="https://frenteamplio.info/">
+  <link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/">
+  <link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/">
+  <link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/">
+  <link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/">
+  <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png?v=2" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg?v=2" />
+  <link rel="shortcut icon" href="/favicon/favicon.ico?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png?v=2" />
+  <meta name="apple-mobile-web-app-title" content="Front Ampli" />
+  <link rel="manifest" href="/favicon/site.webmanifest" />
+  <link rel="preload" href="/fonts/MarrSans/MarrSans-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/css/style.css?v=2" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/css/style.css?v=2"></noscript>
+  <link rel="preload" as="image" href="/img/hero1.webp" type="image/webp" fetchpriority="high">
+  <JsonLd nodes={[homePage('/cat/', 'ca', 'Front Ampli – Eleccions generals 29N', "Un vot com una casa. El Front Ampli, amb Ada Colau com a candidata, es presenta a les eleccions generals del 29 de novembre. Dona suport a la campanya.")]} />
+</head>
+
+<body class="body-home">
+  <Header lang="ca" />
+
+  <main>
+    <Hero lang="ca" title="Un vot com una casa" imageLabel="Imatge principal" caption={['Ada Colau,', 'candidata del', 'Front Ampli']} cta={{ label: 'Participa en la campanya', href: participatePath('ca') }} />
+    <Banner lang="ca" />
+    <ProgramHome lang="ca" />
+    <CalculatorHome lang="ca" />
+    <CandidatureHome lang="ca" />
+    <ParticipateHome lang="ca" />
+    <NewsHome title="Últimes notícies" moreLabel="Veure totes les notícies →" />
+  </main>
+
+  <Footer lang="ca" showJoin={false} />
+</body>
+</html>

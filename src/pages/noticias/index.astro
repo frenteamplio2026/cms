@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsCard from '../../components/NewsCard.vue';
+import { withBase } from '../../lib/url';
+import { CATEGORIES, altOf, formatDate, getNoticias, imagesOf, urlOf } from '../../lib/news';
+import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../../lib/organization';
+
+const description = 'Notas de prensa y comunicados del Frente Amplio.';
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPage('/noticias/', { '@type': 'CollectionPage', name: 'Noticias', description }),
+    breadcrumbs([['Inicio', '/'], ['Noticias', '/noticias/']]),
+    WEBSITE,
+    ORGANIZATION,
+  ],
+};
+
+const noticias = await Promise.all(
+  (await getNoticias()).map(async (n) => ({ n, images: await imagesOf(n) })),
+);
+---
+<Base title="Noticias" description={description}>
+  <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
+  <section class="news-shell news-shell-wide">
+    <header class="news-list-head">
+      <h1>Noticias</h1>
+    </header>
+    {noticias.length === 0 && <p>Todavía no hay noticias.</p>}
+    <div class="news-grid">
+      {noticias.map(({ n, images }) => (
+        <NewsCard
+          title={n.data.title}
+          href={withBase(urlOf(n))}
+          date={n.data.date.toISOString()}
+          dateText={formatDate(n.data.date)}
+          category={n.data.category}
+          categoryLabel={n.data.category && CATEGORIES[n.data.category]}
+          thumb={images?.thumb}
+          alt={altOf(n)}
+        />
+      ))}
+    </div>
+  </section>
+</Base>

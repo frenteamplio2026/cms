@@ -1,0 +1,88 @@
+---
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const heading = {
+  es: 'Fuerzas involucradas',
+  ca: 'Forces implicades',
+  gl: 'Forzas involucradas',
+  eu: 'Parte hartzen duten indarrak',
+}[lang];
+const parties = [
+  { name: 'Alternativa Republicana', file: 'Alternativa Republicana.png' },
+  { name: 'Batzarre', file: 'Batzarre.png' },
+  { name: 'CHA', file: 'Cha.png' },
+  { name: 'Comuns', file: 'Comuns.png' },
+  { name: 'IAS', file: 'IAS.png' },
+  { name: 'Iniciativa', file: 'Iniciativa.png' },
+  { name: 'Izquierda Unida', file: 'iu.png' },
+  { name: 'Más Madrid', file: 'Mas Madrid.png' },
+  { name: 'Recortes Cero', file: 'Recortes Cero.png' },
+  { name: 'Somos Asturies', file: 'Somos Asturies.png' },
+  { name: 'Sumar', file: 'Sumar.png' },
+  { name: 'Verde Equo', file: 'Verde Equo.png' },
+];
+---
+
+<section class="parties" aria-labelledby="parties-title">
+  <h3 id="parties-title">{heading}</h3>
+  <ul class="parties-grid">
+    {parties.map((party) => (
+      <li><img src={`/img/about/${encodeURIComponent(party.file)}`} alt={party.name} loading="lazy" /></li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  .parties {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px 122px;
+  }
+
+  .parties h3 {
+    margin: 0 0 40px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .parties-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .parties-grid li {
+    display: flex;
+    justify-content: center;
+  }
+
+  .parties-grid img {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    height: 100px;
+    object-fit: contain;
+  }
+
+  @media (max-width: 600px) {
+    .parties-grid {
+      gap: 20px;
+      grid-template-columns: 1fr;
+    }
+
+    .parties-grid img {
+      height: 72px;
+    }
+  }
+</style>

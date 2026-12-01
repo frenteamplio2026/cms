@@ -1,0 +1,115 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { withBase } from '../../lib/url';
+import {
+  CATEGORIES, FULL_SIZES, altOf, captionOf, descriptionOf, formatDate, formatTime, getNoticias,
+  imagesOf, modifiedOf, modifiedText, slugOf, urlOf, type Noticia,
+} from '../../lib/news';
+import { ORGANIZATION, ORGANIZATION_ID, WEBSITE, breadcrumbs, jsonLd, webPage } from '../../lib/organization';
+
+export async function getStaticPaths() {
+  const noticias = await getNoticias();
+  return noticias.map((n) => ({ params: { slug: slugOf(n) }, props: { noticia: n } }));
+}
+
+const { noticia } = Astro.props as { noticia: Noticia };
+const { Content } = await render(noticia);
+const { title, seo_title, summary, category, byline, date, hide_image } = noticia.data;
+const modified = modifiedOf(noticia);
+const images = await imagesOf(noticia);
+const description = descriptionOf(noticia);
+const url = new URL(Astro.url.pathname, Astro.site).href;
+
+const article = {
+  '@type': 'NewsArticle',
+  headline: title,
+  description,
+  ...(images && { image: [new URL(images.og.src, Astro.site).href, new URL(images.full.src, Astro.site).href] }),
+  datePublished: date.toISOString(),
+  dateModified: (modified ?? date).toISOString(),
+  ...(category && { articleSection: CATEGORIES[category] }),
+  inLanguage: 'es',
+  mainEntityOfPage: { '@id': `${url}#webpage` },
+  // La firma es la coalición o un equipo suyo, como «Prensa Frente Amplio».
+  author: byline === ORGANIZATION.name
+    ? { '@id': ORGANIZATION_ID }
+    : { '@type': 'Organization', name: byline, parentOrganization: { '@id': ORGANIZATION_ID } },
+  publisher: { '@id': ORGANIZATION_ID },
+};
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPage(urlOf(noticia), {
+      name: title,
+      description,
+      datePublished: date.toISOString(),
+      dateModified: (modified ?? date).toISOString(),
+    }),
+    article,
+    breadcrumbs([['Inicio', '/'], ['Noticias', '/noticias/'], [title, urlOf(noticia)]]),
+    WEBSITE,
+    ORGANIZATION,
+  ],
+};
+---
+<Base
+  title={title}
+  searchTitle={seo_title}
+  description={description}
+  image={images?.og.src}
+  type="article"
+  published={date}
+  modified={modified}
+>
+  <Fragment slot="head">
+    {images && !hide_image && (
+      <link rel="preload" as="image" type="image/webp" imagesrcset={images.full.webp} imagesizes={FULL_SIZES}>
+    )}
+    <script type="application/ld+json" set:html={jsonLd(graph)} />
+  </Fragment>
+
+  <article class="news-shell" data-category={category}>
+    <header class="news-head">
+      {category && <p class="news-category">{CATEGORIES[category]}</p>}
+      <h1>{title}</h1>
+      <p class="subtitle">{summary}</p>
+      <p class="news-byline">
+        <span class="news-byline-author">{byline}</span>{" · "}
+        <time datetime={date.toISOString()}>{formatDate(date)}, {formatTime(date)}</time>
+        {modified && (
+          <>
+            <br>
+            <time datetime={modified.toISOString()}>{modifiedText(date, modified)}</time>
+          </>
+        )}
+      </p>
+    </header>
+
+    {images && !hide_image && (
+      <figure class="news-figure">
+        <picture>
+          <source type="image/webp" srcset={images.full.webp} sizes={FULL_SIZES}>
+          <img
+            src={images.full.src}
+            srcset={images.full.jpg}
+            sizes={FULL_SIZES}
+            width={images.full.width}
+            height={images.full.height}
+            alt={altOf(noticia)}
+            fetchpriority="high"
+          >
+        </picture>
+        {captionOf(noticia) && <figcaption>{captionOf(noticia)}</figcaption>}
+      </figure>
+    )}
+
+    <div class="news-body">
+      <Content />
+    </div>
+
+    <footer class="news-foot">
+      <a class="news-back link" href={withBase('/noticias/')}>← Todas las noticias</a>
+    </footer>
+  </article>
+</Base>

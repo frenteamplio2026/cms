@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Administración – Frente Amplio</title>
+  <link href="./config.yml" type="text/yaml" rel="cms-config-url">
+  <style>
+    button.e288rjk2 { display: none; }
+  </style>
+</head>
+<body>
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    function hideLocaleCopy() {
+      if (!location.hash.startsWith('#/collections/medidas/')) return;
+      for (const button of document.querySelectorAll('[role="button"]')) {
+        if (button.textContent.trim() === 'Fill in from another locale') {
+          const dropdown = button.parentElement?.parentElement?.parentElement;
+          if (dropdown) dropdown.hidden = true;
+        }
+      }
+    }
+
+    new MutationObserver(hideLocaleCopy).observe(document.body, { childList: true, subtree: true });
+    window.addEventListener('hashchange', hideLocaleCopy);
+    hideLocaleCopy();
+
+    const STOPWORDS = new Set(('a al ante bajo con contra de del desde durante e el en entre es ha han hacia hasta ' +
+      'la las le les lo los mas o para pero por que se segun sin sobre su sus tras u un una unas unos y ya').split(' '));
+    const MAX_WORDS = 10;
+
+    function shortUrl(title) {
+      const words = title.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().match(/[a-z0-9]+/g) || [];
+      const useful = words.filter((w) => !STOPWORDS.has(w));
+      return (useful.length >= 3 ? useful : words).slice(0, MAX_WORDS).join('-');
+    }
+
+    const time = (value) => (value ? new Date(value).getTime() : NaN);
+    const isoString = (value) => (value instanceof Date ? value.toISOString() : String(value || ''));
+
+    function publishDate(data) {
+      const date = data.get('date');
+      if (data.get('draft')) return data.set('was_draft', isoString(date));
+      if (!data.get('was_draft')) return data.delete('was_draft');
+      const untouched = time(date) === time(data.get('was_draft'));
+      if (untouched && time(date) < Date.now()) {
+        data = data.set('date', new Date(Math.floor(Date.now() / 60000) * 60000).toISOString());
+      }
+      return data.delete('was_draft');
+    }
+
+    function sessionEmail() {
+      try {
+        const user = JSON.parse(localStorage.getItem('decap-cms-user')) || {};
+        return user.user_email || user.email || '';
+      } catch {
+        return '';
+      }
+    }
+
+    const PROGRAM_TEXT = {
+      es: {
+        prefix: '', back: '← Todo el programa', faq: 'Preguntas y respuestas', keyData: 'Los datos clave',
+        categories: {
+          vivienda: 'Garantizar el derecho a la vivienda', 'cambio-climatico': 'Transición ecológica', sanidad: 'Servicios públicos de calidad', impuestos: 'Reforma fiscal', trabajo: 'Salarios y pensiones dignos, precios asequibles', exterior: 'Seguridad humana, paz, solidaridad y Europa',
+          'derechos-sociales': 'Derechos sociales para una vida digna', 'emprendimiento-industria': 'Estado emprendedor y política industrial', agricultura: 'Agricultura, ganadería y pesca sostenibles', despoblacion: 'Despoblación e insularidad',
+          'empleo-publico': 'Empleo público de calidad', territorios: 'Financiación autonómica y vertebración territorial', municipalismo: 'Ayuntamientos con recursos y autonomía', economia: 'Democracia económica',
+          'democracia-digital': 'Poder digital y pluralismo informativo', igualdad: 'Igualdad y más derechos', migraciones: 'Migraciones y antirracismo', democracia: 'Democracia avanzada',
+        },
+      },
+      ca: {
+        prefix: 'cat/', back: '← Tot el programa', faq: 'Preguntes i respostes', keyData: 'Les dades clau',
+        categories: {
+          vivienda: "Garantir el dret a l'habitatge", 'cambio-climatico': 'Transició ecològica', sanidad: 'Serveis públics de qualitat', impuestos: 'Reforma fiscal', trabajo: 'Salaris i pensions dignes, preus assequibles', exterior: 'Seguretat humana, pau, solidaritat i Europa',
+          'derechos-sociales': 'Drets socials per a una vida digna', 'emprendimiento-industria': 'Estat emprenedor i política industrial', agricultura: 'Agricultura, ramaderia i pesca sostenibles', despoblacion: 'Despoblament i insularitat',
+          'empleo-publico': 'Ocupació pública de qualitat', territorios: 'Finançament autonòmic i vertebració territorial', municipalismo: 'Ajuntaments amb recursos i autonomia', economia: 'Democràcia econòmica',
+          'democracia-digital': 'Poder digital i pluralisme informatiu', igualdad: 'Igualtat i més drets', migraciones: 'Migracions i antiracisme', democracia: 'Democràcia avançada',
+        },
+      },
+      gl: {
+        prefix: 'gal/', back: '← Todo o programa', faq: 'Preguntas e respostas', keyData: 'Os datos clave',
+        categories: {
+          vivienda: 'Garantir o dereito á vivenda', 'cambio-climatico': 'Transición ecolóxica', sanidad: 'Servizos públicos de calidade', impuestos: 'Reforma fiscal', trabajo: 'Salarios e pensións dignos, prezos accesibles', exterior: 'Seguridade humana, paz, solidariedade e Europa',
+          'derechos-sociales': 'Dereitos sociais para unha vida digna', 'emprendimiento-industria': 'Estado emprendedor e política industrial', agricultura: 'Agricultura, gandaría e pesca sostibles', despoblacion: 'Despoboamento e insularidade',
+          'empleo-publico': 'Emprego público de calidade', territorios: 'Financiamento autonómico e vertebración territorial', municipalismo: 'Concellos con recursos e autonomía', economia: 'Democracia económica',
+          'democracia-digital': 'Poder dixital e pluralismo informativo', igualdad: 'Igualdade e máis dereitos', migraciones: 'Migracións e antirracismo', democracia: 'Democracia avanzada',
+        },
+      },
+      eu: {
+        prefix: 'eu/', back: '← Programa osoa', faq: 'Galderak eta erantzunak', keyData: 'Datu nagusiak',
+        categories: {
+          vivienda: 'Etxebizitzarako eskubidea bermatzea', 'cambio-climatico': 'Trantsizio ekologikoa', sanidad: 'Kalitatezko zerbitzu publikoak', impuestos: 'Erreforma fiskala', trabajo: 'Soldata eta pentsio duinak, prezio eskuragarriak', exterior: 'Giza segurtasuna, bakea, elkartasuna eta Europa',
+          'derechos-sociales': 'Bizitza duin baterako eskubide sozialak', 'emprendimiento-industria': 'Estatu ekintzailea eta industria-politika', agricultura: 'Nekazaritza, abeltzaintza eta arrantza jasangarriak', despoblacion: 'Despopulazioa eta uharte-izaera',
+          'empleo-publico': 'Kalitatezko enplegu publikoa', territorios: 'Autonomia-erkidegoen finantzaketa eta lurralde-egituraketa', municipalismo: 'Baliabideak eta autonomia dituzten udalak', economia: 'Demokrazia ekonomikoa',
+          'democracia-digital': 'Botere digitala eta informazio-aniztasuna', igualdad: 'Berdintasuna eta eskubide gehiago', migraciones: 'Migrazioak eta arrazakeriaren aurkako borroka', democracia: 'Demokrazia aurreratua',
+        },
+      },
+    };
+
+    function previewLocale(entry) {
+      const data = entry.get('data');
+      return ['ca', 'gl', 'eu'].find((locale) => entry.getIn(['i18n', locale, 'data']) === data) || 'es';
+    }
+    const PROGRAM_RESERVED = {
+      es: ['vivienda', 'cambio-climatico', 'sanidad', 'impuestos', 'trabajo', 'exterior', 'derechos-sociales', 'emprendimiento-industria', 'agricultura', 'despoblacion', 'empleo-publico', 'territorios', 'municipalismo', 'economia', 'democracia-digital', 'igualdad', 'migraciones', 'democracia', 'todas', 'principales'],
+      ca: ['habitatge', 'canvi-climatic', 'sanitat', 'impostos', 'treball', 'exterior', 'drets-socials', 'emprenedoria-industria', 'agricultura', 'despoblament', 'ocupacio-publica', 'territoris', 'municipalisme', 'economia', 'democracia-digital', 'igualtat', 'migracions', 'democracia', 'totes', 'principals'],
+      gl: ['vivenda', 'cambio-climatico', 'sanidade', 'impostos', 'traballo', 'exterior', 'dereitos-sociais', 'emprendemento-industria', 'agricultura', 'despoboamento', 'emprego-publico', 'territorios', 'municipalismo', 'economia', 'democracia-digital', 'igualdade', 'migracions', 'democracia', 'todas', 'principais'],
+      eu: ['etxebizitza', 'klima-aldaketa', 'osasuna', 'zergak', 'lana', 'kanpo-politika', 'gizarte-eskubideak', 'ekintzailetza-industria', 'nekazaritza', 'despopulazioa', 'enplegu-publikoa', 'lurraldeak', 'udalismoa', 'ekonomia', 'demokrazia-digitala', 'berdintasuna', 'migrazioak', 'demokrazia', 'guztiak', 'nagusiak'],
+    };
+
+    function newUrl(collection, title, locale = 'es') {
+      const url = shortUrl(title || '');
+      return collection === 'medidas' && PROGRAM_RESERVED[locale].includes(url) ? `${url}-1` : url;
+    }
+
+    function translationUrls(entry) {
+      let result = entry;
+      for (const locale of ['ca', 'gl', 'eu']) {
+        const data = result.getIn(['i18n', locale, 'data']);
+        if (data && data.get('title') && !data.get('url')) {
+          result = result.setIn(['i18n', locale, 'data', 'url'], newUrl('medidas', data.get('title'), locale));
+        }
+      }
+      return result;
+    }
+
+    CMS.registerEventListener({
+      name: 'preSave',
+      handler: ({ author, entry }) => {
+        let data = entry.get('data');
+        const name = author?.name || author?.login || '';
+        const email = sessionEmail();
+        const who = name && email && name !== email ? `${name} <${email}>` : name || email;
+        if (entry.get('newRecord')) {
+          if (!data.get('url')) data = data.set('url', newUrl(entry.get('collection'), data.get('title')));
+          if (who) data = data.set('created_by', who);
+        }
+        if (who) data = data.set('updated_by', who);
+        if (entry.get('collection') === 'noticias') return publishDate(data);
+        if (entry.get('collection') === 'medidas') return translationUrls(entry.set('data', data));
+        return data;
+      },
+    });
+
+    const CATEGORIES = { 'press-release': 'Nota de prensa', statement: 'Comunicado' };
+    const TZ = 'Europe/Madrid';
+    const dateFormat = new Intl.DateTimeFormat('es-ES', { timeZone: TZ, day: 'numeric', month: 'long', year: 'numeric' });
+    const timeFormat = new Intl.DateTimeFormat('es-ES', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hour12: false });
+
+    CMS.registerPreviewStyle(new URL('../css/style.css?v=2', location.href).href);
+    CMS.registerPreviewStyle(new URL('preview.css', location.href).href);
+
+    function urlSlug(name) {
+      return name
+        .replace(/^\d{4}-\d{2}-\d{2}-/, '')
+        .normalize('NFD')
+        .replace(/[̀-ͯ]/g, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-|-$/g, '');
+    }
+
+    function previewUrl(entry) {
+      const data = entry.get('data');
+      const isNew = entry.get('newRecord');
+      const name = isNew ? data.get('url') || newUrl(entry.get('collection'), data.get('title')) : entry.get('slug') || '';
+      const slug = urlSlug(name);
+      if (entry.get('collection') !== 'medidas') {
+        return slug && { href: new URL(`../noticias/${slug}/`, location.href).href, isNew };
+      }
+      const locale = previewLocale(entry);
+      const localeSlug = locale === 'es' ? slug : urlSlug(data.get('url') || newUrl('medidas', data.get('title'), locale));
+      return localeSlug && { href: new URL(`../${PROGRAM_TEXT[locale].prefix}programa/${localeSlug}/`, location.href).href, isNew };
+    }
+
+    const URL_STYLE = {
+      margin: '0 auto', padding: '12px 16px', maxWidth: 960, font: '14px/1.4 system-ui, sans-serif',
+      background: '#f4f4f5', color: '#3f3f46', borderRadius: 8, wordBreak: 'break-all',
+    };
+
+    const UrlControl = createClass({
+      render() {
+        const entry = this.props.entry;
+        const text = entry.get('newRecord')
+          ? 'Se fijará al guardar por primera vez, con las palabras clave del título. Hasta entonces, se ve en la vista previa.'
+          : previewUrl(entry)?.href;
+        return h('div', { className: this.props.classNameWrapper, style: { wordBreak: 'break-all' } }, text);
+      },
+    });
+
+    CMS.registerWidget('noticia-url', UrlControl, () => null);
+
+    const MEDIA_FOLDERS = ['src/assets/noticias/', 'src/assets/medidas/'];
+    const Backend = CMS.getBackend('turbo-github')?.BackendClass;
+    const deleteFiles = Backend?.prototype.deleteFiles;
+    if (deleteFiles) {
+      Backend.prototype.deleteFiles = function (paths, ...rest) {
+        if (paths.some((path) => MEDIA_FOLDERS.some((folder) => path.startsWith(folder)))) {
+          return Promise.reject(new Error('no se pueden borrar imágenes desde el CMS. Cambia la imagen en la noticia o la medida y deja la antigua.'));
+        }
+        return deleteFiles.call(this, paths, ...rest);
+      };
+    } else {
+      console.error('No se ha podido bloquear el borrado de imágenes: ha cambiado el backend de Decap.');
+    }
+
+    const IMAGE_EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp', 'gif', 'avif'];
+    const persistMedia = Backend?.prototype.persistMedia;
+    if (persistMedia) {
+      Backend.prototype.persistMedia = function (file, ...rest) {
+        const name = String(file?.path || file?.fileObj?.name || '');
+        const dot = name.lastIndexOf('.');
+        const extension = dot >= 0 ? name.slice(dot + 1).toLowerCase() : '';
+        const type = file?.fileObj?.type;
+        const isImage = IMAGE_EXTENSIONS.includes(extension) && (!type || type.startsWith('image/'));
+        if (!isImage) {
+          return Promise.reject(new Error('solo se pueden subir imágenes (JPG, PNG, WebP, GIF o AVIF).'));
+        }
+        return persistMedia.call(this, file, ...rest);
+      };
+    } else {
+      console.error('No se ha podido limitar la subida a imágenes: ha cambiado el backend de Decap.');
+    }
+
+    const fileName = (path) => (path ? String(path).split('/').pop() : path);
+    const ImageWidget = CMS.getWidget('image');
+
+    const ImageControl = createClass({
+      componentWillUnmount() {
+        clearTimeout(this.retry);
+      },
+      getAsset(path, field) {
+        const asset = this.props.getAsset(fileName(path), field);
+        if (asset && asset.path === 'empty.svg') {
+          clearTimeout(this.retry);
+          this.retry = setTimeout(() => this.forceUpdate(), 300);
+        }
+        return asset;
+      },
+      render() {
+        return h(ImageWidget.control, { ...this.props, getAsset: (path, field) => this.getAsset(path, field) });
+      },
+    });
+
+    CMS.registerWidget('noticia-image', ImageControl, ImageWidget.preview);
+
+    const NoticiaPreview = createClass({
+      render() {
+        const { entry, widgetFor, getAsset } = this.props;
+        const data = entry.get('data');
+        const category = data.get('category');
+        const date = data.get('date') ? new Date(data.get('date')) : null;
+        const image = data.get('image');
+        const caption = (data.get('image_caption') || '').trim();
+        const alt = (data.get('image_alt') || '').trim() || data.get('summary');
+        const url = previewUrl(entry);
+        return h('div', null,
+          url && h('p', { style: URL_STYLE },
+            h('strong', null, 'URL: '), url.href,
+            url.isNew && ' (si ya hay otra con esta URL, se le añadirá «-1»)',
+          ),
+          h('article', { className: 'news-shell', 'data-category': category },
+          h('header', { className: 'news-head' },
+            category && h('p', { className: 'news-category' }, CATEGORIES[category]),
+            h('h1', null, data.get('title')),
+            h('p', { className: 'subtitle' }, data.get('summary')),
+            h('p', { className: 'news-byline' },
+              h('span', { className: 'news-byline-author' }, data.get('byline')),
+              date && !isNaN(date) && ' · ',
+              date && !isNaN(date) && h('time', null, `${dateFormat.format(date)}, ${timeFormat.format(date)}h`),
+            ),
+          ),
+          image && !data.get('hide_image') && h('figure', { className: 'news-figure' },
+            h('img', { src: String(getAsset(fileName(image))), alt }),
+            caption && h('figcaption', null, caption),
+          ),
+          h('div', { className: 'news-body' }, widgetFor('body')),
+          ),
+        );
+      },
+    });
+
+    CMS.registerPreviewTemplate('noticias', NoticiaPreview);
+
+    const MedidaPreview = createClass({
+      render() {
+        const { entry, widgetFor } = this.props;
+        const data = entry.get('data');
+        const faq = data.get('faq');
+        const items = faq && faq.toJS ? faq.toJS() : [];
+        const url = previewUrl(entry);
+        const text = PROGRAM_TEXT[previewLocale(entry)];
+        if (!data.get('title')) {
+          return h('p', { style: URL_STYLE }, 'Sin traducir: esta medida no se publica en este idioma hasta que tenga título, resumen y texto.');
+        }
+        return h('div', null,
+          url && h('p', { style: URL_STYLE }, h('strong', null, 'URL: '), url.href),
+          h('div', { className: 'measure-band' },
+            h('div', { className: 'measure-column measure-band-nav' },
+              h('span', { className: 'measure-back' }, text.back),
+              data.get('category') && h('span', { className: 'program-tag' }, text.categories[data.get('category')]),
+            ),
+          ),
+          h('article', { className: 'measure-column measure' },
+            h('header', { className: 'measure-head' },
+              h('h1', null, data.get('title')),
+              h('p', { className: 'measure-summary' }, data.get('summary')),
+            ),
+            data.get('key_data') && String(data.get('key_data')).trim() && h('div', { className: 'measure-key-data' },
+              h('h3', null, text.keyData),
+              widgetFor('key_data'),
+            ),
+            h('div', { className: 'measure-body' }, widgetFor('body')),
+            items.length > 0 && h('section', { className: 'faq' },
+              h('h2', null, text.faq),
+              items.map((item, i) => h('details', { className: 'faq-item', key: i, open: true },
+                h('summary', null, h('h3', { className: 'faq-question' }, item.question), h('span', { className: 'faq-icon' })),
+                h('div', { className: 'faq-answer' },
+                  String(item.answer || '').split(/\n\s*\n/).filter((p) => p.trim()).map((p, j) => h('p', { key: j }, p.trim())),
+                ),
+              )),
+            ),
+          ),
+        );
+      },
+    });
+
+    CMS.registerPreviewTemplate('medidas', MedidaPreview);
+
+    // Las líneas en blanco cortarían el bloque HTML en markdown, así que se eliminan.
+    CMS.registerEditorComponent({
+      id: 'html',
+      label: 'HTML (vídeo, embed…)',
+      fields: [{ name: 'code', label: 'Código HTML', widget: 'text', hint: 'Por ejemplo, el iframe de YouTube. Se inserta tal cual.' }],
+      pattern: /^<div class="embed">\n([\s\S]*?)\n<\/div><!--embed-->$/,
+      fromBlock: (match) => ({ code: match[1] }),
+      toBlock: ({ code }) => `<div class="embed">\n${String(code || '').trim().replace(/\n\s*\n/g, '\n')}\n</div><!--embed-->`,
+      toPreview: ({ code }) => `<div class="embed">${code || ''}</div>`,
+    });
+  </script>
+</body>
+</html>

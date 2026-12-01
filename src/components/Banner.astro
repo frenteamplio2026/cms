@@ -1,0 +1,121 @@
+---
+import { aboutPath } from '../lib/i18n';
+import Marquee from './Marquee.astro';
+
+interface Props {
+  lang: 'es' | 'ca' | 'gl' | 'eu';
+}
+
+const { lang } = Astro.props;
+const parties = [
+  { src: '/img/parties/comuns.svg', alt: 'Comuns', width: 200 },
+  { src: '/img/parties/masmadrid.svg', alt: 'Más Madrid', width: 109 },
+  { src: '/img/parties/iu.svg', alt: 'Izquierda Unida', width: 150 },
+  { src: '/img/parties/sumar.svg', alt: 'Movimiento Sumar', width: 150 },
+  { src: '/img/parties/cha.svg', alt: 'Chunta Aragonesista', width: 87 },
+  { src: '/img/parties/izquierdaasturiana.svg', alt: 'Izquierda Asturiana', width: 87 },
+  { src: '/img/parties/recortescero.svg', alt: 'Recortes Cero', width: 97 },
+  { src: '/img/parties/batzarre.svg', alt: 'Batzarre', width: 164 },
+  { src: '/img/parties/equo.svg', alt: 'Verdes Equo', width: 82 },
+  { src: '/img/parties/iniciativa.svg', alt: 'Iniciativa del Pueblo Andaluz', width: 147 },
+  { src: '/img/parties/somos.svg', alt: 'Somos Asturies', width: 149 },
+  { src: '/img/parties/alternativa.svg', alt: 'Alternativa Republicana', width: 229 },
+];
+const copy = {
+  es: {
+    lines: [
+      'Lo normal es que las casas sean para vivir, no para especular.',
+      'Lo normal es que un sueldo te dé para vivir, no que vivir te cueste un sueldo.',
+      'Lo normal es que manden los votos, no los millones.',
+    ],
+    link: 'Quiénes forman parte del Frente Amplio',
+    parties: 'Organizaciones que forman el Frente Amplio',
+  },
+  ca: {
+    lines: [
+      'El normal és que les cases siguin per viure, no per especular.',
+      'El normal és que un sou et doni per viure, no que viure et costi un sou.',
+      'El normal és que manin els vots, no els milions.',
+    ],
+    link: 'Qui forma part del Front Ampli',
+    parties: 'Organitzacions que formen el Front Ampli',
+  },
+  gl: {
+    lines: [
+      'O normal é que as casas sexan para vivir, non para especular.',
+      'O normal é que un soldo che dea para vivir, non que vivir che custe un soldo.',
+      'O normal é que manden os votos, non os millóns.',
+    ],
+    link: 'Quen forma parte da Fronte Ampla',
+    parties: 'Organizacións que forman a Fronte Ampla',
+  },
+  eu: {
+    lines: [
+      'Normalena da etxeak bizitzeko izatea, ez espekulatzeko.',
+      'Normalena da soldata batek bizitzeko ematea, ez bizitzeak soldata bat kostatzea.',
+      'Normalena da botoek agintzea, ez milioiek.',
+    ],
+    link: 'Fronte Zabala osatzen dutenak',
+    parties: 'Fronte Zabala osatzen duten erakundeak',
+  },
+}[lang];
+---
+<section class="home-banner" aria-labelledby="home-banner-title">
+  <div class="home-banner-content">
+    <h2 id="home-banner-title">
+      {copy.lines.map((line) => <span>{line}</span>)}
+    </h2>
+    <a class="btn" href={aboutPath(lang)}>{copy.link}</a>
+  </div>
+  <Marquee class="logo-marquee" label={copy.parties} speed={30}>
+    {parties.map(({ src, alt, width }) => (
+      <li><img src={src} alt={alt} width={width} height="50" loading="lazy" decoding="async"></li>
+    ))}
+  </Marquee>
+</section>
+
+<style>
+  .home-banner {
+    background: var(--color-brown);
+    color: var(--color-text);
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .home-banner-content {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px;
+    padding-top: clamp(28px, 6vw, 76px);
+    padding-bottom: clamp(12px, 4vw, 56px);
+  }
+
+  .home-banner h2 {
+    margin: 0;
+    font-size: clamp(24px, 5vw, 32px);
+    line-height: 1.2;
+    font-weight: 400;
+    font-family: 'Marr Sans';
+    letter-spacing: -1.5px;
+  }
+
+  .home-banner h2 span {
+    display: block;
+  }
+
+  .home-banner .btn {
+    margin-top: 18px;
+  }
+
+  .home-banner :global(.logo-marquee) {
+    padding: 20px 0;
+  }
+
+  .home-banner img {
+    display: block;
+    width: auto;
+    height: 50px;
+    max-width: none;
+    object-fit: contain;
+  }
+</style>

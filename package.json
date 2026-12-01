@@ -1,0 +1,16 @@
+{
+  "name": "frenteamplio-cms",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/comprobar-jsonld.mjs",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/markdown-satteri": "0.4.5",
+    "@astrojs/vue": "^7.1.2",
+    "astro": "^7.4.2",
+    "vue": "^3.5.44"
+  }
+}

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Páginas que no son noticias. Se editan aquí, a mano.
+  src/pages/sitemap.xml.ts publica este fichero en /sitemap.xml y le añade solas
+  el listado y las noticias.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://frenteamplio.info/apoderadas/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/apoderadas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/apoderades/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/apoderadas/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/ahalordedunak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/apoderadas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cat/apoderades/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/apoderadas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/apoderades/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/apoderadas/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/ahalordedunak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/apoderadas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/gal/apoderadas/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/apoderadas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/apoderades/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/apoderadas/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/ahalordedunak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/apoderadas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/eu/ahalordedunak/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/apoderadas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/apoderades/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/apoderadas/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/ahalordedunak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/apoderadas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cat/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/gal/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/eu/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/quienes-somos/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/qui-som/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/quen-somos/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/nor-gara/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cat/qui-som/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/qui-som/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/quen-somos/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/nor-gara/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/gal/quen-somos/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/qui-som/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/quen-somos/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/nor-gara/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/eu/nor-gara/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/quienes-somos/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/qui-som/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/quen-somos/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/nor-gara/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/quienes-somos/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/participa/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/participa/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/participa/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/participa/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/parte-hartu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/participa/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cat/participa/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/participa/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/participa/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/participa/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/parte-hartu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/participa/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/gal/participa/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/participa/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/participa/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/participa/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/parte-hartu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/participa/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/eu/parte-hartu/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/participa/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/participa/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/participa/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/parte-hartu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/participa/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/taxtherich/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/legal/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/podcast/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/privacidad/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cookies/</loc>
+    <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/voto-por-correo/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/vot-per-correu/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/posta-bidezko-botoa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/voto-por-correo/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cat/vot-per-correu/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/vot-per-correu/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/posta-bidezko-botoa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/voto-por-correo/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/gal/voto-por-correo/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/vot-per-correu/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/posta-bidezko-botoa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/voto-por-correo/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/eu/posta-bidezko-botoa/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/vot-per-correu/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/voto-por-correo/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/posta-bidezko-botoa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/voto-por-correo/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf</loc>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/tuvotoy3mas/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/tuvotoy3mas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/elteuvoti3mes/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/oteuvotoe3mais/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/zurebotoaeta3gehiago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/tuvotoy3mas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/cat/elteuvoti3mes/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/tuvotoy3mas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/elteuvoti3mes/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/oteuvotoe3mais/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/zurebotoaeta3gehiago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/tuvotoy3mas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/gal/oteuvotoe3mais/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/tuvotoy3mas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/elteuvoti3mes/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/oteuvotoe3mais/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/zurebotoaeta3gehiago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/tuvotoy3mas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/eu/zurebotoaeta3gehiago/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://frenteamplio.info/tuvotoy3mas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://frenteamplio.info/cat/elteuvoti3mes/"/>
+    <xhtml:link rel="alternate" hreflang="gl" href="https://frenteamplio.info/gal/oteuvotoe3mais/"/>
+    <xhtml:link rel="alternate" hreflang="eu" href="https://frenteamplio.info/eu/zurebotoaeta3gehiago/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://frenteamplio.info/tuvotoy3mas/"/>
+  </url>
+  <url>
+    <loc>https://frenteamplio.info/horoscopo/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+</urlset>

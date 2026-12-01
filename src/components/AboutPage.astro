@@ -1,0 +1,141 @@
+---
+import Base from '../layouts/Base.astro';
+import PartiesCandidatures from './PartiesCandidatures.astro';
+import ProvinceCandidatures from './ProvinceCandidatures.astro';
+import { HOME_NAME, LANGS, aboutPath, homePath, type Lang } from '../lib/i18n';
+import { ORGANIZATION, WEBSITE, breadcrumbs, jsonLd, webPage } from '../lib/organization';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const copy = {
+  es: {
+    title: 'Quiénes somos',
+    brand: 'Frente Amplio',
+    heading: 'Una fuerza extraordinaria',
+    description: 'Somos la mejor representación de la diversidad, la pluralidad y la fuerza de la mayoría de este país.',
+    paragraphs: [
+      'El Frente Amplio es una coalición electoral de quince partidos que hemos decidido asumir el compromiso que exige este momento histórico, en el que la ola reaccionaria y la extrema derecha pretenden hacer retroceder nuestros derechos y conquistas sociales. Frente a quienes quieren devolvernos a un país en blanco y negro, unimos nuestras fuerzas para defender lo conquistado por las luchas históricas de los trabajadores y trabajadoras de nuestro país.',
+      'Lo que proponemos es muy sencillo: que trabajar permita vivir bien, que tener una casa no sea un lujo y que los servicios públicos garanticen nuestro bienestar. Eso es lo que va a defender el Frente Amplio esta campaña y eso es lo que vamos a hacer a partir del 29N.',
+    ],
+  },
+  ca: {
+    title: 'Qui som',
+    brand: 'Front Ampli',
+    heading: 'Una força extraordinària',
+    description: 'Som la millor representació de la diversitat, la pluralitat i la força de la majoria d’aquest país.',
+    paragraphs: [
+      'El Front Ampli és una coalició electoral de quinze partits que hem decidit assumir el compromís que exigeix aquest moment històric, en què l’onada reaccionària i l’extrema dreta pretenen fer retrocedir els nostres drets i conquestes socials. Davant dels qui volen retornar-nos a un país en blanc i negre, unim les nostres forces per defensar allò que han conquerit les lluites històriques dels treballadors i treballadores del nostre país.',
+      'El que proposem és molt senzill: que treballar permeti viure bé, que tenir una casa no sigui un luxe i que els serveis públics garanteixin el nostre benestar. Això és el que defensarà el Front Ampli aquesta campanya i això és el que farem a partir del 29N.',
+    ],
+  },
+  gl: {
+    title: 'Quen somos',
+    brand: 'Fronte Ampla',
+    heading: 'Unha forza extraordinaria',
+    description: 'Somos a mellor representación da diversidade, da pluralidade e da forza da maioría deste país.',
+    paragraphs: [
+      'A Fronte Ampla é unha coalición electoral de quince partidos que decidimos asumir o compromiso que esixe este momento histórico, no que a onda reaccionaria e a extrema dereita pretenden facer retroceder os nosos dereitos e conquistas sociais. Fronte a quen quere devolvernos a un país en branco e negro, unimos as nosas forzas para defender o conquistado polas loitas históricas dos traballadores e traballadoras do noso país.',
+      'O que propoñemos é moi sinxelo: que traballar permita vivir ben, que ter unha casa non sexa un luxo e que os servizos públicos garantan o noso benestar. Iso é o que vai defender a Fronte Ampla nesta campaña e iso é o que imos facer a partir do 29N.',
+    ],
+  },
+  eu: {
+    title: 'Nor gara',
+    brand: 'Fronte Zabala',
+    heading: 'Aparteko indarra',
+    description: 'Herrialde honetako gehiengoaren aniztasunaren, pluraltasunaren eta indarraren ordezkaritzarik onena gara.',
+    paragraphs: [
+      'Fronte Zabala hamabost alderdik osatutako hauteskunde-koalizioa da. Une historiko honek eskatzen duen konpromisoa hartzea erabaki dugu, olatu erreakzionarioak eta eskuin muturrak gure eskubideak eta gizarte-konkistak atzera eraman nahi dituzten honetan. Zuri-beltzeko herrialde batera itzularazi nahi gaituztenen aurrean, indarrak batu ditugu gure herrialdeko langileen borroka historikoek lortutakoa defendatzeko.',
+      'Proposatzen duguna oso erraza da: lan egiteak ongi bizitzeko aukera ematea, etxebizitza bat izatea luxua ez izatea eta zerbitzu publikoek gure ongizatea bermatzea. Hori defendatuko du Fronte Zabalak kanpaina honetan, eta hori egingo dugu azaroaren 29tik aurrera.',
+    ],
+  },
+}[lang];
+const translations = Object.fromEntries(LANGS.map((language) => [language, aboutPath(language)]));
+const graph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    webPage(aboutPath(lang), { name: copy.title, description: copy.description }, lang),
+    breadcrumbs([[HOME_NAME[lang], homePath(lang)], [copy.title, aboutPath(lang)]]),
+    WEBSITE,
+    ORGANIZATION,
+  ],
+};
+---
+<Base title={copy.title} description={copy.description} lang={lang} translations={translations} languageLinks={translations}>
+  <script slot="head" type="application/ld+json" set:html={jsonLd(graph)} />
+  <header class="about-hero">
+    <div class="about-hero-content">
+      <h3>{copy.brand.toUpperCase()}</h3>
+      <h1>{copy.heading}</h1>
+      <p>{copy.description}</p>
+    </div>
+  </header>
+  <section class="about-content">
+    <div class="about-text">
+      {copy.paragraphs.map((paragraph: string) => <p>{paragraph}</p>)}
+    </div>
+  </section>
+  <PartiesCandidatures lang={lang} />
+  <ProvinceCandidatures lang={lang} />
+</Base>
+
+<style>
+  .about-hero {
+    min-height: clamp(380px, 70vw, 700px);
+    display: grid;
+    place-items: center;
+    padding: clamp(88px, 14vw, 120px) 24px clamp(40px, 8vw, 72px);
+    background: linear-gradient(rgb(0 0 0 / 0.38), rgb(0 0 0 / 0.38)), url('/img/about-us.png') center / cover;
+    color: white;
+    text-align: center;
+  }
+
+  .about-hero-content {
+    max-width: 1000px;
+  }
+
+  .about-hero h3 {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .about-hero h1 {
+    margin: 20px 0;
+    font-family: 'Marr Sans Condensed';
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .about-hero p {
+    max-width: 780px;
+    margin: 0 auto;
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .about-content {
+    /* background: var(--color-brown); */
+    padding: 72px 24px;
+  }
+
+  .about-text {
+    display: grid;
+    gap: 32px;
+    max-width: 1000px;
+    margin: 0 auto;
+    font-size: 20px;
+  }
+
+  @media (min-width: 768px) {
+    .about-hero {
+      align-content: end;
+      background-position: center 85%;
+    }
+    .about-hero h3 { font-size: 32px; }
+    .about-hero h1 { font-size: 100px; }
+    .about-hero p { font-size: 24px; }
+  }
+</style>

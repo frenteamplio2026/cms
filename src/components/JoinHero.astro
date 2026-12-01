@@ -1,0 +1,12 @@
+---
+import JoinForm from './JoinForm.astro';
+import type { JoinLang } from '../lib/join';
+
+interface Props {
+  lang: JoinLang;
+}
+
+const { lang } = Astro.props as Props;
+---
+
+<JoinForm lang={lang} variant="hero" />

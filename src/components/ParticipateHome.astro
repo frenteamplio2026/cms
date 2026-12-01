@@ -1,0 +1,209 @@
+---
+import Marquee from './Marquee.astro';
+import { DONATE_URL, participatePath, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const copy = {
+  es: { eyebrow: 'Participa', lines: ['Ya somos amplios.', 'Contigo, seremos', 'ENORMES.'], join: 'Unirme', donate: 'Donar', act: 'Actuar' },
+  ca: { eyebrow: 'Participa', lines: ['Ja som amplis.', 'Amb tu, serem', 'ENORMES.'], join: 'Unir-me', donate: 'Donar', act: 'Actuar' },
+  gl: { eyebrow: 'Participa', lines: ['Xa somos amplos.', 'Contigo, seremos', 'ENORMES.'], join: 'Unirme', donate: 'Doar', act: 'Actuar' },
+  eu: { eyebrow: 'Parte hartu', lines: ['Zabalak gara jada.', 'Zurekin,', 'ERRALDOIAK', 'izango gara.'], join: 'Batu', donate: 'Dohaintza', act: 'Jardun' },
+}[lang];
+// Cada botón abre su pestaña de /participa/.
+const tab = (name: string) => `${participatePath(lang)}#${name}`;
+
+// Puño del componente «Puño animado» de Figma, en sus coordenadas. Los dedos son rectángulos con el trazo por dentro.
+const fingerX = [87.86, 178.17, 268.48, 358.78, 449.09, 539.4];
+const palm = 'M509.116 0C535.858 0 557.536 21.679 557.536 48.421V157.257C577.649 158.875 593.466 175.708 593.466 196.237V350.453C593.466 372.052 575.957 389.562 554.357 389.562H513.945C512.357 389.72 510.746 389.801 509.116 389.801H425.114V498.494H0V48.421C0 21.679 21.679 0 48.421 0H509.116Z';
+const thumb = 'M221.66 112.993V50.133C221.66 26.311 202.349 7 178.527 7H50.133C26.311 7 7 26.311 7 50.133V69.861C7 93.682 26.311 112.993 50.133 112.993H114.33';
+---
+<section class="participate-home" aria-labelledby="participate-home-title">
+  <div class="participate-home-inner">
+    <div class="participate-home-text">
+      <p class="participate-home-eyebrow">{copy.eyebrow}</p>
+      <h2 id="participate-home-title">{copy.lines.map((line) => <span>{line}</span>)}</h2>
+      <div class="participate-home-actions">
+        <a class="btn" href={tab('voluntariado')}>{copy.join}</a>
+        <a class="btn" href={DONATE_URL}>{copy.donate}</a>
+        <!-- <a class="btn" href={tab('boletin')}>{copy.act}</a> -->
+      </div>
+    </div>
+    <svg class="fist" viewBox="80 84 610 526" width="610" height="526" aria-hidden="true" focusable="false">
+      <defs>
+        <clipPath id="fist-palm"><path d={palm} /></clipPath>
+      </defs>
+      <path d={palm} transform="translate(87.86 104.28)" class="fist-fill fist-line" stroke-width="27.935" clip-path="url(#fist-palm)" />
+      <rect class="fist-fill" x="80" y="84" width="610" height="166" />
+      <g class="fist-cover">
+        <rect class="fist-fill" x="-600" y="0" width="868.48" height="700" />
+        <rect class="fist-stroke" x="268.48" y="250" width="13.97" height="352.77" />
+      </g>
+      {fingerX.slice(0, 2).map((x, index) => <rect class={`fist-fill fist-line fist-extra-${index + 1}`} x={x + 7.352} y="98.582" width="91.289" height="187.647" rx="35.78" stroke-width="14.704" />)}
+      {fingerX.slice(2).map((x) => <rect class="fist-fill fist-line" x={x + 7.352} y="98.582" width="91.289" height="187.647" rx="35.78" stroke-width="14.704" />)}
+      <rect class="fist-fill" x="468.2" y="256.5" width="198.6" height="106" rx="19" />
+      <path d={thumb} transform="translate(452.59 249.55)" class="fist-line" fill="none" stroke-width="14" />
+    </svg>
+  </div>
+  <Marquee class="participate-home-ribbon" speed={20} gap="61.6px" still="fill">
+    <li><img src="/img/logo-red.svg" alt="" width="144" height="49" loading="lazy" decoding="async"></li>
+  </Marquee>
+</section>
+
+<style>
+  .participate-home {
+    background: var(--color-red);
+    overflow: hidden;
+  }
+
+  .participate-home-inner {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr;
+    gap: 20px;
+    align-items: center;
+    max-width: 1440px;
+    min-height: 400px;
+    margin: 0 auto;
+    padding: 60px 67px 0;
+  }
+
+  .participate-home-text {
+    position: relative;
+    z-index: 1;
+    padding-bottom: 60px;
+  }
+
+  .participate-home-eyebrow {
+    margin: 0 0 20px;
+    font-family: 'Marr Sans', sans-serif;
+    font-size: min(24px, 6vw);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: var(--color-text);
+  }
+
+  .participate-home h2 {
+    max-width: 856px;
+    margin: 0 0 32px;
+    font-family: 'Marr Sans Condensed', sans-serif;
+    font-size: clamp(56px, 7vw, 100px);
+    font-weight: 700;
+    line-height: 0.86;
+    letter-spacing: -0.02em;
+    color: var(--color-green);
+  }
+
+  .participate-home h2 *::selection {
+    background: var(--color-purple);
+  }
+  .participate-home h2 *::-moz-selection {
+    background: var(--color-purple);
+  }
+  .participate-home h2 *::-webkit-selection {
+    background: var(--color-purple);
+  }
+
+  .participate-home h2 span {
+    display: block;
+  }
+
+  .participate-home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .fist {
+    display: block;
+    width: 100%;
+    max-width: 610px;
+    height: auto;
+    justify-self: end;
+    align-self: flex-end;
+    margin-bottom: -16px;
+  }
+
+  .fist-fill {
+    fill: var(--color-red);
+  }
+
+  .fist-line {
+    stroke: var(--color-green);
+  }
+
+  .fist-stroke {
+    fill: var(--color-green);
+  }
+
+  /* Duración 0,6 s; el contorno avanza a saltos (dedo 5 al 35 %, dedo 6 al 75 %) y los dedos aparecen/desaparecen al ritmo del contorno, también al volver. */
+  .fist-cover {
+    transition: transform 0.6s linear(0 0%, 0 34.9%, 0.5 35%, 0.5 74.9%, 1 75%, 1 100%);
+  }
+
+  .fist-extra-1,
+  .fist-extra-2 {
+    opacity: 0;
+    transition: opacity 0.01s linear;
+  }
+
+  .fist-extra-1 {
+    transition-delay: 0.21s;
+  }
+
+  .fist-extra-2 {
+    transition-delay: 0.45s;
+  }
+
+  .fist:hover .fist-cover {
+    transform: translateX(-180.62px);
+  }
+
+  .fist:hover .fist-extra-2 {
+    opacity: 1;
+    transition-delay: 0.21s;
+  }
+
+  .fist:hover .fist-extra-1 {
+    opacity: 1;
+    transition-delay: 0.45s;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .fist-cover,
+    .fist-extra-1,
+    .fist-extra-2 {
+      transition: none;
+    }
+  }
+
+  @media (max-width: 800px) {
+    .participate-home-inner {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      min-height: 0;
+      padding: 48px 20px 0;
+    }
+
+    .fist {
+      width: min(100%, 480px);
+      margin-right: -20px;
+      display: none;
+    }
+  }
+
+  .participate-home :global(.participate-home-ribbon) {
+    position: relative;
+    padding: 10px 0;
+    background: var(--color-green);
+  }
+
+  .participate-home-ribbon img {
+    display: block;
+    width: 144px;
+    height: auto;
+    max-width: none;
+  }
+</style>

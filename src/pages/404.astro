@@ -1,0 +1,33 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Página no encontrada - Frente Amplio</title>
+  <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png?v=2" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg?v=2" />
+  <link rel="shortcut icon" href="/favicon/favicon.ico?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png?v=2" />
+  <link rel="preload" href="/fonts/MarrSans/MarrSans-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css?v=2">
+</head>
+
+<body class="body-textpage">
+  <Header />
+
+  <main class="textpage-shell">
+    <article class="textpage-content">
+      <h1>Página no encontrada</h1>
+      <p>La página que buscas no existe o ha cambiado de dirección.</p>
+      <p><a class="link" href="/">Ir al inicio</a></p>
+    </article>
+  </main>
+
+  <Footer />
+</body>
+</html>
