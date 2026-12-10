@@ -28,7 +28,7 @@ El Grupo Parlamentario del Frente Amplio estará integrado por las siguientes di
 
 Ada Colau\
 Emilio Delgado\
-Tesh Sidi
+Tesh Sidi\
 Toni Valero\
 Verónica Barbero\
 Eduardo Rubiño\
