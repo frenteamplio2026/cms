@@ -13,7 +13,7 @@ summary: >
 category: statement
 byline: Prensa Frente Amplio
 date: 2026-11-10T12:37:00.000+01:00
-image: /uploads/noticias/photo_6032844715213918039_w.jpg
+image: /uploads/noticias/photo_6032844715213918077_w.jpg
 image_caption: Ada Colau, Emilio Delgado, Toni Valero y Verónica Barbero.
 hide_image: false
 featured: false
