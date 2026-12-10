@@ -4,7 +4,7 @@ url: frente-amplio-celebrara-proximo-16-diciembre-primera-reunion-politica-repre
 title: El Frente Amplio celebrará el próximo 16 de diciembre su primera reunión
   con representantes de los seis partidos y del grupo parlamentario
 created_by: Admin <admin@frenteamplio.info>
-updated_by: Admin <admin@frenteamplio.info>
+updated_by: admin <admin@frenteamplio.info>
 summary: >
   El encuentro reunirá a representantes de Comuns, Más Madrid, Izquierda Unida,
   Movimiento Sumar, Ara Més y CHA, junto a las diputadas y diputados electos,
@@ -12,7 +12,7 @@ summary: >
   Amplio de cara a la nueva legislatura.
 category: statement
 byline: Prensa Frente Amplio
-date: 2026-11-10T12:37:00.000+01:00
+date: 2026-12-10T18:09:00.000+01:00
 image: /uploads/noticias/photo_6032844715213918077_w.jpg
 image_caption: Ada Colau, Emilio Delgado, Toni Valero y Verónica Barbero.
 hide_image: false
