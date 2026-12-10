@@ -2,7 +2,7 @@
 draft: false
 url: frente-amplio-celebrara-proximo-16-diciembre-primera-reunion-politica-representantes
 title: El Frente Amplio celebrará el próximo 16 de diciembre su primera reunión
-  política con representantes de los seis partidos y del grupo parlamentario
+  con representantes de los seis partidos y del grupo parlamentario
 created_by: Admin <admin@frenteamplio.info>
 updated_by: Admin <admin@frenteamplio.info>
 summary: >
