@@ -34,5 +34,5 @@ Verónica Barbero\
 Eduardo Rubiño\
 Andrés García Berrio\
 Júlia Miralles \
-Carme Gomila 
+Carme Gomila\
 Marina Rodríguez
