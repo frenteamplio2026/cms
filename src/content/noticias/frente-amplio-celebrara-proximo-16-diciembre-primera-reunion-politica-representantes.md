@@ -32,7 +32,7 @@ Tesh Sidi\
 Toni Valero\
 Verónica Barbero\
 Eduardo Rubiño\
+Júlia Miralles\
 Andrés García Berrio\
-Júlia Miralles \
-Carme Gomila\
+ Carme Gomila\
 Marina Rodríguez
