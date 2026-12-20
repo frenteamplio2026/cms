@@ -34,7 +34,7 @@ const TRAE3_SLUG: Record<Lang, string> = { es: 'tuvotoy3mas', ca: 'elteuvoti3mes
 export const trae3Path = (lang: Lang) => localePath(lang, `/${TRAE3_SLUG[lang]}/`);
 
 /** Página de donaciones (externa, la misma en todos los idiomas). */
-export const DONATE_URL = 'https://cause.lundadonate.org/frenteamplio/colaboraultimosdias';
+export const DONATE_URL = 'https://cause.lundadonate.org/frenteamplio/apoya';
 
 /** Formulario de voluntariado y apoderados (Action Network). */
 export const VOLUNTEER_URL: Record<Lang, string> = {
