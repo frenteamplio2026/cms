@@ -17,13 +17,13 @@ import ParticipateHome from '../components/ParticipateHome.astro';
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Frente Amplio - Elecciones generales 29N</title>
-  <meta name="description" content="Un voto como una casa. El Frente Amplio, con Ada Colau como candidata, se presenta a las elecciones generales del 29 de noviembre en España. Apoya la campaña.">
+  <title>Frente Amplio</title>
+  <meta name="description" content="Frente Amplio: vamos a organizar la resistencia y la esperanza. Entérate de las novedades y convocatorias, hazte voluntario/a o colabora con una donación.">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Frente Amplio">
-  <meta property="og:title" content="Frente Amplio - Elecciones generales 29N">
-  <meta property="og:description" content="Un voto como una casa. El Frente Amplio, con Ada Colau como candidata, se presenta a las elecciones generales del 29 de noviembre en España. Apoya la campaña.">
+  <meta property="og:title" content="Frente Amplio">
+  <meta property="og:description" content="Frente Amplio: vamos a organizar la resistencia y la esperanza. Entérate de las novedades y convocatorias, hazte voluntario/a o colabora con una donación.">
   <meta property="og:url" content="https://frenteamplio.info/">
   <meta property="og:image" content="https://frenteamplio.info/img/og.jpg">
   <meta property="og:image:alt" content="Frente Amplio">
@@ -48,14 +48,14 @@ import ParticipateHome from '../components/ParticipateHome.astro';
   <link rel="preload" href="./css/style.css?v=2" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="./css/style.css?v=2"></noscript>
   <link rel="preload" as="image" href="/img/hero1.webp" type="image/webp" fetchpriority="high">
-  <JsonLd nodes={[homePage('/', 'es', 'Frente Amplio - Elecciones generales 29N', 'Un voto como una casa. El Frente Amplio, con Ada Colau como candidata, se presenta a las elecciones generales del 29 de noviembre en España. Apoya la campaña.')]} />
+  <JsonLd nodes={[homePage('/', 'es', 'Frente Amplio', 'Frente Amplio: vamos a organizar la resistencia y la esperanza. Entérate de las novedades y convocatorias, hazte voluntario/a o colabora con una donación.')]} />
 </head>
 
 <body class="body-home">
   <Header logoHref="./" />
 
   <main>
-    <Hero lang="es" title="Un voto como una casa" imageLabel="Imagen principal" caption={['Ada Colau,', 'candidata del', 'Frente Amplio']} cta={{ label: 'Participa en la campaña', href: participatePath('es') }} />
+    <Hero lang="es" title="Un voto como una casa" imageLabel="Imagen principal" caption={['Ada Colau,', 'candidata del', 'Frente Amplio']} cta={{ label: 'Participa', href: participatePath('es') }} />
     <Banner lang="es" />
     <ProgramHome lang="es" />
     <CalculatorHome lang="es" />
