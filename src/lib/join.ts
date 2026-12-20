@@ -2,9 +2,9 @@ export type JoinLang = 'es' | 'ca' | 'gl' | 'eu';
 
 export const joinCopy = {
   es: {
-    title: 'Únete a la campaña',
+    title: 'Únete a Frente Amplio',
     heroTitle: 'No te lo pierdas',
-    subtitle: 'Entérate de todos los eventos, novedades y acciones de campaña en tu barrio',
+    subtitle: 'Entérate de todos los eventos, novedades y acciones',
     name: 'Nombre *',
     email: 'Correo electrónico *',
     postal: 'Código postal *',
@@ -16,9 +16,9 @@ export const joinCopy = {
     error: 'No se ha podido enviar el formulario. Inténtalo de nuevo.',
   },
   ca: {
-    title: 'Uneix-te a la campanya',
+    title: 'Uneix-te al Front Ampli',
     heroTitle: 'No t’ho perdis',
-    subtitle: 'Assabenta’t de tots els esdeveniments, novetats i accions de campanya al teu barri',
+    subtitle: 'Assabenta’t de tots els esdeveniments, novetats i accions',
     name: 'Nom *',
     email: 'Correu electrònic *',
     postal: 'Codi postal *',
@@ -30,9 +30,9 @@ export const joinCopy = {
     error: 'No s’ha pogut enviar el formulari. Torna-ho a intentar.',
   },
   gl: {
-    title: 'Únete á campaña',
+    title: 'Únete á Fronte Ampla',
     heroTitle: 'Non o perdas',
-    subtitle: 'Entérate de todos os eventos, novidades e accións de campaña no teu barrio',
+    subtitle: 'Entérate de todos os eventos, novidades e accións',
     name: 'Nome *',
     email: 'Correo electrónico *',
     postal: 'Código postal *',
@@ -44,9 +44,9 @@ export const joinCopy = {
     error: 'Non se puido enviar o formulario. Inténtao de novo.',
   },
   eu: {
-    title: 'Batu kanpainara',
+    title: 'Batu Fronte Zabalara',
     heroTitle: 'Ez galdu',
-    subtitle: 'Ezagutu zure auzoko kanpainako ekitaldi, berritasun eta ekintza guztiak',
+    subtitle: 'Ezagutu ekitaldi, berritasun eta ekintza guztiak',
     name: 'Izena *',
     email: 'Posta elektronikoa *',
     postal: 'Posta kodea *',
