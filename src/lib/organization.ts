@@ -1,6 +1,8 @@
 // Datos de la coalición y del sitio para el JSON-LD de todas las páginas indexables, que los pintan
 // con src/components/JsonLd.astro. Tras el build, scripts/comprobar-jsonld.mjs comprueba que no
 // falten en ninguna.
+import { DONATE_URL } from './i18n';
+
 export const SITE = 'https://frenteamplio.info/';
 export const ORGANIZATION_ID = `${SITE}#organization`;
 export const WEBSITE_ID = `${SITE}#website`;
@@ -21,10 +23,10 @@ export const ORGANIZATION = {
     eu: 'Hauteskunde-koalizioa Espainian',
   }),
   description: inLanguages({
-    es: 'Coalición electoral que se presenta a las elecciones generales del 29 de noviembre de 2026 (29N) en España.',
-    ca: 'Coalició electoral que es presenta a les eleccions generals del 29 de novembre de 2026 (29N) a Espanya.',
-    gl: 'Coalición electoral que se presenta ás eleccións xerais do 29 de novembro de 2026 (29N) en España.',
-    eu: 'Espainiako 2026ko azaroaren 29ko (29N) hauteskunde orokorretara aurkezten den hauteskunde-koalizioa.',
+    es: 'Coalición política de España que se presentó a las elecciones generales del 29 de noviembre de 2026 (29N).',
+    ca: 'Coalició política d’Espanya que es va presentar a les eleccions generals del 29 de novembre de 2026 (29N).',
+    gl: 'Coalición política de España que se presentou ás eleccións xerais do 29 de novembro de 2026 (29N).',
+    eu: '2026ko azaroaren 29ko (29N) hauteskunde orokorretara aurkeztu zen Espainiako koalizio politikoa.',
   }),
   // El lema, como en el h1 de cada portada.
   slogan: inLanguages({
@@ -66,7 +68,7 @@ export const ORGANIZATION = {
     { '@type': 'PoliticalParty', name: 'Somos Asturies', sameAs: 'https://www.wikidata.org/wiki/Q141750765' },
     { '@type': 'PoliticalParty', name: 'Alternativa Republicana', url: 'https://alternativarepublicana.es/', sameAs: 'https://www.wikidata.org/wiki/Q48967320' },
   ],
-  potentialAction: { '@type': 'DonateAction', target: 'https://cause.lundadonate.org/frenteamplio/colaboraultimosdias' },
+  potentialAction: { '@type': 'DonateAction', target: DONATE_URL },
 };
 
 export const WEBSITE = {
