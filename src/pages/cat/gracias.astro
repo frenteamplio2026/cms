@@ -1,6 +1,7 @@
 ---
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import { DONATE_URL, VOLUNTEER_URL } from '../../lib/i18n';
 ---
 <!doctype html>
 <html lang="ca">
@@ -9,12 +10,12 @@ import Footer from '../../components/Footer.astro';
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, follow">
   <title>Gràcies - Front Ampli</title>
-  <meta name="description" content="Gràcies per donar suport al Front Ampli. Comparteix la campanya per WhatsApp, uneix-te a la comunitat i segueix les seves xarxes socials.">
+  <meta name="description" content="Gràcies per donar suport al Front Ampli. Uneix-te al canal de WhatsApp, col·labora amb el projecte i segueix les seves xarxes socials.">
   <meta property="og:locale" content="ca_ES">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Front Ampli">
   <meta property="og:title" content="Gràcies - Front Ampli">
-  <meta property="og:description" content="Gràcies per donar suport al Front Ampli. Comparteix la campanya per WhatsApp, uneix-te a la comunitat i segueix les seves xarxes socials.">
+  <meta property="og:description" content="Gràcies per donar suport al Front Ampli. Uneix-te al canal de WhatsApp, col·labora amb el projecte i segueix les seves xarxes socials.">
   <meta property="og:url" content="https://frenteamplio.info/cat/gracias/">
   <meta property="og:image" content="https://frenteamplio.info/img/og-ca.jpg">
   <meta property="og:image:alt" content="Front Ampli">
@@ -35,7 +36,7 @@ import Footer from '../../components/Footer.astro';
     <section class="thanks">
       <div class="thanks-inner">
         <h1>Gràcies!</h1>
-        <h2>El resultat del Front Ampli és clau i, si ens mobilitzem, la victòria és possible. Comença a col·laborar amb 3 accions ben senzilles:</h2>
+        <h2>Junts organitzarem la resistència i l’esperança. Aviat començaràs a rebre tota la informació per correu electrònic. Pots començar a col·laborar amb aquestes 3 accions ben senzilles:</h2>
         <p class="thanks-share-info">
           <strong>
             <span class="primary">1.</span> Uneix-te al canal Frenteamplistas de WhatsApp i 🔔 activa les notificacions:
@@ -46,12 +47,12 @@ import Footer from '../../components/Footer.astro';
         </div>
         <p class="thanks-channel-info">
           <strong>
-            <span class="primary">2.</span> Col·labora amb la campanya del Front Ampli:
+            <span class="primary">2.</span> Col·labora amb el projecte del Front Ampli:
           </strong>
         </p>
         <div class="thanks-channel">
-          <a class="btn" target="_blank" rel="noopener" href="https://frenteamplio.info/tuvotoy3mas">Aconsegueix 3 vots</a>
-          <a class="btn" target="_blank" rel="noopener" href="https://cause.lundadonate.org/frenteamplio/colaboraultimosdias">Contribueix amb una donació</a>
+          <a class="btn" target="_blank" rel="noopener" href={VOLUNTEER_URL.ca}>Fes-te voluntari/ària</a>
+          <a class="btn" target="_blank" rel="noopener" href={DONATE_URL}>Contribueix amb una donació</a>
         </div>
         <p class="thanks-social-info">
           <strong>
