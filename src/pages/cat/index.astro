@@ -17,13 +17,13 @@ import ParticipateHome from '../../components/ParticipateHome.astro';
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Front Ampli – Eleccions generals 29N</title>
-  <meta name="description" content="Un vot com una casa. El Front Ampli, amb Ada Colau com a candidata, es presenta a les eleccions generals del 29 de novembre. Dona suport a la campanya.">
+  <title>Front Ampli</title>
+  <meta name="description" content="Front Ampli: organitzem la resistència i l’esperança. Assabenta’t de les novetats i convocatòries, fes-te voluntari/ària o col·labora amb una donació.">
   <meta property="og:locale" content="ca_ES">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Front Ampli">
-  <meta property="og:title" content="Front Ampli – Eleccions generals 29N">
-  <meta property="og:description" content="Un vot com una casa. El Front Ampli, amb Ada Colau com a candidata, es presenta a les eleccions generals del 29 de novembre. Dona suport a la campanya.">
+  <meta property="og:title" content="Front Ampli">
+  <meta property="og:description" content="Front Ampli: organitzem la resistència i l’esperança. Assabenta’t de les novetats i convocatòries, fes-te voluntari/ària o col·labora amb una donació.">
   <meta property="og:url" content="https://frenteamplio.info/cat/">
   <meta property="og:image" content="https://frenteamplio.info/img/og-ca.jpg">
   <meta property="og:image:alt" content="Front Ampli">
@@ -47,14 +47,14 @@ import ParticipateHome from '../../components/ParticipateHome.astro';
   <link rel="preload" href="/css/style.css?v=2" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/css/style.css?v=2"></noscript>
   <link rel="preload" as="image" href="/img/hero1.webp" type="image/webp" fetchpriority="high">
-  <JsonLd nodes={[homePage('/cat/', 'ca', 'Front Ampli – Eleccions generals 29N', "Un vot com una casa. El Front Ampli, amb Ada Colau com a candidata, es presenta a les eleccions generals del 29 de novembre. Dona suport a la campanya.")]} />
+  <JsonLd nodes={[homePage('/cat/', 'ca', 'Front Ampli', "Front Ampli: organitzem la resistència i l’esperança. Assabenta’t de les novetats i convocatòries, fes-te voluntari/ària o col·labora amb una donació.")]} />
 </head>
 
 <body class="body-home">
   <Header lang="ca" />
 
   <main>
-    <Hero lang="ca" title="Un vot com una casa" imageLabel="Imatge principal" caption={['Ada Colau,', 'candidata del', 'Front Ampli']} cta={{ label: 'Participa en la campanya', href: participatePath('ca') }} />
+    <Hero lang="ca" title="Un vot com una casa" imageLabel="Imatge principal" caption={['Ada Colau,', 'candidata del', 'Front Ampli']} cta={{ label: 'Participa', href: participatePath('ca') }} />
     <Banner lang="ca" />
     <ProgramHome lang="ca" />
     <CalculatorHome lang="ca" />
