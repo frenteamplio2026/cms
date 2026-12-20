@@ -17,13 +17,13 @@ import ParticipateHome from '../../components/ParticipateHome.astro';
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fronte Zabala – 29N hauteskunde orokorrak</title>
-  <meta name="description" content="Etxe bat bezalako boto bat. Fronte Zabala azaroaren 29ko hauteskunde orokorretara aurkezten da, Ada Colau hautagai dela. Babestu kanpaina.">
+  <title>Fronte Zabala</title>
+  <meta name="description" content="Fronte Zabala: erresistentzia eta itxaropena antolatuko ditugu. Ezagutu berriak eta deialdiak, egin zaitez boluntario edo lagundu dohaintza batekin.">
   <meta property="og:locale" content="eu_ES">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Fronte Zabala">
-  <meta property="og:title" content="Fronte Zabala – 29N hauteskunde orokorrak">
-  <meta property="og:description" content="Etxe bat bezalako boto bat. Fronte Zabala azaroaren 29ko hauteskunde orokorretara aurkezten da, Ada Colau hautagai dela. Babestu kanpaina.">
+  <meta property="og:title" content="Fronte Zabala">
+  <meta property="og:description" content="Fronte Zabala: erresistentzia eta itxaropena antolatuko ditugu. Ezagutu berriak eta deialdiak, egin zaitez boluntario edo lagundu dohaintza batekin.">
   <meta property="og:url" content="https://frenteamplio.info/eu/">
   <meta property="og:image" content="https://frenteamplio.info/img/og-eu.jpg">
   <meta property="og:image:alt" content="Fronte Zabala">
@@ -47,14 +47,14 @@ import ParticipateHome from '../../components/ParticipateHome.astro';
   <link rel="preload" href="/css/style.css?v=2" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/css/style.css?v=2"></noscript>
   <link rel="preload" as="image" href="/img/hero1.webp" type="image/webp" fetchpriority="high">
-  <JsonLd nodes={[homePage('/eu/', 'eu', 'Fronte Zabala – 29N hauteskunde orokorrak', 'Etxe bat bezalako boto bat. Fronte Zabala azaroaren 29ko hauteskunde orokorretara aurkezten da, Ada Colau hautagai dela. Babestu kanpaina.')]} />
+  <JsonLd nodes={[homePage('/eu/', 'eu', 'Fronte Zabala', 'Fronte Zabala: erresistentzia eta itxaropena antolatuko ditugu. Ezagutu berriak eta deialdiak, egin zaitez boluntario edo lagundu dohaintza batekin.')]} />
 </head>
 
 <body class="body-home">
   <Header lang="eu" />
 
   <main>
-    <Hero lang="eu" title="Etxe bat bezalako boto bat" imageLabel="Irudi nagusia" caption={['Ada Colau,', 'Fronte Zabalaren', 'hautagaia']} cta={{ label: 'Parte hartu kanpainan', href: participatePath('eu') }} />
+    <Hero lang="eu" title="Etxe bat bezalako boto bat" imageLabel="Irudi nagusia" caption={['Ada Colau,', 'Fronte Zabalaren', 'hautagaia']} cta={{ label: 'Parte hartu', href: participatePath('eu') }} />
     <Banner lang="eu" />
     <ProgramHome lang="eu" />
     <CalculatorHome lang="eu" />
